@@ -1,0 +1,325 @@
+"""Resolve the song lists in spec.py into playable data files.
+
+Anime -> AnimeThemes API (TV-size audio). Everything else -> YouTube search via yt-dlp.
+Results are cached in data/cache.json so later runs only look up new songs.
+Writes site/data/index.json, site/data/<category>.json and data/report.txt.
+"""
+import json, os, re, sys, time, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(__file__))
+import spec
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE_PATH = os.path.join(ROOT, "data", "cache.json")
+OUT = os.path.join(ROOT, "site", "data")
+AT = "https://api.animethemes.moe"
+os.makedirs(OUT, exist_ok=True)
+os.makedirs(os.path.dirname(CACHE_PATH), exist_ok=True)
+
+try:
+    cache = json.load(open(CACHE_PATH))
+except Exception:
+    cache = {}
+report = []
+_last = [0.0]
+
+
+def save_cache():
+    json.dump(cache, open(CACHE_PATH, "w"), indent=0, ensure_ascii=False, sort_keys=True)
+
+
+def at_get(path):
+    wait = 0.75 - (time.time() - _last[0])
+    if wait > 0:
+        time.sleep(wait)
+    _last[0] = time.time()
+    req = urllib.request.Request(AT + path, headers={"User-Agent": "theme-brackets/1.0 (personal project)", "Accept": "application/json"})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(20)
+                continue
+            if e.code == 404:
+                return None
+            time.sleep(3)
+        except Exception:
+            time.sleep(3)
+    return None
+
+
+INCLUDE = "animethemes.song.artists,animethemes.animethemeentries.videos.audio,images"
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def find_anime(query):
+    """Return full anime object for a search query (cached)."""
+    key = "anime:" + query
+    if key in cache:
+        slug = cache[key]
+        if not slug:
+            return None
+    else:
+        slug = None
+        # exact name match first
+        res = at_get("/anime?filter[name]=" + urllib.parse.quote(query) + "&fields[anime]=slug,name")
+        if res and res.get("anime"):
+            slug = res["anime"][0]["slug"]
+        if not slug:
+            res = at_get("/search?q=" + urllib.parse.quote(query) + "&fields[search]=anime&fields[anime]=slug,name")
+            hits = ((res or {}).get("search") or {}).get("anime") or []
+            if hits:
+                exact = [h for h in hits if norm(h["name"]) == norm(query)]
+                slug = (exact or hits)[0]["slug"]
+        cache[key] = slug
+        if not slug:
+            return None
+    fkey = "animefull:" + slug
+    if fkey not in cache:
+        res = at_get("/anime/" + slug + "?include=" + INCLUDE)
+        cache[fkey] = slim_anime(res["anime"]) if res and res.get("anime") else None
+    return cache[fkey]
+
+
+def slim_anime(a):
+    img = None
+    for im in a.get("images") or []:
+        if im.get("facet") in ("Large Cover", "Small Cover"):
+            img = im.get("link")
+            if im.get("facet") == "Large Cover":
+                break
+    themes = []
+    for t in a.get("animethemes") or []:
+        audio = None
+        for ent in t.get("animethemeentries") or []:
+            vids = ent.get("videos") or []
+            # prefer creditless, no lyrics, highest version 1
+            vids = sorted(vids, key=lambda v: (not v.get("nc"), bool(v.get("lyrics")), bool(v.get("subbed"))))
+            for v in vids:
+                au = v.get("audio")
+                if au and au.get("link"):
+                    audio = au["link"]
+                    break
+            if audio:
+                break
+        song = t.get("song") or {}
+        artists = ", ".join(x.get("name", "") for x in song.get("artists") or [])
+        themes.append({"slug": t.get("slug"), "type": t.get("type"), "seq": t.get("sequence"),
+                       "title": song.get("title") or "", "artist": artists, "audio": audio})
+    return {"slug": a["slug"], "name": a["name"], "year": a.get("year"), "img": img, "themes": themes}
+
+
+def anime_item(display, query, slug, tags=""):
+    a = find_anime(query)
+    if not a:
+        report.append(f"ANIME NOT FOUND: {display} (search '{query}')")
+        return None
+    th = next((t for t in a["themes"] if t["slug"] == slug), None)
+    if not th:
+        report.append(f"THEME NOT FOUND: {display} {slug} (matched '{a['name']}', has {[t['slug'] for t in a['themes']]})")
+        return None
+    if not th["audio"]:
+        report.append(f"NO AUDIO: {display} {slug}")
+        return None
+    if norm(a["name"]) != norm(query):
+        report.append(f"CHECK MATCH: {display} -> '{a['name']}' ({a.get('year')})")
+    label = re.sub(r"^(OP|ED)(\d*)", lambda m: ("Opening" if m.group(1) == "OP" else "Ending") + (" " + m.group(2) if m.group(2) else ""), slug)
+    return {"id": a["slug"] + "-" + slug, "src": "at", "audio": th["audio"], "media": display,
+            "title": th["title"] or label, "artist": th["artist"], "tag": label,
+            "year": a.get("year"), "img": a.get("img"), "tags": tags, "matched": a["name"]}
+
+
+def parse_anime(block, has_tags=True):
+    out = []
+    for line in block.strip().splitlines():
+        parts = [p.strip() for p in line.split("|")]
+        if len(parts) < 3:
+            continue
+        out.append((parts[0], parts[1] or parts[0], parts[2], parts[3] if len(parts) > 3 else ""))
+    return out
+
+
+# ---------- YouTube ----------
+_ydl = None
+
+
+def yt_search(query, lo, hi):
+    global _ydl
+    key = f"yt:{query}"
+    if key in cache and cache[key] is not None:
+        return cache[key]
+    if _ydl is None:
+        import yt_dlp
+        _ydl = yt_dlp.YoutubeDL({"quiet": True, "extract_flat": True, "skip_download": True, "noplaylist": True})
+    try:
+        info = _ydl.extract_info("ytsearch8:" + query, download=False)
+    except Exception as e:
+        report.append(f"YT ERROR: {query}: {str(e)[:120]}")
+        return None
+    cands = []
+    for e in info.get("entries") or []:
+        d = e.get("duration") or 0
+        if e.get("id") and (d == 0 or lo <= d <= hi):
+            cands.append({"id": e["id"], "t": (e.get("title") or "")[:90], "d": int(d)})
+    # if nothing in range, fall back to the top results
+    if not cands:
+        cands = [{"id": e["id"], "t": (e.get("title") or "")[:90], "d": int(e.get("duration") or 0)} for e in (info.get("entries") or [])[:3] if e.get("id")]
+    cands = cands[:4]
+    cache[key] = cands
+    return cands
+
+
+RANGES = {"theme song intro": (15, 200), "English opening theme": (20, 200), "intro": (15, 200),
+          "intro theme": (15, 200), "commercial jingle": (8, 120)}
+
+
+def yt_items(cid, suffix, block):
+    lo, hi = RANGES.get(suffix, (30, 480))
+    items = []
+    for line in block.strip().splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if "|" in line:
+            label, query = [p.strip() for p in line.split("|", 1)]
+        else:
+            label, query = line, f"{line} {suffix}".strip()
+        media, title = label, ""
+        if " - " in label:
+            media, title = [p.strip() for p in label.split(" - ", 1)]
+        if cid in ("disneysongs", "villains", "renaissance"):
+            movie = DISNEY.get(label)
+            media, title = (movie or "Disney"), label
+            if "|" not in line:
+                query = f"{label} {movie or 'Disney'} song"
+        if cid in ("cartoon80s", "cartoon90s", "cartoon00s", "nick", "cn", "disney", "saturday", "superhero", "pbs", "adult", "sitcom", "toonami"):
+            title = title or "Theme song"
+        if cid == "dub":
+            title = title or "English opening"
+        if cid == "jingles":
+            title = title or "Jingle"
+        cands = yt_search(query, lo, hi)
+        if not cands:
+            report.append(f"YT NO RESULTS: [{cid}] {label}")
+            continue
+        items.append({"id": "yt-" + norm(label)[:40], "src": "yt", "yt": [c["id"] for c in cands],
+                      "ytTitle": cands[0]["t"], "media": media, "title": title or "Theme", "artist": ""})
+    return items
+
+
+DISNEY = {
+ "Let It Go": "Frozen", "Circle of Life": "The Lion King", "Hakuna Matata": "The Lion King",
+ "Under the Sea": "The Little Mermaid", "Part of Your World": "The Little Mermaid", "A Whole New World": "Aladdin",
+ "Friend Like Me": "Aladdin", "Prince Ali": "Aladdin", "Be Our Guest": "Beauty and the Beast",
+ "Beauty and the Beast": "Beauty and the Beast", "Colors of the Wind": "Pocahontas", "Reflection": "Mulan",
+ "I'll Make a Man Out of You": "Mulan", "Go the Distance": "Hercules", "Zero to Hero": "Hercules",
+ "You'll Be in My Heart": "Tarzan", "Two Worlds": "Tarzan", "Can You Feel the Love Tonight": "The Lion King",
+ "I Just Can't Wait to Be King": "The Lion King", "Be Prepared": "The Lion King", "You've Got a Friend in Me": "Toy Story",
+ "When Will My Life Begin": "Tangled", "I See the Light": "Tangled", "How Far I'll Go": "Moana", "You're Welcome": "Moana",
+ "Shiny": "Moana", "We Don't Talk About Bruno": "Encanto", "Surface Pressure": "Encanto", "Into the Unknown": "Frozen II",
+ "Show Yourself": "Frozen II", "Do You Want to Build a Snowman?": "Frozen", "For the First Time in Forever": "Frozen",
+ "Remember Me (Coco)": "Coco", "Un Poco Loco": "Coco", "Try Everything": "Zootopia", "Almost There": "The Princess and the Frog",
+ "Dig a Little Deeper": "The Princess and the Frog", "Friends on the Other Side": "The Princess and the Frog",
+ "The Bare Necessities": "The Jungle Book", "I Wan'na Be Like You": "The Jungle Book", "Chim Chim Cher-ee": "Mary Poppins",
+ "Supercalifragilisticexpialidocious": "Mary Poppins", "A Spoonful of Sugar": "Mary Poppins", "Bibbidi-Bobbidi-Boo": "Cinderella",
+ "When You Wish Upon a Star": "Pinocchio", "Heigh-Ho": "Snow White and the Seven Dwarfs", "Once Upon a Dream": "Sleeping Beauty",
+ "Kiss the Girl": "The Little Mermaid", "Poor Unfortunate Souls": "The Little Mermaid", "Gaston": "Beauty and the Beast",
+ "Belle": "Beauty and the Beast", "Mother Knows Best": "Tangled", "I've Got a Dream": "Tangled",
+ "Hellfire": "The Hunchback of Notre Dame", "Out There": "The Hunchback of Notre Dame", "Arabian Nights": "Aladdin",
+ "Strangers Like Me": "Tarzan", "Son of Man": "Tarzan", "A Girl Worth Fighting For": "Mulan", "Honor to Us All": "Mulan",
+ "I Won't Say (I'm in Love)": "Hercules", "Hawaiian Roller Coaster Ride": "Lilo & Stitch", "This Wish": "Wish",
+ "Waiting on a Miracle": "Encanto", "Mine, Mine, Mine": "Pocahontas", "Savages": "Pocahontas",
+ "Prince Ali (Reprise)": "Aladdin", "Cruella De Vil": "101 Dalmatians", "Trust in Me": "The Jungle Book",
+ "The Mob Song": "Beauty and the Beast", "Oogie Boogie's Song": "The Nightmare Before Christmas",
+ "My Lullaby (The Lion King II)": "The Lion King II", "You're Only Second Rate": "The Return of Jafar",
+ "Rotten to the Core": "Descendants", "What's My Name (Descendants 2)": "Descendants 2", "Evil Like Me": "Descendants",
+ "This Is the Thanks I Get?!": "Wish", "Gaston (Reprise)": "Beauty and the Beast", "Mother Knows Best (Reprise)": "Tangled",
+ "Perfect World (Emperor's New Groove)": "The Emperor's New Groove", "Heffalumps and Woozles": "Winnie the Pooh",
+ "Something There": "Beauty and the Beast", "Just Around the Riverbend": "Pocahontas",
+ "The Bells of Notre Dame": "The Hunchback of Notre Dame", "God Help the Outcasts": "The Hunchback of Notre Dame",
+}
+
+
+def main():
+    # anime pools
+    pools = {"ops": [], "eds": []}
+    for d, q, s, t in parse_anime(spec.ANIME_OPS):
+        it = anime_item(d, q, s, t)
+        if it:
+            pools["ops"].append(it)
+    save_cache()
+    for d, q, s, t in parse_anime(spec.ANIME_EDS):
+        it = anime_item(d, q, s, t)
+        if it:
+            pools["eds"].append(it)
+    save_cache()
+
+    series_items = {}
+    for key, (label, names) in spec.SERIES.items():
+        lst = []
+        for name in names:
+            a = find_anime(name)
+            if not a:
+                report.append(f"SERIES ANIME NOT FOUND: {name}")
+                continue
+            for th in a["themes"]:
+                if th["type"] == "OP" and th["audio"]:
+                    num = th["slug"][2:] or "1"
+                    lst.append({"id": a["slug"] + "-" + th["slug"], "src": "at", "audio": th["audio"],
+                                "media": a["name"], "title": th["title"] or th["slug"], "artist": th["artist"],
+                                "tag": "Opening " + num, "year": a.get("year"), "img": a.get("img")})
+        series_items[key] = lst
+        save_cache()
+
+    yt_cats = {}
+    for cid, (name, suffix, block) in spec.YT.items():
+        yt_cats[cid] = yt_items(cid, suffix, block)
+        save_cache()
+
+    index = []
+    for cid, name, group, kind, p in spec.CATEGORIES:
+        if kind == "anime":
+            items = [i for i in pools[p["pool"]]
+                     if ("tag" not in p or p["tag"] in (i.get("tags") or ""))
+                     and ("years" not in p or (i.get("year") and p["years"][0] <= i["year"] <= p["years"][1]))]
+        elif kind == "series":
+            items = [i for k in p["series"] for i in series_items.get(k, [])]
+        elif kind == "union":
+            seen, items = set(), []
+            for k in p["of"]:
+                for i in yt_cats.get(k, []):
+                    if i["id"] not in seen:
+                        seen.add(i["id"]); items.append(i)
+        else:
+            items = yt_cats.get(cid, [])
+            name = spec.YT[cid][0]
+        # de-dupe by id
+        seen, uniq = set(), []
+        for i in items:
+            if i["id"] in seen:
+                continue
+            seen.add(i["id"]); uniq.append(i)
+        if len(uniq) < 4:
+            report.append(f"CATEGORY TOO SMALL, skipped: {cid} ({len(uniq)})")
+            continue
+        json.dump({"id": cid, "name": name, "group": group, "items": uniq},
+                  open(os.path.join(OUT, cid + ".json"), "w"), ensure_ascii=False)
+        index.append({"id": cid, "name": name, "group": group, "count": len(uniq),
+                      "src": "at" if kind in ("anime", "series") else "yt"})
+    json.dump({"built": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "categories": index},
+              open(os.path.join(OUT, "index.json"), "w"), ensure_ascii=False)
+    save_cache()
+    summary = [f"{c['id']}: {c['count']}" for c in index]
+    open(os.path.join(ROOT, "data", "report.txt"), "w").write(
+        "CATEGORIES\n" + "\n".join(summary) + "\n\nPROBLEMS (" + str(len(report)) + ")\n" + "\n".join(report) + "\n")
+    print("\n".join(summary))
+    print(f"{len(report)} problems")
+
+
+if __name__ == "__main__":
+    main()
