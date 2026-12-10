@@ -311,12 +311,12 @@ def main():
     groups = [(kind_of(c), v) for c, v in yt_cats.items() if kind_of(c) == "song"]
     groups += [("anime", pools["ops"]), ("anime", pools["eds"])] + [("anime", v) for v in series_items.values()]
     groups += [(kind_of(c), v) for c, v in yt_cats.items() if kind_of(c) != "song"]
-    info = bestpart.enrich(groups, cache, report, clean_song, budget_min=float(os.environ.get("BEST_MIN", "45")), save=save_cache)
+    info = bestpart.enrich(groups, cache, report, clean_song, budget_min=float(os.environ.get("BEST_MIN", "95")), save=save_cache)
     allit = {i["id"]: i for _, v in groups for i in v}
     n_pv = sum(1 for i in allit.values() if i.get("pv"))
     n_hm = sum(1 for i in allit.values() if not i.get("pv") and i.get("hm"))
     bp = (f"BEST PART: {n_pv} Apple previews, {n_hm} most-replayed starts, {len(allit) - n_pv - n_hm} from 0:00 "
-          f"(of {len(allit)}); {info['heatmap_missing']} heatmaps still to fetch; {info['apple_calls']} Apple calls this run")
+          f"(of {len(allit)}); {info['heatmap_missing']} songs still to check; {info['apple_calls']} Apple calls this run")
     save_cache()
 
     index = []

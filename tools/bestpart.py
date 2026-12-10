@@ -9,7 +9,9 @@ Results are cached in the shared cache dict:
 import json, re, threading, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-COVER = re.compile(r"(?i)\b(piano|cover|lullab|karaoke|tribute|music box|8[- ]?bit|chiptune|acoustic|guitar|ukulele|metal|rock version|remix|lofi|lo-fi|instrumental version|cello|violin|harp|kalimba|made famous|in the style|originally performed|re-?recorded|workout|dance version|sped up|slowed)\b")
+COVER = re.compile(r"(?i)\b(piano|cover|covers|lullab\w*|karaoke|tribute|music box|8[- ]?bit|chiptune|acoustic|guitar|ukulele|metal|rock version|remix|lofi|lo-fi|instrumental version|cello|violin|harp|kalimba|made famous|in the style|originally performed|re-?recorded|workout|dance version|sped up|slowed|orchestrated|resynthesized|reimagined|arrange[ds]?|arrangement|cinematic|epic version|inspired|collection|anthology|ringtone|marimba|jazz|synthwave|vgm|medley|parody|hit crew|starlite|theme players|tv themes)\b")
+THEME_COVER = re.compile(r"(?i)\b(orchestra|kids|baby|singers|players|band|ensemble|all[- ]stars|tv theme|crew)\b")
+GENERIC = {"theme", "title", "maintheme", "titletheme", "titlescreen", "opening", "intro", "overworld", "maintitle", "themesong"}
 
 
 def norm(s):
@@ -78,7 +80,13 @@ class Apple:
         result = None
         tried_all = True
         for term in terms:
-            res = self.search(term)
+            rk = f"applesr:{term}"
+            if rk in self.cache:
+                res = self.cache[rk]
+            else:
+                res = self.search(term)
+                if res is not None:
+                    self.cache[rk] = [{k: r.get(k) for k in ("wrapperType", "previewUrl", "trackName", "collectionName", "artistName")} for r in res if r.get("previewUrl")]
             if res is None:
                 tried_all = False
                 break
@@ -99,12 +107,19 @@ class Apple:
             blob = norm(track + " " + coll + " " + artist)
             if COVER.search(track + " " + coll + " " + artist):
                 continue
+            if '(from "' in track.lower() and "original" not in coll.lower():
+                continue
             if kind == "theme":
-                ok = ctx and len(ctx) >= 4 and ctx in blob and re.search(r"(?i)theme|intro|opening|main title", track)
+                ok = (ctx and len(ctx) >= 4 and ctx in norm(track + " " + coll) and re.search(r"(?i)theme|intro|opening|main title", track)
+                      and not THEME_COVER.search(artist + " " + coll))
             elif kind == "anime":
                 ok = title_match(title, track) and (ctx[:8] in norm(coll + track) or "anime" in coll.lower() or "soundtrack" in coll.lower() or "opening" in coll.lower())
             else:
-                ok = title_match(title, track) and (not ctx or ctx[:10] in norm(coll + " " + track + " " + artist) or "soundtrack" in coll.lower())
+                generic = norm(title) in GENERIC
+                if ctx:
+                    ok = title_match(title, track) and ctx[:10] in norm(coll) and (not generic or "original" in coll.lower())
+                else:
+                    ok = not generic and strip_track(track) == norm(title) and re.search(r"(?i)original|soundtrack|christmas|special", coll)
             if not ok:
                 continue
             if "reprise" in track.lower() and "reprise" not in (title or "").lower():
@@ -177,13 +192,18 @@ THEME_CATS = {"cartoon80s", "cartoon90s", "cartoon00s", "nick", "cn", "disney", 
 
 def enrich(groups, cache, report, clean_song, budget_min=45, save=None):
     """groups: list of (kind, items). kind in anime|song|theme|None. Adds item['pv'] and item['hm']."""
-    apple = Apple(cache, report, budget_min * 60 * 0.55)
+    import os
+    use_hm = os.environ.get("HEATMAP") == "1"
+    apple = Apple(cache, report, budget_min * 60 * (0.55 if use_hm else 0.97))
     pending_hm = []
     for kind, items in groups:
         for it in items:
             pv = None
             if kind == "song" and it.get("title"):
-                pv = apple.find("song", it["title"], it.get("media", ""))
+                if it["title"] in ("Theme", "Theme song"):
+                    pv = apple.find("song", it.get("media", ""), "")
+                else:
+                    pv = apple.find("song", it["title"], it.get("media", ""))
             elif kind == "theme":
                 pv = apple.find("theme", "", it.get("media", ""))
             elif kind == "anime":
@@ -198,7 +218,8 @@ def enrich(groups, cache, report, clean_song, budget_min=45, save=None):
                 save()
     if save:
         save()
-    heatmaps(pending_hm, cache, report, budget_min * 60 * 0.45)
+    if use_hm:
+        heatmaps(pending_hm, cache, report, budget_min * 60 * 0.45)
     for kind, items in groups:
         for it in items:
             hm = {}
@@ -208,5 +229,6 @@ def enrich(groups, cache, report, clean_song, budget_min=45, save=None):
                     hm[v] = s
             if hm:
                 it["hm"] = hm
-    left = sum(1 for k, items in groups for it in items if it.get("yt") and f"hm:{it['yt'][0]}" not in cache)
+    left = sum(1 for k, items in groups for it in items if k and not it.get("pv") and not any(
+        isinstance(cache.get(x), bool) or cache.get(x) for x in [f"apple:{k}|{it.get('title','')}|{it.get('media','')}"]))
     return {"apple_calls": apple.calls, "heatmap_missing": left}
