@@ -1,0 +1,25 @@
+== AT anime filter
+== AT body head
+
+== AT search
+
+== AT headers
+HTTP/2 503 
+date: Thu, 10 Dec 2026 05:21:43 GMT
+content-type: text/html
+server: cloudflare
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ffwj9J7I3XnVPjj4LKmw1yNn3PewK2XOR6HtW3peOdXsZlvma6GaUrk4qbz58SCX%2FpTyyg5QEvlyAqOo5MMTWQdx30r1tr9Q9%2Ftxcjs83Wfa5DW6bt8wLCjQFB2PixpHDBW%2Fu7R5"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a679cec69cea3956-SEA
+alt-svc: h3=":443"; ma=86400
+
+== AT cors
+== YT
+CenzjSEkDDA 65 DuckTales - Theme Song | Disney+ Throwbacks | Disney+
+YKSU82afy1w 73 DuckTales Theme Song | DuckTales | Disney Channel
+2HTxFfH2TX4 61 DuckTales (1987) Intro
+
+real	0m1.027s
+user	0m0.194s
+sys	0m0.043s
