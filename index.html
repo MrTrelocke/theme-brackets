@@ -35,6 +35,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .cat small{color:var(--mute);font-size:13px}
 .cat.resume{border-color:var(--win)}
 .cat.resume small{color:var(--win)}
+.rwrap{position:relative;display:grid}
+.rwrap .cat{padding-right:52px}
+.quitx{position:absolute;top:8px;right:8px;min-width:36px;height:36px;padding:0 10px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);color:var(--mute);font-size:14px}
+.quitx.sure{background:var(--a);color:#10101a;border-color:var(--a);font-weight:700}
 .sheet{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:14px}
 .sizes{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
 .sizes button{min-width:64px;padding:12px 14px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);font-weight:700}
@@ -266,11 +270,15 @@ function viewHome() {
     <p class="lede">Two songs enter. One leaves. Tap a category to start.</p>
     ${resume.length ? `<h2>Keep going</h2><div class="cats">${resume.map(s => {
       const t = (() => { const keep = S; S = s; const v = totals(); S = keep; return v; })();
-      return `<button class="cat resume" data-go="play-${esc(s.cat)}"><b>${esc(s.name)}</b><small>${t.done} of ${t.total} picks · ${s.items.length} songs</small></button>`; }).join("")}</div>` : ""}
+      return `<div class="rwrap"><button class="cat resume" data-go="play-${esc(s.cat)}"><b>${esc(s.name)}</b><small>${t.done} of ${t.total} picks · ${s.items.length} songs</small></button><button class="quitx" data-quit="${esc(s.cat)}" aria-label="Quit this bracket">✕</button></div>`; }).join("")}</div>` : ""}
     ${Object.entries(groups).map(([g, cs]) => `<h2>${esc(g)}</h2><div class="cats">${cs.map(c =>
       `<button class="cat" data-go="setup-${esc(c.id)}"><b>${esc(c.name)}</b><small>${c.count} songs</small></button>`).join("")}</div>`).join("")}
     <p class="lede" style="margin-top:30px;font-size:13px">Updated ${esc(INDEX.built)}. Songs play from YouTube.</p>`;
   app.querySelectorAll("[data-go]").forEach(b => b.onclick = () => go(b.dataset.go));
+  app.querySelectorAll("[data-quit]").forEach(b => b.onclick = () => {
+    if (b.dataset.sure) { dropSave(b.dataset.quit); viewHome(); }
+    else { b.dataset.sure = 1; b.textContent = "Quit?"; b.classList.add("sure"); setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = "✕"; b.classList.remove("sure"); } }, 3000); }
+  });
   scrollTo(0, 0);
 }
 
@@ -339,8 +347,14 @@ function viewPlay(id) {
     <div class="tools">
       <button id="undo" ${S.hist.length ? "" : "disabled style='opacity:.4'"}>↶ Undo</button>
       <button id="tree">Bracket view</button>
+      <button id="quitp" style="color:var(--a)">Quit bracket</button>
     </div>`;
   $("#back").onclick = () => go("");
+  $("#quitp").onclick = () => {
+    const q = $("#quitp");
+    if (q.dataset.sure) { stopAll(); now = null; dropSave(id); S = null; go(""); }
+    else { q.dataset.sure = 1; q.textContent = "Tap again to quit"; }
+  };
   $("#tree").onclick = () => go("tree-" + id);
   $("#undo").onclick = () => { if (!S.hist.length) return; undo(); viewPlay(id); };
   $("#auto").onchange = e => { autoplay = e.target.checked; store.set("tb:auto", autoplay); };
