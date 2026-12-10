@@ -9,8 +9,26 @@ Results are cached in the shared cache dict:
 import json, re, threading, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-COVER = re.compile(r"(?i)\b(piano|cover|covers|lullab\w*|karaoke|tribute|music box|8[- ]?bit|chiptune|acoustic|guitar|ukulele|metal|rock version|remix|lofi|lo-fi|instrumental version|cello|violin|harp|kalimba|made famous|in the style|originally performed|re-?recorded|workout|dance version|sped up|slowed|orchestrated|resynthesized|reimagined|arrange[ds]?|arrangement|cinematic|epic version|inspired|collection|anthology|ringtone|marimba|jazz|synthwave|vgm|medley|parody|hit crew|starlite|theme players|tv themes)\b")
+COVER = re.compile(r"(?i)\b(piano|cover|covers|lullab\w*|karaoke|tribute|music box|8[- ]?bit|chiptune|acoustic|guitar|ukulele|metal|rock version|remix|lofi|lo-fi|instrumental version|cello|violin|harp|kalimba|made famous|in the style|originally performed|re-?recorded|workout|dance version|sped up|slowed|orchestrated|resynthesized|reimagined|arrange[ds]?|arrangement|cinematic|epic version|inspired|collection|anthology|ringtone|marimba|jazz|synthwave|vgm|medley|parody|hit crew|starlite|theme players|tv themes|symphonic|outatime|movie magic|london music works|vitamin string|performs?|restrung|century of|kidzone|geek music|voiceplay|dominik hauser|twenty cent crush|theme from the)\b")
 THEME_COVER = re.compile(r"(?i)\b(orchestra|kids|baby|singers|players|band|ensemble|all[- ]stars|tv theme|crew)\b")
+LANG = re.compile(r"(?i)\b(portuguese|spanish|espa\u00f1ol|latino|english ver|english version|french|german|italian|russian|acapella|a cappella|tv tunes|saturday morning)\b")
+COMP = re.compile(r"(?i)\bvol\.?\s*\d|greatest|best of|nostalgia|hits\b|anime songs|essentials|ultimate|beats\b|sleep|chill|relax")
+OFFICIAL = re.compile(r"(?i)original|soundtrack|\bo\.?s\.?t\b|\bscore\b|tv anime|motion picture|television|tv series|animated series")
+XMAS = re.compile(r"(?i)christmas|grinch|rudolph|polar express|nightmare before|frosty|santa|snowman|home alone|\belf\b")
+NOT_TV = re.compile(r"(?i)motion picture|movie|film|musical|cast|christmas|live in|halloween")
+
+
+def coll_start(c):
+    c = re.sub(r"\([^)]*\)|\[[^\]]*\]|\s-\s(single|ep)\s*$", " ", c or "", flags=re.I)
+    return norm(re.sub(r"(?i)^\s*the\s+", "", c))
+
+
+def coll_core(c):
+    c = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", c or "")
+    c = re.split(r"\s[-\u2013\u2014]\s|[:,]", c)[0]
+    return norm(re.sub(r"(?i)^\s*the\s+", "", c))
+
+
 GENERIC = {"theme", "title", "maintheme", "titletheme", "titlescreen", "opening", "intro", "overworld", "maintitle", "themesong"}
 
 
@@ -66,7 +84,7 @@ class Apple:
             time.sleep(5)
             return None
 
-    def find(self, kind, title, context):
+    def find(self, kind, title, context, hint=""):
         """kind: song (title + movie/game), theme (show theme song), anime (song from YT title + show)."""
         key = f"apple:{kind}|{title}|{context}"
         if key in self.cache:
@@ -90,36 +108,43 @@ class Apple:
             if res is None:
                 tried_all = False
                 break
-            result = self.pick(kind, title, context, res)
+            result = self.pick(kind, title, context, res, hint)
             if result:
                 break
         if result or tried_all:
             self.cache[key] = result or False
         return result
 
-    def pick(self, kind, title, context, results):
-        ctx = core(context)
+    def pick(self, kind, title, context, results, hint=""):
+        """Strict: only official releases. A cover is worse than no preview."""
+        media = re.sub(r"(?i)^the\s+", "", re.sub(r"\([^)]*\)", " ", context or "")).strip()
+        mn = norm(media)
+        has_year = bool(re.search(r"\((19|20)\d\ds?\)", context or ""))
         best = None
         for r in results:
             if r.get("wrapperType") != "track" or not r.get("previewUrl"):
                 continue
             track, coll, artist = r.get("trackName", ""), r.get("collectionName", ""), r.get("artistName", "")
-            blob = norm(track + " " + coll + " " + artist)
-            if COVER.search(track + " " + coll + " " + artist):
+            if COVER.search(track + " " + coll + " " + artist) or LANG.search(track + " " + coll) or (COMP.search(coll) and not OFFICIAL.search(coll)):
                 continue
-            if '(from "' in track.lower() and "original" not in coll.lower():
-                continue
+            official = bool(OFFICIAL.search(coll))
+            ccore = coll_core(coll)
             if kind == "theme":
-                ok = (ctx and len(ctx) >= 4 and ctx in norm(track + " " + coll) and re.search(r"(?i)theme|intro|opening|main title", track)
-                      and not THEME_COVER.search(artist + " " + coll))
+                if has_year or len(mn) < 4:
+                    continue
+                ok = (ccore == mn and not NOT_TV.search(coll) and (official or norm(artist) == mn)) and (
+                    re.search(r"(?i)theme|intro|opening|main title", track) or strip_track(track) == mn)
             elif kind == "anime":
-                ok = title_match(title, track) and (ctx[:8] in norm(coll + track) or "anime" in coll.lower() or "soundtrack" in coll.lower() or "opening" in coll.lower())
+                ok = title_match(title, track) and mn not in norm(track) and norm(title) not in mn and norm(title) not in ("shippuden", "opening", "ending") and (
+                    (len(mn) >= 4 and mn in norm(coll) and official)
+                    or (len(norm(artist)) >= 3 and norm(artist) in norm(hint)))
             else:
                 generic = norm(title) in GENERIC
-                if ctx:
-                    ok = title_match(title, track) and ctx[:10] in norm(coll) and (not generic or "original" in coll.lower())
+                if mn:
+                    ok = title_match(title, track) and len(mn) >= 3 and coll_start(coll).startswith(mn) and official and (not generic or "original" in coll.lower())
                 else:
-                    ok = not generic and strip_track(track) == norm(title) and re.search(r"(?i)original|soundtrack|christmas|special", coll)
+                    tn = norm(re.sub(r"(?i)^the\s+", "", title or ""))
+                    ok = not generic and strip_track(track) == norm(title) and official and (coll_start(coll).startswith(tn) or XMAS.search(coll))
             if not ok:
                 continue
             if "reprise" in track.lower() and "reprise" not in (title or "").lower():
@@ -209,7 +234,7 @@ def enrich(groups, cache, report, clean_song, budget_min=45, save=None):
             elif kind == "anime":
                 song = clean_song(it.get("ytTitle", ""), it.get("media", ""))
                 if song and len(song) >= 3:
-                    pv = apple.find("anime", song, it.get("media", ""))
+                    pv = apple.find("anime", song, it.get("media", ""), it.get("ytTitle", ""))
             if pv:
                 it["pv"] = pv
             if it.get("yt"):
