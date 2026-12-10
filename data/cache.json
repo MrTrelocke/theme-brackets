@@ -1,4 +1,2134 @@
 {
+"apple:song|(I've Had) The Time of My Life|Dirty Dancing": {
+"a": "Bill Medley & Jennifer Warnes",
+"c": "Dirty Dancing (Original Motion Picture Soundtrack)",
+"t": "(I've Had) The Time of My Life",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/f3/49/41f34968-bfb6-7253-58f6-e2d56b0e0979/mzaf_6987448208011331365.plus.aac.p.m4a"
+},
+"apple:song|5 PM|Animal Crossing": {
+"a": "VGR",
+"c": "5pm (From \"Animal Crossing: New Horizons\") - Single",
+"t": "5pm (From \"Animal Crossing: New Horizons\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/75/15/f6/7515f662-54e5-d910-7d5a-a6393dc2e4a7/mzaf_10762032903888587527.plus.aac.p.m4a"
+},
+"apple:song|A Girl Worth Fighting For|Mulan": {
+"a": "Lea Salonga, Harvey Fierstein, Matthew Wilder, James Hong & Jerry Tondo",
+"c": "Mulan (Original Motion Picture Soundtrack)",
+"t": "A Girl Worth Fighting For",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/59/94/ea599430-4d42-6dcd-764f-d5855d1246b7/mzaf_8149914588293128996.plus.aac.p.m4a"
+},
+"apple:song|A Spoonful of Sugar|Mary Poppins": {
+"a": "Julie Andrews",
+"c": "Mary Poppins (Original Motion Picture Soundtrack)",
+"t": "A Spoonful of Sugar",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/b8/37/47b83725-1250-df80-fec5-fb65642038b3/mzaf_15597766621347787368.plus.aac.p.m4a"
+},
+"apple:song|A Whole New World|Aladdin": {
+"a": "Lea Salonga & Brad Kane",
+"c": "Aladdin (Original Motion Picture Soundtrack)",
+"t": "A Whole New World (Soundtrack Version)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/50/22/7e5022ce-974d-8a47-efda-efe789cd206c/mzaf_16690203909300285497.plus.aac.p.m4a"
+},
+"apple:song|Accidentally in Love|Shrek 2": {
+"a": "Counting Crows",
+"c": "Shrek 2 (Original Motion Picture Soundtrack)",
+"t": "Accidentally In Love",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/22/84/2c22841f-e537-04ab-66c7-161bf4ed82a3/mzaf_1236889440739051979.plus.aac.p.m4a"
+},
+"apple:song|All Star|Shrek": {
+"a": "Smash Mouth",
+"c": "Shrek (Original Motion Picture Soundtrack)",
+"t": "All Star",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/2c/42/8b2c42eb-a194-0327-eeb4-caaaa14ee61b/mzaf_13415710220894021381.plus.aac.p.m4a"
+},
+"apple:song|Almost There|The Princess and the Frog": {
+"a": "Anika Noni Rose",
+"c": "The Princess and The Frog (Original Motion Picture Soundtrack)",
+"t": "Almost There",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/0f/ce/e70fce2c-c327-acdd-a49b-182a7ec181e4/mzaf_10309733178135175725.plus.aac.p.m4a"
+},
+"apple:song|Also Sprach Zarathustra|2001: A Space Odyssey": {
+"a": "Jon Benjamin - Jazz Daredevil",
+"c": "The Soundtrack Collection",
+"t": "Also Sprach Zarathustra (Theme from 2001: A Space Odyssey)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/78/93/6378934e-8612-bf61-1b3b-44445dff854f/mzaf_633644615542408174.plus.aac.p.m4a"
+},
+"apple:song|Andross|Star Fox 64": {
+"a": "Star Fox 64",
+"c": "Andross - Single",
+"t": "Andross",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6b/89/0d/6b890df7-e2a9-5cc6-0f3c-fb6b2f342558/mzaf_3492036494267461196.plus.aac.p.m4a"
+},
+"apple:song|Answers|Final Fantasy XIV": {
+"a": "Nobuo Uematsu",
+"c": "Before Meteor FINAL FANTASY XIV (Original Soundtrack)",
+"t": "Answers",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/c1/f4/4bc1f448-8495-ef5a-ba94-8869b97df397/mzaf_8371101757049439199.plus.aac.p.m4a"
+},
+"apple:song|Anthem|Top Gun": {
+"a": "Michael Abels",
+"c": "Us (Original Motion Picture Soundtrack)",
+"t": "Anthem",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/22/25/422225a4-7d4f-a9c9-a330-2348ac714970/mzaf_8156534198219137575.plus.aac.p.m4a"
+},
+"apple:song|Aquatic Ambience|Donkey Kong Country": {
+"a": "Voltz Supreme",
+"c": "Synth VGM Remixes, Vol. 3 (Underwater & Slightly Moist Themes, Pt. 2)",
+"t": "Aquatic Ambience (Donkey Kong Country)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/5e/5e/195e5e13-fa60-e832-96c4-56a06a3b0a40/mzaf_17857316465798236858.plus.aac.p.m4a"
+},
+"apple:song|Arabian Nights|Aladdin": {
+"a": "Bruce Adler",
+"c": "Aladdin (Original Motion Picture Soundtrack) [Special Edition]",
+"t": "Arabian Nights (Soundtrack Version)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/81/d9/c081d9ff-9617-1cfe-e561-34d8f231722f/mzaf_16279470870491364576.plus.aac.p.m4a"
+},
+"apple:song|Area Zero|Scarlet/Violet": {
+"a": "nd music & Toby Fox",
+"c": "Area Zero - Cinematic Arrangement (From Pokémon Scarlet / Violet) - Single",
+"t": "Area Zero - Cinematic Arrangement (From Pokémon Scarlet / Violet)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/b0/ee/78b0eec3-9ae7-25a5-515d-015ce9a356b1/mzaf_2165879467294645633.plus.aac.p.m4a"
+},
+"apple:song|Arrival to Earth|Transformers": {
+"a": "Steve Jablonsky",
+"c": "Transformers: The Score",
+"t": "Arrival to Earth",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/cf/3b/d1cf3b58-d185-0b16-5624-6c250b08e9d6/mzaf_17928507201768523864.plus.aac.p.m4a"
+},
+"apple:song|At Doom's Gate|DOOM": {
+"a": "Mick Gordon",
+"c": "DOOM (Original Game Soundtrack)",
+"t": "At Doom's Gate",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/4b/4e/074b4eeb-c392-249c-dc0b-edd2274c1caf/mzaf_11574578213051846113.plus.aac.p.m4a"
+},
+"apple:song|Athletic|Yoshi's Island": {
+"a": "NoteBlock",
+"c": "Athletic (From \"Yoshi's Island\") - Single",
+"t": "Athletic (From \"Yoshi's Island\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b0/18/f0/b018f085-4962-8d5c-a02f-2c6a4a5987e4/mzaf_11220732644758040861.plus.aac.p.m4a"
+},
+"apple:song|Axel F|Beverly Hills Cop": {
+"a": "Movie Magic Instrumental",
+"c": "Beverly Hills Cop (Music from the Original Motion Picture Soundtrack) - EP",
+"t": "Axel F (Instrumental)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/66/30/b56630bd-e35b-d883-4cf4-98152669980e/mzaf_4745214379081813807.plus.aac.p.m4a"
+},
+"apple:song|Baby Park|Mario Kart Double Dash": {
+"a": "Arcade Player",
+"c": "Mario Kart, Double Dash!!, The Themes",
+"t": "Baby Park (From \"Mario Kart Double Dash!!\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a5/1b/b2/a51bb22c-202f-aea1-4261-624a5d199151/mzaf_15552584233988108314.plus.aac.p.m4a"
+},
+"apple:song|Ballad of the Goddess|Zelda: Skyward Sword": {
+"a": "I AM ERROR",
+"c": "The Legend of Zelda: Skyward Sword",
+"t": "Ballad of the Goddess",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/b7/3f/c2b73f54-7042-1125-4170-83eb9aae2bc5/mzaf_3975034318596404720.plus.aac.p.m4a"
+},
+"apple:song|Battle Frontier Brain|Emerald": {
+"a": "GaMetal",
+"c": "Battle! Frontier Brain (Pokémon Emerald) [feat. Jonny Atma] - Single",
+"t": "Battle! Frontier Brain (Pokémon Emerald) [feat. Jonny Atma]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/66/49/a8664971-7bcb-8443-fe99-3e893b8d8563/mzaf_6531284753006768264.plus.aac.p.m4a"
+},
+"apple:song|Battle!!|Xenoblade 2": {
+"a": "Kenji Hiramatsu",
+"c": "Xenoblade Chronicles 2 (Original Soundtrack)",
+"t": "Battle!!",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a4/ba/0b/a4ba0b13-e5b2-fefc-2e98-3b52b26bf89a/mzaf_4689113051658843347.plus.aac.p.m4a"
+},
+"apple:song|Be Our Guest|Beauty and the Beast": {
+"a": "Angela Lansbury, Jerry Orbach, The Chorus of Beauty and the Beast & Disney",
+"c": "Beauty and the Beast (Original Motion Picture Soundtrack)",
+"t": "Be Our Guest",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/db/c3/77dbc3a7-331d-7588-a255-737ffa12428a/mzaf_2142079232165998274.plus.aac.p.m4a"
+},
+"apple:song|Be Prepared|The Lion King": {
+"a": "Jeremy Irons, Whoopi Goldberg, Cheech Marin & Jim Cummings",
+"c": "The Lion King (Original Motion Picture Soundtrack)",
+"t": "Be Prepared",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/54/39/a65439bd-2417-7aea-3f4a-b9e1650f2345/mzaf_13894067459259204139.plus.aac.p.m4a"
+},
+"apple:song|Beauty and the Beast|Beauty and the Beast": {
+"a": "Peabo Bryson & Céline Dion",
+"c": "Beauty and the Beast (Original Motion Picture Soundtrack)",
+"t": "Beauty and the Beast (Duet)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/06/a3/8b06a35e-42b2-56c2-5080-8f85e3c6ed20/mzaf_3735157669545780232.plus.aac.p.m4a"
+},
+"apple:song|Belle|Beauty and the Beast": {
+"a": "Paige O'Hara, RICHARD WHITE/JESSE CORTI & The Chorus of Beauty and the Beast",
+"c": "Beauty and the Beast (Soundtrack from the Motion Picture)",
+"t": "Belle",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/14/15/89141553-41c5-d805-a048-46b10b900a3d/mzaf_4999339466592145511.plus.aac.p.m4a"
+},
+"apple:song|Bibbidi-Bobbidi-Boo|Cinderella": {
+"a": "Helena Bonham Carter",
+"c": "Cinderella (Original Motion Picture Soundtrack)",
+"t": "Bibbidi-Bobbidi-Boo (The Magic Song)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/45/36/d6453689-8311-ed1f-ce3e-65f42bd4fe1b/mzaf_10822625277449902793.plus.aac.p.m4a"
+},
+"apple:song|Big Blue|F-Zero": {
+"a": "Qumu",
+"c": "Big Blue (From \"F-Zero\") - Single",
+"t": "Big Blue (From \"F-Zero\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/d4/9d/99d49de6-568e-d780-7c46-eb88f8e88c7d/mzaf_1926608032195289429.plus.aac.p.m4a"
+},
+"apple:song|Blow Me Away|Halo 2": {
+"a": "Breaking Benjamin",
+"c": "Halo 2, Vol. 1 (Original Soundtrack)",
+"t": "Blow Me Away",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/fc/b9/e1fcb91b-1961-34a4-2561-4e8a7e1088f8/mzaf_12044705347423518164.plus.aac.p.m4a"
+},
+"apple:song|Bob-omb Battlefield|Super Mario 64": {
+"a": "Super Mario 64 & GMB Sound Team",
+"c": "Bob-Omb Battlefield (From \"Super Mario 64 GMB Cinematic Soundtrack\") - Single",
+"t": "Bob-Omb Battlefield (From \"Super Mario 64 GMB Cinematic Soundtrack\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/38/d8/59/38d859b0-4495-d049-cd1e-ca8d795cea29/mzaf_4593560131481951754.plus.aac.p.m4a"
+},
+"apple:song|Bowser's Theme|Super Mario 64": {
+"a": "Super Mario 64 & GMB Sound Team",
+"c": "Bowser's Theme (From \"Super Mario 64 GMB Cinematic Soundtrack\") - Single",
+"t": "Bowser's Theme (From \"Super Mario 64 GMB Cinematic Soundtrack\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/4a/23/8e/4a238e28-1734-e044-a188-c7f1fbd43e05/mzaf_6337781825701632796.plus.aac.p.m4a"
+},
+"apple:song|Break Free|Super Mario Odyssey": {
+"a": "The Greatest Bits",
+"c": "Super Mario Odyssey",
+"t": "Break Free (Lead the Way)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/3b/d1/0a3bd18d-15fc-58af-fb9e-d79111355d33/mzaf_12430275141830952837.plus.aac.p.m4a"
+},
+"apple:song|Brinstar|Metroid": {
+"a": "Luminist",
+"c": "Metroid: Resynthesized",
+"t": "Brinstar",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/00/25/b60025ce-eb66-b85d-7e14-2ee68ed4dda4/mzaf_636147301966952673.plus.aac.p.m4a"
+},
+"apple:song|Built to Scale|Rhythm Heaven": {
+"a": "Arcade Player",
+"c": "Rhythm Heaven: Iconic Themes, Vol. 2",
+"t": "Built to Scale (From \"Rhythm Heaven\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/b3/53/2bb35387-4b6b-c9e0-0401-da13bdfdba23/mzaf_15181550102465525173.plus.aac.p.m4a"
+},
+"apple:song|Butter Building|Kirby": {
+"a": "Whaleinator",
+"c": "Butter Building (From \"Kirby's Adventure\") - Single",
+"t": "Butter Building (From \"Kirby's Adventure\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f1/7f/ad/f17fadb1-e0cf-5177-a1de-34a5d30202a8/mzaf_8582262848372610275.plus.aac.p.m4a"
+},
+"apple:song|Calamity Ganon|Zelda: Breath of the Wild": false,
+"apple:song|Can You Feel the Love Tonight|The Lion King": {
+"a": "Beyoncé, Donald Glover, Billy Eichner & Seth Rogen",
+"c": "The Lion King (Original Motion Picture Soundtrack)",
+"t": "Can You Feel the Love Tonight",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/f0/ba/dbf0bac1-2862-176d-b6c8-d5fca4835558/mzaf_13724452681255743958.plus.aac.p.m4a"
+},
+"apple:song|Can You Hear the Music|Oppenheimer": {
+"a": "Ludwig Göransson",
+"c": "Oppenheimer (Original Motion Picture Soundtrack)",
+"t": "Can You Hear the Music",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/b0/b8/0db0b839-4fbc-2bb6-e280-3c9dc1302cf2/mzaf_12466660795519790459.plus.aac.p.m4a"
+},
+"apple:song|Champion Alder|Black/White": {
+"a": "Kunning Fox",
+"c": "Back to Unova, Vol. II (Music from \"Pokémon Black & White\")",
+"t": "Champion Alder",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/99/57/f3995701-f952-aa7b-2fa0-0084a2d51ca2/mzaf_2485874184967798330.plus.aac.p.m4a"
+},
+"apple:song|Champion Battle|Red/Blue": {
+"a": "gabocarina96",
+"c": "VGM Covers, Vol. 1",
+"t": "Champion Battle (From \"Pokémon Red/Blue\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7a/bd/33/7abd337c-ee94-bd1d-4a1b-d1783f5acc04/mzaf_6161813620992742243.plus.aac.p.m4a"
+},
+"apple:song|Champion Cynthia|Diamond/Pearl": {
+"a": "Arcade Player",
+"c": "Pokémon Diamond, Pearl: Iconic Themes",
+"t": "Champion Cynthia (From \"Pokémon: Diamond, Pearl\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/68/08/6768080f-bfd5-f3ea-bc96-99e33fb4076a/mzaf_15946304360684229982.plus.aac.p.m4a"
+},
+"apple:song|Champion Diantha|X/Y": false,
+"apple:song|Champion Geeta|Scarlet/Violet": false,
+"apple:song|Champion Lance|Gold/Silver": {
+"a": "Rod Herold",
+"c": "Champion Lance (From \"Pokemon Gold / Silver / Crystal\") - Single",
+"t": "Champion Lance (From \"Pokemon Gold / Silver / Crystal\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/db/2d/b3db2d1d-5172-35ec-1ca5-4f031cabf423/mzaf_5458117484808897585.plus.aac.p.m4a"
+},
+"apple:song|Champion Leon|Sword/Shield": false,
+"apple:song|Champion Steven|Ruby/Sapphire": {
+"a": "Yendorami",
+"c": "Champion Steven (From \"Pokémon Ruby & Sapphire\") - Single",
+"t": "Champion Steven (From \"Pokémon Ruby & Sapphire\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/dc/17/eedc177a-f7a5-1786-d9bc-7b38d294e859/mzaf_13557424166878048128.plus.aac.p.m4a"
+},
+"apple:song|Checker Knights|Kirby Air Ride": {
+"a": "Goodknight Productions",
+"c": "Kirby Game Series Music, Vol. 2",
+"t": "Checker Knights (From \"Kirby Air Ride\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/95/87/6b958762-1c58-0325-b71c-2072cc9b57ad/mzaf_14226693871752214218.plus.aac.p.m4a"
+},
+"apple:song|Chim Chim Cher-ee|Mary Poppins": {
+"a": "Dick Van Dyke, Julie Andrews, Karen Dotrice & Matthew Garber",
+"c": "Mary Poppins (Original Motion Picture Soundtrack)",
+"t": "Chim Chim Cher-ee",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/b2/2d/28b22d69-99f4-3044-1e96-16762e6ce9e8/mzaf_16543048555689218279.plus.aac.p.m4a"
+},
+"apple:song|Cipher Admin|Colosseum": false,
+"apple:song|Circle of Life|The Lion King": {
+"a": "Carmen Twillie & Lebo M",
+"c": "The Lion King (Original Motion Picture Soundtrack)",
+"t": "Circle of Life",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/29/55/d229559e-5fc7-7cb0-2567-847ec15feabc/mzaf_2397341119625965340.plus.aac.p.m4a"
+},
+"apple:song|Clock Town|Zelda: Majora's Mask": {
+"a": "Tim de Man",
+"c": "Hyrule Highlands - Celtic Zelda",
+"t": "Clock Town (From \"the Legend of Zelda: Majora's Mask\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/fe/01/aafe012b-17ae-be68-c0a8-98dd5135b332/mzaf_9950746541564111267.plus.aac.p.m4a"
+},
+"apple:song|Clubbed to Death|The Matrix": {
+"a": "Robert D",
+"c": "The Very Best of Sci - Fi & Fantasy (From Sucker Punch to V for Vendetta) [Original Motion Picture Soundtrack]",
+"t": "Clubbed to Death (From \"the Matrix\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/52/03/9552039f-af38-7346-4652-ff24e7357c8e/mzaf_2511656241597951242.plus.aac.p.m4a"
+},
+"apple:song|Coconut Mall|Mario Kart Wii": {
+"a": "Arcade Player",
+"c": "Mario Kart Wii, The Themes",
+"t": "Coconut Mall (From \"Mario Kart Wii\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/3d/3a/ad3d3a73-ecf7-defb-2ac0-6141c0214c3d/mzaf_3165756212548275298.plus.aac.p.m4a"
+},
+"apple:song|Colors of the Wind|Pocahontas": {
+"a": "Judy Kuhn",
+"c": "Pocahontas (Original Motion Picture Soundtrack)",
+"t": "Colors of the Wind",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/90/b2/d390b2ea-9501-cd3b-b4be-238d63a51c5f/mzaf_10571805724917504432.plus.aac.p.m4a"
+},
+"apple:song|Come and Get Your Love|Guardians of the Galaxy": {
+"a": "Twinkle Twinkle Little Rock Star",
+"c": "Lullaby Versions of Guardians of the Galaxy Soundtrack",
+"t": "Come and Get Your Love",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/2c/dc/d22cdc5e-853d-dfde-b93a-7d772b7ba392/mzaf_3076330888062237604.plus.aac.p.m4a"
+},
+"apple:song|Concerning Hobbits|The Lord of the Rings": {
+"a": "Howard Shore",
+"c": "The Lord of the Rings: The Fellowship of the Ring (Original Motion Picture Soundtrack)",
+"t": "Concerning Hobbits",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/1e/2c/cd1e2c74-a074-aa60-ec24-8abee7dcec43/mzaf_12399500222028997548.plus.aac.p.m4a"
+},
+"apple:song|Confronting Myself|Celeste": {
+"a": "Lena Raine",
+"c": "Celeste (Original Soundtrack)",
+"t": "Confronting Myself",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/09/4f/23094f87-80f7-4749-bf53-1f6005d1d73f/mzaf_1722975273397176968.plus.aac.p.m4a"
+},
+"apple:song|Corneria|Star Fox": {
+"a": "GaMetal",
+"c": "Corneria (Star Fox) [feat. Jonny Atma] - Single",
+"t": "Corneria (Star Fox) [feat. Jonny Atma]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/e1/c3/4de1c307-430f-ce66-f2bc-44988df0d465/mzaf_1837637689545923806.plus.aac.p.m4a"
+},
+"apple:song|Cruella De Vil|101 Dalmatians": {
+"a": "Bill Lee",
+"c": "101 Dalmatians (Original Motion Picture Soundtrack)",
+"t": "Cruella de Vil",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/84/71/ba84714b-f12d-78ff-9b70-f613b3bc3124/mzaf_11213904518377472886.plus.aac.p.m4a"
+},
+"apple:song|Culex|Super Mario RPG": false,
+"apple:song|DK Rap|Donkey Kong 64": {
+"a": "Player2",
+"c": "DK Rap (From \"Donkey Kong 64\") - Single",
+"t": "DK Rap (From \"Donkey Kong 64\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/da/c2/dadac26b-bfd6-1d16-a6bf-c2bdf9f1b5dd/mzaf_16819535427131444320.plus.aac.p.m4a"
+},
+"apple:song|DUET|Omori": {
+"a": "Omori",
+"c": "Omori (Original Game Soundtrack), Pt.3",
+"t": "Duet",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/9c/8b/229c8b3b-a580-0fc9-f8d2-ce61ce4c65bb/mzaf_5967027352260576931.plus.aac.p.m4a"
+},
+"apple:song|Dancing Mad|Final Fantasy VI": {
+"a": "Nobuo Uematsu",
+"c": "FINAL FANTASY VI (Original Soundtrack)",
+"t": "Dancing Mad",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/24/db/7924dbd8-7513-8d32-172c-95dc8f7c7982/mzaf_8090049707533373738.plus.aac.p.m4a"
+},
+"apple:song|Danger Zone|Top Gun": {
+"a": "Kenny Loggins",
+"c": "Top Gun (Original Motion Picture Soundtrack) [Special Expanded Edition]",
+"t": "Danger Zone",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/c8/19/8dc81935-5620-0b29-3f4c-acc3f6479796/mzaf_14998514993249023640.plus.aac.p.m4a"
+},
+"apple:song|Dark Messenger|Final Fantasy IX": {
+"a": "Enrico Deiana",
+"c": "Desiderium (Music Inspired by Final Fantasy)",
+"t": "Dark Messenger (From \"Final Fantasy IX\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/48/c8/2a/48c82a86-f581-f0c8-b987-72410b34c0f2/mzaf_14207876988325829326.plus.aac.p.m4a"
+},
+"apple:song|Dearly Beloved|Kingdom Hearts": {
+"a": "Yoko Shimomura",
+"c": "KINGDOM HEARTS - III, II.8, Unchained χ & Union χ [Cross] (Original Soundtrack)",
+"t": "Dearly Beloved (KINGDOM HEARTS III Version)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/1e/5b/1e1e5b10-4766-a20d-cade-48415eaa2cff/mzaf_4095589571992821103.plus.aac.p.m4a"
+},
+"apple:song|Delfino Plaza|Super Mario Sunshine": {
+"a": "PPF",
+"c": "Delfino Plaza (Super Mario Sunshine) - Single",
+"t": "Delfino Plaza (Super Mario Sunshine)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/cf/24/7ccf24c9-5d00-e887-7539-5323f99ca8a3/mzaf_6928105097741905620.plus.aac.p.m4a"
+},
+"apple:song|Demise|Zelda: Skyward Sword": {
+"a": "Arcade Player",
+"c": "Zelda, The Legendary Themes, Vol. 10",
+"t": "Demise (From \"the Legend of Zelda, Skyward Sword\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/74/70/1d74703a-7e46-8bc9-edd9-2fbe8a2ddd64/mzaf_2002138782950743763.plus.aac.p.m4a"
+},
+"apple:song|Demon King Ganondorf|Zelda: Tears of the Kingdom": false,
+"apple:song|Derezzed|Tron: Legacy": {
+"a": "Daft Punk",
+"c": "TRON: Legacy (Original Motion Picture Soundtrack)",
+"t": "Derezzed",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/31/b2/b031b227-88da-3dee-05fe-520b96f30285/mzaf_8299314304356888270.plus.aac.p.m4a"
+},
+"apple:song|Devils Never Cry|Devil May Cry 3": {
+"a": "Capcom Sound Team",
+"c": "Devil May Cry 3 (Original Soundtrack)",
+"t": "\"DEVILS NEVER CRY\"(スタッフロール)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/33/04/e73304ce-7bf6-a8a3-6915-755b5f9ef639/mzaf_14125383101449035043.plus.aac.p.m4a"
+},
+"apple:song|Dig a Little Deeper|The Princess and the Frog": {
+"a": "Jenifer Lewis",
+"c": "The Princess and The Frog (Original Motion Picture Soundtrack)",
+"t": "Dig a Little Deeper (feat. The Pinnacle Gospel Choir)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/cd/d2/1bcdd28d-6785-ec8e-ec84-58a62fe1bc94/mzaf_2060122266027870040.plus.aac.p.m4a"
+},
+"apple:song|Dire, Dire Docks|Super Mario 64": {
+"a": "Super Mario 64 & GMB Sound Team",
+"c": "Dire Dire Docks (From \"Super Mario 64 GMB Cinematic Soundtrack\") - Single",
+"t": "Dire Dire Docks (From \"Super Mario 64 GMB Cinematic Soundtrack\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/36/e7/73/36e7737d-f931-9996-37a4-436a06149771/mzaf_3816506958295968528.plus.aac.p.m4a"
+},
+"apple:song|Do You Want to Build a Snowman?|Frozen": {
+"a": "Kristen Bell, Agatha Lee Monn & Katie Lopez",
+"c": "Frozen (Original Motion Picture Soundtrack)",
+"t": "Do You Want to Build a Snowman?",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/ff/40/c4ff4047-0d40-85f8-f67a-e95410fe9227/mzaf_7104381620048921689.plus.aac.p.m4a"
+},
+"apple:song|Don't Deal with the Devil|Cuphead": {
+"a": "Kristofer Maddigan",
+"c": "Cuphead (Original Soundtrack)",
+"t": "Don't Deal with the Devil (Instrumental)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/4f/6d/1e4f6d98-bcb9-038b-5657-b505f6babf1d/mzaf_1524007277835918845.plus.aac.p.m4a"
+},
+"apple:song|Don't You (Forget About Me)|The Breakfast Club": {
+"a": "Simple Minds",
+"c": "The Breakfast Club",
+"t": "Don't You (Forget About Me)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/f3/33/a7f333bb-e8a9-abb7-2dec-8047fc7c44dc/mzaf_1962801421075449361.plus.aac.p.m4a"
+},
+"apple:song|Dracula|Castlevania: Symphony of the Night": {
+"a": "Wojciech Kilar",
+"c": "Bram Stoker's Dracula (Original Motion Picture Soundtrack)",
+"t": "Dracula - The Beginning",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/3c/8f/233c8ff5-2cda-8614-d5d7-12b45a5e1200/mzaf_17472533108332333333.plus.aac.p.m4a"
+},
+"apple:song|Dragon Roost Island|Zelda": {
+"a": "Mikel",
+"c": "Zelda & Chill",
+"t": "Dragon Roost Island",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/0d/7f/360d7f1b-cfb7-c82a-af20-599e0e116321/mzaf_10858425736256837308.plus.aac.p.m4a"
+},
+"apple:song|Dragonborn|Skyrim": {
+"a": "Jeremy Soule",
+"c": "The Elder Scrolls V: Skyrim (Original Game Soundtrack)",
+"t": "Dragonborn",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/f6/74/e1f6743e-3def-9555-70c6-669174974dc8/mzaf_15684803984770121721.plus.aac.p.m4a"
+},
+"apple:song|Edge of Dawn|Fire Emblem: Three Houses": {
+"a": "Clark Powell",
+"c": "Psycholonials (Original Game Soundtrack)",
+"t": "Edge of Dawn",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/5c/a7/a05ca749-9dd5-fc5b-c68a-05e2b6c47fc2/mzaf_3848415510381781088.plus.aac.p.m4a"
+},
+"apple:song|Elden Beast|Elden Ring": {
+"a": "CthulhuSeeker",
+"c": "Elden Beast (From \"Elden Ring\") [feat. Kaobnir] [Synthwave Arrangement] - Single",
+"t": "Elden Beast (From \"Elden Ring\") [feat. Kaobnir] [Synthwave Arrangement]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/bf/0b/16bf0bf4-b1b7-99c6-a30c-3d5210b89ee4/mzaf_6060503963003481589.plus.aac.p.m4a"
+},
+"apple:song|End Titles|Blade Runner": {
+"a": "sebastien ride",
+"c": "Vangelis Revisited & Recreated",
+"t": "End Titles (Blade Runner)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music1/v4/c0/93/29/c0932900-513b-00b9-7a81-998156d3291f/mzaf_4671223139991307662.plus.aac.p.m4a"
+},
+"apple:song|Evil Like Me|Descendants": {
+"a": "Kristin Chenoweth & Dove Cameron",
+"c": "Descendants (Original TV Movie Soundtrack)",
+"t": "Evil Like Me",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/a5/c3/6da5c365-24f5-bd99-535b-3e2503c951bf/mzaf_3336336886146357350.plus.aac.p.m4a"
+},
+"apple:song|Eye of the Tiger|Rocky III": {
+"a": "Survivor",
+"c": "Rocky IV (Original Motion Picture Soundtrack)",
+"t": "Eye of the Tiger",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/98/17/889817e8-2454-4696-dd3e-8bdef3f5ed7e/mzaf_18139591310479474983.plus.aac.p.m4a"
+},
+"apple:song|Far Away|Red Dead Redemption": {
+"a": "José González",
+"c": "Red Dead Redemption Original Soundtrack",
+"t": "Far Away (feat. José González)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/85/8a/2b858af9-e3c6-a7f7-757c-50e28088ab51/mzaf_6927467023985117083.plus.aac.p.m4a"
+},
+"apple:song|Feather Theme|Forrest Gump": {
+"a": "Mary Beth Carlson",
+"c": "Signature",
+"t": "Feather Theme (Forrest Gump)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/40/9d/a9409d10-8146-5ac6-abf8-e3348303a492/mzaf_363424050762168178.plus.aac.p.m4a"
+},
+"apple:song|Fever|Dr. Mario": {
+"a": "Nestalgica",
+"c": "Fever (Dr. Mario\") [Single Version]",
+"t": "Fever (Dr. Mario\") [Single Version]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/90/eb/0690eb79-78bb-321f-bb44-d323b5956ff1/mzaf_8759710821158108839.plus.aac.p.m4a"
+},
+"apple:song|Final Bowser|Super Mario Galaxy": {
+"a": "YA_BOI_MAX1221",
+"c": "Final Bowser (Super Mario 64) - Single",
+"t": "Final Bowser (Super Mario 64)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/c0/d7/c9c0d761-3d43-4a71-965b-6734385ac17b/mzaf_4377000528920236939.plus.aac.p.m4a"
+},
+"apple:song|First Steps|Celeste": {
+"a": "Lena Raine",
+"c": "Celeste (Original Soundtrack)",
+"t": "First Steps",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/4c/8e/e34c8e4e-3d50-8923-9cf7-826dd6efe1ae/mzaf_10745017085748173850.plus.aac.p.m4a"
+},
+"apple:song|Flying Theme|E.T.": {
+"a": "London Symphony Orchestra & John Williams",
+"c": "John Williams: The Great Movie Soundtracks",
+"t": "Flying Theme (From \"E.T. the Extra-Terrestrial\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/db/d0/55/dbd05522-d160-e09d-2c11-e1d8efa9d432/mzaf_13424697987029959637.plus.aac.p.m4a"
+},
+"apple:song|Footloose|Footloose": {
+"a": "Kenny Loggins",
+"c": "Footloose (Original Motion Picture Soundtrack)",
+"t": "Footloose",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/18/68/2218688a-ff36-7277-56de-c6b221d691c8/mzaf_12250270063124855744.plus.aac.p.m4a"
+},
+"apple:song|For the First Time in Forever|Frozen": {
+"a": "Kristen Bell & Idina Menzel",
+"c": "Frozen (Original Motion Picture Soundtrack)",
+"t": "For the First Time in Forever",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/42/d9/6c42d958-59a7-bff9-45cd-76b80c7543b5/mzaf_17256185786834217085.plus.aac.p.m4a"
+},
+"apple:song|Forest Maze|Super Mario RPG": {
+"a": "Arcade Player",
+"c": "Super Mario RPG, The Themes",
+"t": "Forest Maze (From \"Super Mario RPG\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/84/d4/55/84d45554-0bc4-455e-bc9a-8b4b2387babe/mzaf_4419315702130541118.plus.aac.p.m4a"
+},
+"apple:song|Forest of Hope|Pikmin": {
+"a": "Nintnt",
+"c": "Vgcomp1",
+"t": "Forest of Hope (From \"Pikmin\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/13/47/4413476c-9e01-5e11-c74d-d0d0402bab2f/mzaf_3285345977685332481.plus.aac.p.m4a"
+},
+"apple:song|Friend Like Me|Aladdin": {
+"a": "Will Smith",
+"c": "Aladdin (Original Motion Picture Soundtrack) [with Benj Pasek, Justin Paul & Pasek & Paul]",
+"t": "Friend Like Me",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/c7/2c/b1c72cae-9b23-f34f-90b5-34974f34a956/mzaf_11241393081563636781.plus.aac.p.m4a"
+},
+"apple:song|Friends on the Other Side|The Princess and the Frog": {
+"a": "Keith David",
+"c": "The Princess and The Frog (Original Motion Picture Soundtrack)",
+"t": "Friends on the Other Side",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/ae/8a/57ae8abe-503d-6e9a-b2e4-b7fcc62f79ee/mzaf_4875096503358452074.plus.aac.p.m4a"
+},
+"apple:song|Fungi Forest|Donkey Kong 64": {
+"a": "The Marcus Hedges Trend Orchestra",
+"c": "Donkey Kong 64 Symphony",
+"t": "Fungi Forest - Day",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7f/79/ba/7f79ba3c-6ed5-f178-3af0-8466c3ff7196/mzaf_7508185461126709979.plus.aac.p.m4a"
+},
+"apple:song|Galeem/Dharkon|Super Smash Bros. Ultimate": false,
+"apple:song|Gang-Plank Galleon|Donkey Kong Country": {
+"a": "Arcade Player",
+"c": "Donkey Kong Country, Iconic Themes",
+"t": "Gang-Plank Galleon (From \"Donkey Kong Country\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/7b/b4/287bb434-a682-7cb0-29af-f7d16b071623/mzaf_17567572979595880637.plus.aac.p.m4a"
+},
+"apple:song|Ganondorf Battle|Zelda: Ocarina of Time": {
+"a": "Amy Turk",
+"c": "Song of Time (Music from the Legend of Zelda: Ocarina of Time)",
+"t": "Ganondorf Battle",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/84/90/3c/84903c03-9190-93c7-7138-0768f408f005/mzaf_15709340843315299063.plus.aac.p.m4a"
+},
+"apple:song|Ganondorf|Zelda: Twilight Princess": false,
+"apple:song|Ganondorf|Zelda: Wind Waker": false,
+"apple:song|Gaston (Reprise)|Beauty and the Beast": {
+"a": "Jesse Corti, RICHARD WHITE/JESSE CORTI & Disney",
+"c": "Beauty and the Beast (Original Motion Picture Soundtrack)",
+"t": "Gaston (Reprise)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/7d/23/9d7d23dd-794c-e328-ad30-4a6fc45c26ba/mzaf_4037578872954637606.plus.aac.p.m4a"
+},
+"apple:song|Gaston|Beauty and the Beast": {
+"a": "Jesse Corti & RICHARD WHITE/JESSE CORTI",
+"c": "Beauty and the Beast (Soundtrack from the Motion Picture)",
+"t": "Gaston",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/b9/22/12b922d6-28cd-641a-ada5-56277cab8a26/mzaf_453700044127934864.plus.aac.p.m4a"
+},
+"apple:song|Gaur Plain|Xenoblade Chronicles": {
+"a": "FamilyJules",
+"c": "Gaur Plain (From \"Xenoblade Chronicles\") - Single",
+"t": "Gaur Plain (From \"Xenoblade Chronicles\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/59/21/8759216f-132d-1539-d895-04c9c1609402/mzaf_6280472958306835630.plus.aac.p.m4a"
+},
+"apple:song|Gehrman|Bloodborne": false,
+"apple:song|Gerudo Valley|Zelda": {
+"a": "Tee Lopes & GameChops",
+"c": "Gerudo Valley (Zelda) - Single",
+"t": "Gerudo Valley (Zelda)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/eb/2d/ba/eb2dbaad-5ab5-fcc0-80a0-37443bc24c61/mzaf_13161021938555877882.plus.aac.p.m4a"
+},
+"apple:song|Ghetsis|Black 2/White 2": false,
+"apple:song|Ghostbusters|Ghostbusters": {
+"a": "Ray Parker Jr.",
+"c": "Ghostbusters (Original Motion Picture Soundtrack)",
+"t": "Ghostbusters",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/1f/f1/701ff165-58e2-75eb-464b-fec3483f93bd/mzaf_15159076127980316987.plus.aac.p.m4a"
+},
+"apple:song|Giga Bowser|Super Smash Bros. Melee": {
+"a": "TENDO Kid",
+"c": "Giga Bowser (From \"Super Smash Bros Melee\") - Single",
+"t": "Giga Bowser (From \"Super Smash Bros Melee\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/77/21/cf77215e-8c55-3060-fc44-004a2c6f8f61/mzaf_10692328339498972501.plus.aac.p.m4a"
+},
+"apple:song|Giratina|Platinum": false,
+"apple:song|Giygas|EarthBound": {
+"a": "SixteenInMono",
+"c": "Giygas (From \"EarthBound\") - Single",
+"t": "Giygas (From \"EarthBound\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/52/af/3f/52af3fad-82f2-2354-f4b2-d5ae2c303ed0/mzaf_2256686879797091937.plus.aac.p.m4a"
+},
+"apple:song|Go the Distance|Hercules": {
+"a": "Roger Bart",
+"c": "Hercules (Original Motion Picture Soundtrack)",
+"t": "Go the Distance",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/e0/0d/aee00de0-4c5c-f854-b8a5-4d9496181e2e/mzaf_13468286191233087315.plus.aac.p.m4a"
+},
+"apple:song|God Help the Outcasts|The Hunchback of Notre Dame": {
+"a": "Bette Midler",
+"c": "The Hunchback of Notre Dame (Original Soundtrack)",
+"t": "God Help the Outcasts",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/cb/6c/d2cb6c4c-5c6e-28fd-a11d-a13e5b530346/mzaf_15317211757653508078.plus.aac.p.m4a"
+},
+"apple:song|Gonna Fly Now|Rocky": {
+"a": "Bill Conti",
+"c": "Rocky (Original Motion Picture Score)",
+"t": "Gonna Fly Now (Theme From \"Rocky\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/02/6d/ea026df4-5a5d-f6a0-c526-2a9958c4c22a/mzaf_6885755452086543650.plus.aac.p.m4a"
+},
+"apple:song|Gourmet Race|Kirby": {
+"a": "Qumu",
+"c": "Gourmet Race (From \"Kirby Super Star\") - Single",
+"t": "Gourmet Race (From \"Kirby Super Star\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/b1/03/6fb1031c-c9dc-4c83-8b93-107480747822/mzaf_10928261038981561721.plus.aac.p.m4a"
+},
+"apple:song|Great Fairy Fountain|Zelda": {
+"a": "icxn",
+"c": "Zelda Great Fairy Fountain - Single",
+"t": "Great Fairy Fountain (Angelic Version)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/29/bb/4729bb2c-7e76-11f6-e7f3-5b673cb11b07/mzaf_7657306014223287059.plus.aac.p.m4a"
+},
+"apple:song|Green Greens|Kirby's Dream Land": {
+"a": "Kirby: Planet Robobot Soundteam",
+"c": "Kirby: Planet Robobot Original Soundtrack",
+"t": "Green Greens",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/46/66/284666ac-974e-f1b5-c913-7e0103c00b4e/mzaf_13259813655941188023.plus.aac.p.m4a"
+},
+"apple:song|Green Hill Zone|Sonic the Hedgehog": {
+"a": "The Greatest Bits",
+"c": "Sonic the Hedgehog Classics",
+"t": "Green Hill Zone",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/62/a1/d562a1b4-3849-5192-3b79-47d49b984d62/mzaf_5607087898072394433.plus.aac.p.m4a"
+},
+"apple:song|Gruntilda|Banjo-Kazooie": {
+"a": "GaMetal",
+"c": "VII",
+"t": "Vs. Gruntilda (From \"Banjo-Kazooie\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/bb/9d/b4bb9daa-46b8-fb1e-7dae-3b68964b2785/mzaf_2006294011291555474.plus.aac.p.m4a"
+},
+"apple:song|Guardando nel Buio|Kingdom Hearts": {
+"a": "Goodknight Productions",
+"c": "Kingdom Hearts Music, Vol. 6",
+"t": "Guardando nel Buio (From \"Kingdom Hearts Re-Coded\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3b/b9/13/3bb913c7-d279-a1d1-3c1b-61df814f336d/mzaf_7285753988714565853.plus.aac.p.m4a"
+},
+"apple:song|Guile's Theme|Street Fighter II": {
+"a": "Leo Birenberg & Zach Robinson, Jemma Heigis, Myrone & Jacob Umansky",
+"c": "Street Fighter (Original Motion Picture Soundtrack)",
+"t": "Guile's Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/c9/d1/f9c9d16a-0cb1-60aa-857b-4f9c616e1344/mzaf_7873048520355139332.plus.aac.p.m4a"
+},
+"apple:song|Gusty Garden Galaxy|Super Mario Galaxy": {
+"a": "The Greatest Bits",
+"c": "Super Mario Galaxy",
+"t": "Gusty Garden Galaxy",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/31/f1/92/31f192c8-10eb-5311-4ed4-65d7ed85abb5/mzaf_13580155712337786660.plus.aac.p.m4a"
+},
+"apple:song|Gusty Garden|Super Mario Galaxy": {
+"a": "Ben Briggs",
+"c": "Gusty Garden (From \"Super Mario Galaxy\") - Single",
+"t": "Gusty Garden (From \"Super Mario Galaxy\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/9a/2a/609a2a11-d96a-f6c5-7e25-82662f19bd52/mzaf_11366071988525170312.plus.aac.p.m4a"
+},
+"apple:song|Gwyn, Lord of Cinder|Dark Souls": {
+"a": "Motoi Sakuraba",
+"c": "Dark Souls (Original Game Soundtrack)",
+"t": "Gwyn, Lord of Cinder",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/f2/59/67f25931-616e-f90c-a4be-c3f4802008a3/mzaf_8339142820184459335.plus.aac.p.m4a"
+},
+"apple:song|Gym Leader (Final Pokémon)|Black/White": false,
+"apple:song|Gym Leader Battle|Red/Blue": {
+"a": "The Greatest Bits",
+"c": "Pokemon Red & Blue Game Boy Classics",
+"t": "Gym Leader Battle",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/a1/7e/4aa17e38-c3f8-51ef-2863-369f3fb47d73/mzaf_5535708159762091905.plus.aac.p.m4a"
+},
+"apple:song|Gym Leader|Ruby/Sapphire": {
+"a": "Jazztick",
+"c": "Hoenn: The Ultimate Meteoroid",
+"t": "Vs Gym Leader (From \"Pokemon Ruby & Sapphire\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/bb/31/96/bb31960f-7de5-2878-1f4f-123808e2f0c9/mzaf_12705101326687838198.plus.aac.p.m4a"
+},
+"apple:song|Gym Leader|Sword/Shield": false,
+"apple:song|Hades|Kid Icarus Uprising": {
+"a": "Ludwig Göransson",
+"c": "The Odyssey (Original Motion Picture Soundtrack)",
+"t": "Hades",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/dc/a5/28dca50d-18e3-1704-ed57-767909f9ceb3/mzaf_7752416335709307545.plus.aac.p.m4a"
+},
+"apple:song|Hakuna Matata|The Lion King": {
+"a": "Joseph Williams, Nathan Lane, Ernie Sabella & Jason Weaver",
+"c": "The Lion King (Original Motion Picture Soundtrack) [Special Edition]",
+"t": "Hakuna Matata",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/c5/e0/23c5e015-8cdb-c342-f0e9-9b837887e524/mzaf_9531298863799073219.plus.aac.p.m4a"
+},
+"apple:song|Hawaiian Roller Coaster Ride|Lilo & Stitch": {
+"a": "Iam Tongi & Kamehameha Schools Children's Chorus",
+"c": "Lilo & Stitch (Original Motion Picture Soundtrack)",
+"t": "Hawaiian Roller Coaster Ride",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/c3/0b/3ec30b92-7d01-9626-0e44-717b3a6fd3c6/mzaf_17949475853057068026.plus.aac.p.m4a"
+},
+"apple:song|He's a Pirate|Pirates of the Caribbean": {
+"a": "Klaus Badelt",
+"c": "Pirates of the Caribbean: The Curse of the Black Pearl (Original Soundtrack)",
+"t": "He's a Pirate",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/21/07/0d2107c4-573b-6649-229e-e715501010cc/mzaf_8361386078907471110.plus.aac.p.m4a"
+},
+"apple:song|Hedwig's Theme|Harry Potter": {
+"a": "John Williams",
+"c": "Harry Potter and the Sorcerer's Stone (Original Motion Picture Soundtrack)",
+"t": "Hedwig's Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/ee/ae/81eeae0a-da63-1fc7-42c1-21b498b85de8/mzaf_13621452881875123588.plus.aac.p.m4a"
+},
+"apple:song|Heffalumps and Woozles|Winnie the Pooh": {
+"a": "Powerglove",
+"c": "Saturday Morning Apocalypse",
+"t": "Heffalumps and Woozles (Winnie the Pooh)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/5b/14/9a5b1467-6ea8-8934-3b69-8cd3f65687b0/mzaf_13414753122465382269.plus.aac.p.m4a"
+},
+"apple:song|Heigh-Ho|Snow White and the Seven Dwarfs": {
+"a": "The Dwarf Chorus",
+"c": "Snow White and the Seven Dwarfs (Original Motion Picture Soundtrack)",
+"t": "Heigh-Ho",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/fc/99/1afc99c9-61cc-483e-e3f6-1642babb5022/mzaf_10540483588516426777.plus.aac.p.m4a"
+},
+"apple:song|Hellfire|The Hunchback of Notre Dame": {
+"a": "Patrick Page, The Hunchback of Notre Dame Ensemble & The Hunchback of Notre Dame Choir",
+"c": "The Hunchback of Notre Dame (Studio Cast Recording)",
+"t": "Hellfire",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/28/2d/39282dee-3696-156b-9614-550f6c41125b/mzaf_8170984229959995128.plus.aac.p.m4a"
+},
+"apple:song|Honor to Us All|Mulan": {
+"a": "Lea Salonga, Beth Fowler & Marnie Nixon",
+"c": "Mulan (Original Motion Picture Soundtrack)",
+"t": "Honor To Us All",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/41/e7/ef41e7be-6053-7052-9421-e7554c309a69/mzaf_8551214785422747061.plus.aac.p.m4a"
+},
+"apple:song|Hopes and Dreams|Undertale": {
+"a": "Toby Fox",
+"c": "Undertale Soundtrack",
+"t": "Hopes and Dreams",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/84/79/52847994-a890-4f4b-463d-b045405537d1/mzaf_4447236605629870043.plus.aac.p.m4a"
+},
+"apple:song|How Far I'll Go|Moana": {
+"a": "Auli'i Cravalho",
+"c": "Moana (Original Motion Picture Soundtrack/Deluxe Edition)",
+"t": "How Far I'll Go",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/83/9f/f0839f4e-61e3-a819-8959-9ee734454e35/mzaf_16552276917425095079.plus.aac.p.m4a"
+},
+"apple:song|Hyrule Field (OoT)|Zelda": false,
+"apple:song|Hyrule Field|Zelda: Twilight Princess": {
+"a": "Mother 2",
+"c": "The Legend of Zelda: Twilight Princess",
+"t": "Hyrule Field",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/eb/12/4eeb12c6-01fb-31ee-60d6-71b3a77f10d1/mzaf_3494410759907767775.plus.aac.p.m4a"
+},
+"apple:song|I Just Can't Wait to Be King|The Lion King": {
+"a": "JD McCrary, Shahadi Wright Joseph & John Oliver",
+"c": "The Lion King (Original Motion Picture Soundtrack)",
+"t": "I Just Can't Wait to Be King",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/76/ce/9376cebf-81eb-a700-a4f1-bc5a1d50a858/mzaf_11212833635452305787.plus.aac.p.m4a"
+},
+"apple:song|I See the Light|Tangled": {
+"a": "Mandy Moore & Zachary Levi",
+"c": "Tangled (Soundtrack from the Motion Picture)",
+"t": "I See the Light",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/72/a6/8972a62c-0b49-cd20-0f97-4feb2a6241fb/mzaf_2390407734219077173.plus.aac.p.m4a"
+},
+"apple:song|I Wan'na Be Like You|The Jungle Book": {
+"a": "Louis Prima, Phil Harris & Bruce Reitherman",
+"c": "The Jungle Book (Original Soundtrack)",
+"t": "I Wan'na Be Like You (The Monkey Song)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/78/f1/7778f1c2-88a6-a9eb-5e50-7ae04bb200a5/mzaf_1864410801226544655.plus.aac.p.m4a"
+},
+"apple:song|I Won't Say (I'm in Love)|Hercules": {
+"a": "Susan Egan, Cheryl Freeman, LaChanze, Vaneese Thomas & Lillias White",
+"c": "Hercules (Original Motion Picture Soundtrack)",
+"t": "I Won't Say (I'm In Love)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/c5/5f/46c55fa9-e55c-2755-0620-802f21f724f6/mzaf_4411542700243168910.plus.aac.p.m4a"
+},
+"apple:song|I'll Make a Man Out of You|Mulan": {
+"a": "Donny Osmond",
+"c": "Mulan (Original Motion Picture Soundtrack)",
+"t": "I'll Make a Man Out of You",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/36/68/0f36686c-5e20-6fa3-86d8-0aa19a1a8025/mzaf_12152013571508836328.plus.aac.p.m4a"
+},
+"apple:song|I've Got a Dream|Tangled": {
+"a": "Mandy Moore, Brad Garrett, Tangled Ensemble, Zachary Levi & Jeffrey Tambor",
+"c": "Tangled (Soundtrack from the Motion Picture)",
+"t": "I've Got a Dream",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/38/0e/92380e86-f8a7-2647-6c06-2a893670f749/mzaf_5285628453056639434.plus.aac.p.m4a"
+},
+"apple:song|Ink Me Up|Splatoon 2": false,
+"apple:song|Into the Unknown|Frozen II": {
+"a": "Panic! At the Disco",
+"c": "Frozen 2 (Original Motion Picture Soundtrack) [Deluxe Edition]",
+"t": "Into the Unknown (Panic! At The Disco Version)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/91/ea/f591eaf6-cd4d-a634-f982-be10eafd4e8a/mzaf_8315384133362724523.plus.aac.p.m4a"
+},
+"apple:song|Isshin the Sword Saint|Sekiro": false,
+"apple:song|It Has to Be This Way|Metal Gear Rising": false,
+"apple:song|Jump Up, Super Star!|Super Mario Odyssey": {
+"a": "The Greatest Bits",
+"c": "Super Mario Odyssey",
+"t": "Jump Up Super Star! (feat. Athena Dawn)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/28/42/40284221-86f4-de5b-5999-fbf92536446d/mzaf_3960387460102779878.plus.aac.p.m4a"
+},
+"apple:song|Just Around the Riverbend|Pocahontas": {
+"a": "Judy Kuhn",
+"c": "Pocahontas (Original Motion Picture Soundtrack)",
+"t": "Just Around the Riverbend",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/90/af/9690af7f-1a33-a5d5-3ae5-13033a7684b8/mzaf_5506872674647206001.plus.aac.p.m4a"
+},
+"apple:song|Kiss the Girl|The Little Mermaid": {
+"a": "Samuel E. Wright",
+"c": "The Little Mermaid (Original Motion Picture Soundtrack) [Special Edition]",
+"t": "Kiss the Girl",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/f7/2e/b7f72efc-7871-497d-be7d-21ae0ca35ff9/mzaf_1806996762726356626.plus.aac.p.m4a"
+},
+"apple:song|L'Oscurità dell'Ignoto|Kingdom Hearts II": {
+"a": "Yoko Shimomura",
+"c": "KINGDOM HEARTS - III, II.8, Unchained χ & Union χ [Cross] (Original Soundtrack)",
+"t": "L'Oscurità dell'Ignoto (Xemnas)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/a7/1e/62a71e02-e667-feb9-a426-eb7176138c21/mzaf_16676886577018303825.plus.aac.p.m4a"
+},
+"apple:song|Le Festin|Ratatouille": {
+"a": "Gameloft & Habib Zekri",
+"c": "Disney Dreamlight Valley (Original Video Game Soundtrack)",
+"t": "Le Festin (Ratatouille Realm)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/c6/ff/3bc6ff6d-f607-333b-f490-d07b51a15b93/mzaf_15506833615973912893.plus.aac.p.m4a"
+},
+"apple:song|Leaving Hogwarts|Harry Potter": {
+"a": "John Williams",
+"c": "Harry Potter and the Sorcerer's Stone (Original Motion Picture Soundtrack)",
+"t": "Leaving Hogwarts",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/fa/c3/a9fac3d5-0b08-9dfa-df99-220887b3f207/mzaf_2511662960166269597.plus.aac.p.m4a"
+},
+"apple:song|Legends of Azeroth|World of Warcraft": {
+"a": "Jason Hayes & Various Artists",
+"c": "World of Warcraft Original Soundtrack",
+"t": "Legends of Azeroth (Main Title)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/bc/a1/ffbca115-f07b-c1dd-fa34-2d522b870524/mzaf_555006609487410449.plus.aac.p.m4a"
+},
+"apple:song|Let It Go|Frozen": {
+"a": "Idina Menzel",
+"c": "Frozen (Original Motion Picture Soundtrack) [Deluxe Edition]",
+"t": "Let It Go",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/4e/be/6c4ebef9-901d-e32f-c770-cf26ee589179/mzaf_7585957285423980495.plus.aac.p.m4a"
+},
+"apple:song|Lifelight|Super Smash Bros. Ultimate": {
+"a": "Akano",
+"c": "Lifelight (From \"Super Smash Bros. Ultimate\") - Single",
+"t": "Lifelight (From \"Super Smash Bros. Ultimate\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/30/2a/12302a20-420e-75d6-4e8b-62e4364f8b52/mzaf_6248953084523951086.plus.aac.p.m4a"
+},
+"apple:song|Live and Learn (Final)|Sonic Adventure 2": {
+"a": "Adriana Figueroa",
+"c": "Live and Learn (From \"Sonic Adventure 2\") [feat. FamilyJules & Ace of Hearts] - Single",
+"t": "Live and Learn (From \"Sonic Adventure 2\") [feat. FamilyJules & Ace of Hearts]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3e/71/51/3e7151f4-7d5e-29d6-8d2d-1f397bb1bf45/mzaf_4513888062107712384.plus.aac.p.m4a"
+},
+"apple:song|Live and Learn|Sonic Adventure 2": {
+"a": "PelleK",
+"c": "Covers, Vol. 17",
+"t": "Live and Learn (Sonic Adventure 2)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/b1/a3/f0b1a370-46ab-39b9-f096-a030e964bcb7/mzaf_11575729752733494337.plus.aac.p.m4a"
+},
+"apple:song|Love Theme|The Godfather": {
+"a": "Royal Philharmonic Orchestra & Carl Davis",
+"c": "Cinema Classics",
+"t": "Love Theme (From The Godfather Pt. 1)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a9/d9/0f/a9d90fc3-58f1-bac0-f2c2-006f44e4b239/mzaf_2476294201272804441.plus.aac.p.m4a"
+},
+"apple:song|Magolor|Kirby's Return to Dream Land": false,
+"apple:song|Main Menu|Pokémon Stadium": {
+"a": "Michael McCann",
+"c": "Deus Ex: Human Revolution (Original Soundtrack)",
+"t": "Main Menu",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c1/b7/a9/c1b7a911-80f6-95c9-abca-6e83f15999b9/mzaf_17582562285110051120.plus.aac.p.m4a"
+},
+"apple:song|Main Menu|Wii Fit": {
+"a": "Michael McCann",
+"c": "Deus Ex: Human Revolution (Original Soundtrack)",
+"t": "Main Menu",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c1/b7/a9/c1b7a911-80f6-95c9-abca-6e83f15999b9/mzaf_17582562285110051120.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Animal Crossing: New Horizons": {
+"a": "Arcade Player",
+"c": "The Themes of Animal Crossing, New Horizons - EP",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/de/b6/f9deb693-0d86-704d-9185-326dc0397024/mzaf_16895055255973554282.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Bioshock": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Chrono Trigger": {
+"a": "Malcolm Robinson",
+"c": "Chrono Trigger: Orchestral Selections, Vol. I",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/87/d8/2287d84f-eb5d-728e-c961-177c8998cafa/mzaf_12597846345673766729.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Elden Ring": {
+"a": "Tanda",
+"c": "Main Theme (From \"Elden Ring\") - Single",
+"t": "Main Theme (From \"Elden Ring\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a1/80/9a/a1809a80-8ee2-ba27-5dc0-525adf45d5ea/mzaf_2767850505800011780.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Fallout 3": {
+"a": "Sergey Neiss",
+"c": "Stories of Fallout: Miami (Original Game Soundtrack)",
+"t": "Main Theme (feat. Luiza Carvalho)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4c/72/73/4c727324-22c5-85b9-705c-64f36f8841ad/mzaf_4975838243600310891.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Final Fantasy VII": {
+"a": "The Hollywood Symphony Orchestra & Chorus",
+"c": "Music inspired by Final Fantasy",
+"t": "Main Theme (Final Fantasy VII)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/37/46/f5374619-414a-e102-e0ad-450510b3ba1d/mzaf_12611167717858910658.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Fire Emblem": {
+"a": "Tanda",
+"c": "Main Theme (From \"Fire Emblem: Engage\") - Single",
+"t": "Main Theme (From \"Fire Emblem: Engage\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/33/0c/7b/330c7b0e-830a-7e10-8197-59290bcc95ce/mzaf_5178242916576570786.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|God of War (2018)": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Halo": {
+"a": "Danish National Concert Choir, Eimear Noone, Danish National Symphony Orchestra & Christine Nonbo Andersen",
+"c": "Gaming in Symphony",
+"t": "Main Theme (From \"Halo Trilogy\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/31/37/8f3137e7-b1c1-04dc-733b-44c93baf77cd/mzaf_11869272702617212265.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Interstellar": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Kid Icarus Uprising": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Luigi's Mansion": {
+"a": "Natalie Thompson",
+"c": "Main Theme (From \"Luigi's Mansion 3\") - Single",
+"t": "Main Theme (From \"Luigi's Mansion 3\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/08/3b/80083b2a-3b8d-3b2b-7809-5d2ea93aa407/mzaf_13187236673343387802.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Luigi's Mansion 3": {
+"a": "Natalie Thompson",
+"c": "Main Theme (From \"Luigi's Mansion 3\") - Single",
+"t": "Main Theme (From \"Luigi's Mansion 3\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/08/3b/80083b2a-3b8d-3b2b-7809-5d2ea93aa407/mzaf_13187236673343387802.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Mario Party": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Metal Gear Solid": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Oblivion": {
+"a": "Two Feathers",
+"c": "Wraith: The Oblivion - Afterlife (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/04/77/2c0477df-a9da-ae37-6423-cb7a8c4fad9d/mzaf_316116731250576529.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Overwatch": {
+"a": "Triforce Quartet",
+"c": "Minuet of Time",
+"t": "Main Theme (From \"Overwatch\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f4/26/de/f426deb2-5860-ed17-d1e8-e69b1de4f1f8/mzaf_14109147329483136425.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Paper Mario": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Pikmin 4": {
+"a": "Lullaby Legends",
+"c": "Video Game Lullabies, Vol. 11",
+"t": "Main Theme (from \"Pikmin 4\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a0/64/39/a0643944-244a-d8f3-5884-f5b9cb7b41fa/mzaf_8213202951769729867.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Punch-Out!!": {
+"a": "GODA",
+"c": "One Punch Man (Original Soundtrack) - Single",
+"t": "원펀맨 Main Theme - 정의집행",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8b/25/3a/8b253aef-43bc-2c3e-a4f9-dbb249e52c7b/mzaf_7687806240413858267.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Smash Brawl": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Star Trek (2009)": {
+"a": "The City of Prague Philharmonic Orchestra",
+"c": "The Music of Star Trek",
+"t": "Main Theme (From \"Star Fleet Academy\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/cb/0d/87cb0da8-2f37-1183-d35f-cd243bb0085f/mzaf_1026086214486777844.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Super Mario Bros. Wonder": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Terminator 2": {
+"a": "Brandon K. Verrett",
+"c": "Top Gun: Classic Themes from 1980's Action Films",
+"t": "Main Theme (From \"the Terminator\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/94/ae/c594aed8-dca3-1ed3-770a-74c63cbe3ab5/mzaf_3715111416601475455.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|The Last of Us": {
+"a": "Daniel Tidwell",
+"c": "Versus Video Games 3",
+"t": "Main Theme (The Last of Us)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/f2/0c/f5f20c71-de4a-91e1-bb54-ec4c135038d7/mzaf_6281808407275215051.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|The Terminator": {
+"a": "Brandon K. Verrett",
+"c": "Top Gun: Classic Themes from 1980's Action Films",
+"t": "Main Theme (From \"the Terminator\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/94/ae/c594aed8-dca3-1ed3-770a-74c63cbe3ab5/mzaf_3715111416601475455.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Tomodachi Life": {
+"a": "Wrong Organ",
+"c": "Mouthwashing (Original Soundtrack)",
+"t": "Main Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/d5/8a/1cd58a92-a3be-f8b3-4bcf-087e6d2ca0a1/mzaf_10597454759077982782.plus.aac.p.m4a"
+},
+"apple:song|Main Theme|Zelda: Breath of the Wild": {
+"a": "Makir",
+"c": "The Wilds (Themes from Zelda Breath of the Wild)",
+"t": "Main Theme (Thems from Zelda Breath of the Wild)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/85/ec/2485ec79-15be-de1d-84be-76664cf4ffc4/mzaf_7057181349461779279.plus.aac.p.m4a"
+},
+"apple:song|Main Title|Star Wars": {
+"a": "John Williams & London Symphony Orchestra",
+"c": "Star Wars: Return of the Jedi (Original Motion Picture Soundtrack)",
+"t": "Main Title (The Story Continues)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/47/db/6747dba0-6e03-76fd-8979-972c92b7c5b1/mzaf_8728988580758509436.plus.aac.p.m4a"
+},
+"apple:song|Majora's Wrath|Zelda: Majora's Mask": {
+"a": "Henriko Magnifico",
+"c": "Zelda: Majora's Mask Re-Orchestrated, Vol. 5",
+"t": "Majora's Wrath",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/db/cb/64/dbcb643d-ccbe-7375-6e43-011bf7291abb/mzaf_6634885898541803922.plus.aac.p.m4a"
+},
+"apple:song|Mario Kart Stadium|Mario Kart 8": {
+"a": "The Greatest Bits",
+"c": "Mario Kart 8",
+"t": "Mario Kart Stadium (From \"Mario Kart 8\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/4d/48/cf4d48b5-69d9-3e1a-08a2-0c3b755a744a/mzaf_15410538195121140860.plus.aac.p.m4a"
+},
+"apple:song|Marnie|Sword/Shield": {
+"a": "Takatsugu Muramatsu",
+"c": "When Marnie Was There (Soundtrack Music Album)",
+"t": "Marnie",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/34/b0/2934b0b5-e7e2-a466-d4c2-d6eef5cfa68e/mzaf_15335512175765189288.plus.aac.p.m4a"
+},
+"apple:song|Married Life|Up": {
+"a": "Michael Giacchino",
+"c": "Up (Soundtrack from the Motion Picture)",
+"t": "Married Life",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/d5/7a/70d57aab-e4fa-1dc0-a58f-9357e38c567b/mzaf_14650083088179348809.plus.aac.p.m4a"
+},
+"apple:song|Marx|Kirby Super Star": {
+"a": "BBpanzu",
+"c": "Vs. Sunday (FNF Mod Original Soundtrack) - Single",
+"t": "Marx",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/03/3c/56033c99-d31e-3164-5be7-6aa912e1ccd2/mzaf_12594185036498724594.plus.aac.p.m4a"
+},
+"apple:song|Megalovania|Undertale": {
+"a": "Toby Fox",
+"c": "Undertale Soundtrack",
+"t": "Megalovania",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/9d/27/ff9d270c-81b2-df99-80f5-5b87048ae88f/mzaf_16037815512034579723.plus.aac.p.m4a"
+},
+"apple:song|Men in Black|Men in Black": {
+"a": "Will Smith",
+"c": "Men In Black - The Album",
+"t": "Men In Black",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/76/60/df7660a8-6330-d384-2df7-c3ac9566bd8c/mzaf_5968128030680647840.plus.aac.p.m4a"
+},
+"apple:song|Menu|Smash Melee": {
+"a": "nicopatty",
+"c": "Nico's Nextbots Vol. 1 (Original Soundtrack)",
+"t": "Menu (in-game version)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/18/5f/02185f25-0d03-291b-7463-c6d9b06e2e35/mzaf_14127168592129412613.plus.aac.p.m4a"
+},
+"apple:song|Mine, Mine, Mine|Pocahontas": {
+"a": "David Ogden Stiers & Mel Gibson",
+"c": "Pocahontas (Original Motion Picture Soundtrack)",
+"t": "Mine, Mine, Mine",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/63/29/21632943-24bd-4bbf-6e17-e3002562b4df/mzaf_12866688852617965446.plus.aac.p.m4a"
+},
+"apple:song|Mother Knows Best (Reprise)|Tangled": {
+"a": "Donna Murphy",
+"c": "Tangled (Soundtrack from the Motion Picture)",
+"t": "Mother Knows Best (Reprise)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c8/d5/6ec8d5d7-788c-7274-8ee7-dcf170175639/mzaf_2151182256483563915.plus.aac.p.m4a"
+},
+"apple:song|Mother Knows Best|Tangled": {
+"a": "Donna Murphy",
+"c": "Tangled (Soundtrack from the Motion Picture)",
+"t": "Mother Knows Best",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/34/d6/2b34d653-4bae-60e6-f03c-eb6c8121fee3/mzaf_583850268160302461.plus.aac.p.m4a"
+},
+"apple:song|Mute City|F-Zero": {
+"a": "Qumu",
+"c": "Mute City (From \"F-Zero\") - Single",
+"t": "Mute City (From \"F-Zero\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8e/81/03/8e810314-7eca-49ff-ee00-13afdd34a34c/mzaf_4484021682322641544.plus.aac.p.m4a"
+},
+"apple:song|My Heart Will Go On|Titanic": {
+"a": "Céline Dion & James Horner",
+"c": "Titanic: Original Motion Picture Soundtrack - Collector's Anniversary Edition",
+"t": "My Heart Will Go On (Love Theme from \"Titanic\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/60/d8/0660d8d3-e3a3-17b1-3b1a-3b44208270b1/mzaf_3950627987949835295.plus.aac.p.m4a"
+},
+"apple:song|My Lullaby (The Lion King II)|The Lion King II": {
+"a": "Suzanne Pleshette, Crysta Macalush & Andy Dick",
+"c": "The Lion King 2: Simba's Pride",
+"t": "My Lullaby",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/97/19/b19719dc-387c-c09f-0333-c30b23c62533/mzaf_7483749640734225519.plus.aac.p.m4a"
+},
+"apple:song|N's Final Battle|Black/White": {
+"a": "Good Kid",
+"c": "Ghost King’s Revenge (Original Game Soundtrack)",
+"t": "Final Battle",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/5c/2e/e05c2ef1-f60b-1ad4-15cc-73e22710376f/mzaf_8397445342639060603.plus.aac.p.m4a"
+},
+"apple:song|N's Final Battle|Pokémon Black/White": {
+"a": "Masashi Hamauzu",
+"c": "FINAL FANTASY X (Original Soundtrack)",
+"t": "Final Battle",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/4c/24/7b4c243e-f418-a62b-6114-b0571529fbf2/mzaf_6562495764997120018.plus.aac.p.m4a"
+},
+"apple:song|Nate's Theme|Uncharted": {
+"a": "Greg Edmonson",
+"c": "Uncharted: Drake's Fortune (Original Soundtrack)",
+"t": "Nate's Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/8d/ce/948dce49-1fc0-df0b-15c7-8c0000443f48/mzaf_10066681919446816566.plus.aac.p.m4a"
+},
+"apple:song|No Escape|Hades": {
+"a": "Darren Korb",
+"c": "Hades: Original Soundtrack",
+"t": "No Escape",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/c7/7d/3dc77d7c-c715-20ef-989e-29555dfb5c88/mzaf_3714860661367889417.plus.aac.p.m4a"
+},
+"apple:song|Noble Battle|Legends: Arceus": {
+"a": "Paul MoessI",
+"c": "Soundtrack for Heroes",
+"t": "A Noble Battle (feat. The City Of Prague Philharmonic Orchestra And Chorus)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/58/7d/1b/587d1bc5-98a4-308c-9d4a-965cd343abae/mzaf_13274987903191147594.plus.aac.p.m4a"
+},
+"apple:song|Now We Are Free|Gladiator": {
+"a": "Lisa Gerrard, Gavin Greenaway, The Lyndhurst Orchestra, Bruce Fowler, Yvonne S. Moriarty, Walt Fowler, Ladd McIntosh, Elizabeth Finch, Jack Smalley & Hans Zimmer",
+"c": "Gladiator (Soundtrack from the Motion Picture)",
+"t": "Now We Are Free",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/1c/62/081c6242-de2e-80ef-d1d6-51c21620fbf1/mzaf_8911425336835289037.plus.aac.p.m4a"
+},
+"apple:song|Omnis Lacrima|Final Fantasy XV": {
+"a": "Yoko Shimomura",
+"c": "FINAL FANTASY XV (Original Soundtrack)",
+"t": "OMNIS LACRIMA",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/9e/d5/8e9ed54d-f7e1-c451-f2ce-329f8e8615c8/mzaf_3862428348892904970.plus.aac.p.m4a"
+},
+"apple:song|Once Upon a Dream|Sleeping Beauty": {
+"a": "Lana Del Rey",
+"c": "Maleficent (Original Motion Picture Soundtrack)",
+"t": "Once Upon a Dream",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/6c/a2/786ca2e5-014f-f811-c80b-dfa67f0af92a/mzaf_4102288626673299568.plus.aac.p.m4a"
+},
+"apple:song|One Final Effort|Halo 3": {
+"a": "Martin O'Donnell & Michael Salvatori",
+"c": "Halo 3 (Original Soundtrack)",
+"t": "One Final Effort",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/7d/33/5f7d338a-a1b3-6ea1-d6f3-b9bcc273c4fc/mzaf_1871694197498652642.plus.aac.p.m4a"
+},
+"apple:song|One-Winged Angel|Final Fantasy VII": {
+"a": "Nobuo Uematsu",
+"c": "FINAL FANTASY VII (Original Soundtrack)",
+"t": "One-Winged Angel",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/82/65/d5826518-c08f-ac1c-a047-4b71af0f20e5/mzaf_2155416402330121882.plus.aac.p.m4a"
+},
+"apple:song|Onett|EarthBound": {
+"a": "LXE",
+"c": "Super LXE",
+"t": "Onett (EarthBound)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/75/29/ff/7529ffa3-55a9-cbc1-e4b9-c125a3e8b1c7/mzaf_7790188384557785132.plus.aac.p.m4a"
+},
+"apple:song|Oogie Boogie's Song|The Nightmare Before Christmas": {
+"a": "Ken Page, Ed Ivory, Oogie Boogie & Chorus - Nightmare Before Christmas",
+"c": "The Nightmare Before Christmas (Special Edition) [Original Motion Picture Soundtrack]",
+"t": "Oogie Boogie's Song",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/06/da/4706da08-83de-8a20-68ec-9690a6de06e8/mzaf_11154246945988605056.plus.aac.p.m4a"
+},
+"apple:song|Oogway Ascends|Kung Fu Panda": {
+"a": "Hans Zimmer & John Powell",
+"c": "Kung Fu Panda (Original Motion Picture Soundtrack)",
+"t": "Oogway Ascends",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/c3/33/a3c3330f-ac8c-3daa-2af9-7117878b15f6/mzaf_3960137280610359666.plus.aac.p.m4a"
+},
+"apple:song|Opening|Pokémon Gold/Silver": {
+"a": "Wlhr & A-bug",
+"c": "Johto Chill",
+"t": "Opening (Lo - Fi Music from \"Pokémon Gold and Silver\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/24/e9/8924e9d5-1687-6e5d-9dc0-485fca11bf71/mzaf_8458629179594365951.plus.aac.p.m4a"
+},
+"apple:song|Opening|Pokémon Red/Blue": {
+"a": "Wlhr",
+"c": "Kanto Chill",
+"t": "Opening - Lo - Fi Music from Pokémon Red & Blue",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/6c/c5/b06cc52e-f5a5-4d20-0bb9-1af34237b17f/mzaf_3614894302161686865.plus.aac.p.m4a"
+},
+"apple:song|Opening|Super Smash Bros. Melee": {
+"a": "GaMetal",
+"c": "Opening (Super Smash Bros. Melee) [feat. Jonny Atma] - Single",
+"t": "Opening (Super Smash Bros. Melee) [feat. Jonny Atma]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/9d/d6/ad9dd63b-bd46-3308-4122-adcdeb731def/mzaf_17677355711876048144.plus.aac.p.m4a"
+},
+"apple:song|Otherworld|Final Fantasy X": {
+"a": "Bill Xtillidiex Muir",
+"c": "FINAL FANTASY X (Original Soundtrack)",
+"t": "Otherworld",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/df/99/0bdf99dc-71ea-6902-807b-ac423d434390/mzaf_11458830215240697994.plus.aac.p.m4a"
+},
+"apple:song|Out There|The Hunchback of Notre Dame": {
+"a": "Tom Hulce & Tony Jay",
+"c": "The Hunchback of Notre Dame (Original Soundtrack)",
+"t": "Out There",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/cf/00/53cf0048-211d-ca40-9534-74f921f2c095/mzaf_1609113645017067116.plus.aac.p.m4a"
+},
+"apple:song|Overture|Stardew Valley": {
+"a": "Michelle Heafy",
+"c": "Overture (Stardew Valley) - Single",
+"t": "Overture (Stardew Valley)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/16/33/631633a0-be43-57ec-b3f3-5abebdf7aef9/mzaf_2477557750413138252.plus.aac.p.m4a"
+},
+"apple:song|Overworld|Super Mario Bros.": {
+"a": "Equalyze",
+"c": "Overworld (Super Mario Bros. 2) [feat. Mattip Music] - Single",
+"t": "Overworld (Super Mario Bros. 2) [feat. Mattip Music]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1d/f1/13/1df113cf-83e3-1ae2-81b5-21b47871e30f/mzaf_11846317331945849527.plus.aac.p.m4a"
+},
+"apple:song|Overworld|Super Mario World": {
+"a": "3000m",
+"c": "Super Mario World",
+"t": "Overworld (Yoshi) [From \"Super Mario World\"]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/31/ee/39/31ee39d8-21ca-6b68-a863-7a98e5cc4cfd/mzaf_557773511023740745.plus.aac.p.m4a"
+},
+"apple:song|Part of Your World|The Little Mermaid": {
+"a": "Jodi Benson",
+"c": "The Little Mermaid (Original Motion Picture Soundtrack) [Special Edition]",
+"t": "Part of Your World",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/6e/38/e06e3839-a0ca-f838-4cd9-486ee5a3c4e6/mzaf_1675757042061668627.plus.aac.p.m4a"
+},
+"apple:song|Paul's Dream|Dune": {
+"a": "Hans Zimmer",
+"c": "The Dune Sketchbook (Music from the Soundtrack)",
+"t": "Paul's Dream",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/5e/3d/9f5e3da8-e698-31b3-c4e4-5964df457951/mzaf_11074540054311181787.plus.aac.p.m4a"
+},
+"apple:song|Peaches|The Super Mario Bros. Movie": {
+"a": "Jack Black",
+"c": "The Super Mario Bros. Movie (Original Motion Picture Soundtrack)",
+"t": "Peaches",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/8f/c9/108fc9a3-ae0c-0041-4fb9-eb78546dfd38/mzaf_12154833694008457794.plus.aac.p.m4a"
+},
+"apple:song|Perfect World (Emperor's New Groove)|The Emperor's New Groove": {
+"a": "Stray and the Soundtrack",
+"c": "Perfect World (From \"The Emperor's New Groove\") - Single",
+"t": "Perfect World (From \"The Emperor's New Groove\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/eb/85/57/eb85570e-b973-6d85-7883-1cdf87b39ab7/mzaf_4162303705030274390.plus.aac.p.m4a"
+},
+"apple:song|Phendrana Drifts|Metroid Prime": {
+"a": "Tune in with Chewie",
+"c": "Phendrana Drifts (Metroid Prime) - Single",
+"t": "Phendrana Drifts (Metroid Prime)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5f/27/c8/5f27c8e3-1692-1191-5362-7d7b6fb48df0/mzaf_1592256080502668694.plus.aac.p.m4a"
+},
+"apple:song|Poor Unfortunate Souls|The Little Mermaid": {
+"a": "Pat Carroll",
+"c": "The Little Mermaid (Original Motion Picture Soundtrack) [Special Edition]",
+"t": "Poor Unfortunate Souls",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/ec/c1/7eecc1e9-e677-9a2f-daba-fa3f300477d2/mzaf_16601924224620534896.plus.aac.p.m4a"
+},
+"apple:song|Portals|Avengers: Endgame": {
+"a": "Alan Silvestri",
+"c": "Avengers: Endgame (Original Motion Picture Soundtrack)",
+"t": "Portals",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/e6/a6/36e6a673-adce-bd93-47b1-40a15e1e4407/mzaf_15344626316703445955.plus.aac.p.m4a"
+},
+"apple:song|Prelude|Final Fantasy": {
+"a": "Nobuo Uematsu",
+"c": "FINAL FANTASY X (Original Soundtrack)",
+"t": "Prelude",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/f6/19/6cf6190e-e8b9-273a-fda5-4a596352d810/mzaf_5703521622652737316.plus.aac.p.m4a"
+},
+"apple:song|Prince Ali (Reprise)|Aladdin": {
+"a": "Jonathan Freeman",
+"c": "Aladdin (Original Motion Picture Soundtrack)",
+"t": "Prince Ali (Reprise) [Soundtrack Version]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/2b/3e/632b3ea6-e52a-14a2-d2af-cc5ec5a24800/mzaf_9711001453291840747.plus.aac.p.m4a"
+},
+"apple:song|Prince Ali|Aladdin": {
+"a": "Will Smith",
+"c": "Aladdin (Original Motion Picture Soundtrack) [with Benj Pasek, Justin Paul & Pasek & Paul]",
+"t": "Prince Ali",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/62/48/da624848-1332-4929-e567-fc35c7fc5cad/mzaf_11648757895090942146.plus.aac.p.m4a"
+},
+"apple:song|Pursuing My True Self|Persona 4": {
+"a": "Shoji Meguro",
+"c": "The Velvet Chiptunes",
+"t": "Pursuing My True Self (From \"Persona 4\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ab/02/b5/ab02b522-f386-84af-cd1b-dfc5a6d5e7b2/mzaf_3711326361081677337.plus.aac.p.m4a"
+},
+"apple:song|Radiance|Hollow Knight": {
+"a": "Christopher Larkin",
+"c": "Hollow Knight (Original Soundtrack)",
+"t": "Radiance",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/d8/1f/29d81f4d-18f7-0d2c-9da6-c81a012c59f5/mzaf_2255268116822998134.plus.aac.p.m4a"
+},
+"apple:song|Raiders March|Indiana Jones": {
+"a": "John Williams",
+"c": "Indiana Jones and the Kingdom of the Crystal Skull (Original Motion Picture Soundtrack)",
+"t": "Raiders March",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/d5/1d/3cd51d95-0ee5-f5fe-ced2-12d8a854361b/mzaf_2431570209513524121.plus.aac.p.m4a"
+},
+"apple:song|Rainbow Road|Mario Kart 64": {
+"a": "Arcade Player",
+"c": "Mario Kart 64, The Themes",
+"t": "Rainbow Road",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/f0/cb/fdf0cbcb-e13a-d2fc-7926-56df88c0d6ff/mzaf_16486258258085029187.plus.aac.p.m4a"
+},
+"apple:song|Reach Out to the Truth|Persona 4": {
+"a": "Shiori Sasaki, ATLUS Sound Team & ATLUS GAME MUSIC",
+"c": "Reach out to the Truth (Revival) [Soundtrack] - Single",
+"t": "Reach out to the Truth (Revival) [Soundtrack]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/79/ec/2b79ec7f-7187-99ae-6d2b-eb98fde38d3d/mzaf_11326134102653332219.plus.aac.p.m4a"
+},
+"apple:song|Red|Gold/Silver": {
+"a": "Kylie Cantrall & Alex Boniello",
+"c": "Descendants: The Rise of Red (Original Soundtrack)",
+"t": "Red",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/9f/b6/2f9fb660-fe37-1801-9812-9391263c5b3d/mzaf_13947538584098712859.plus.aac.p.m4a"
+},
+"apple:song|Reflection|Mulan": {
+"a": "Christina Aguilera",
+"c": "Mulan (Original Motion Picture Soundtrack)",
+"t": "Reflection",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/cd/89/b2cd8969-9f29-dcff-4e19-335b6992f336/mzaf_7918093206930430988.plus.aac.p.m4a"
+},
+"apple:song|Remember Me (Coco)|Coco": {
+"a": "Benjamin Bratt",
+"c": "Coco (Original Motion Picture Soundtrack)",
+"t": "Remember Me (Ernesto de la Cruz)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/26/ea/1926ea5d-74cf-352d-23a8-3b649344dbe0/mzaf_9029717232753099778.plus.aac.p.m4a"
+},
+"apple:song|Rivers in the Desert|Persona 5": {
+"a": "Lyn",
+"c": "Persona 5 (Original Soundtrack)",
+"t": "Rivers in the Desert",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/31/03/e33103d7-723a-d2be-d348-d13606492b48/mzaf_9116426806131397830.plus.aac.p.m4a"
+},
+"apple:song|Rotten to the Core|Descendants": {
+"a": "Dove Cameron, Cameron Boyce, Booboo Stewart & Sofia Carson",
+"c": "Descendants (Original TV Movie Soundtrack)",
+"t": "Rotten to the Core",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/29/9a/5b299a6f-9cc9-0532-ba6c-3401fc139c48/mzaf_10532591544538737029.plus.aac.p.m4a"
+},
+"apple:song|Sanctuary|Kingdom Hearts II": {
+"a": "2Ns",
+"c": "Sanctuary (Kingdom Hearts II) - Single",
+"t": "Sanctuary (Kingdom Hearts II)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7d/53/5b/7d535bfe-5e05-da4a-dddc-51e60cb22507/mzaf_4948220882512002149.plus.aac.p.m4a"
+},
+"apple:song|Saria's Song|Zelda": {
+"a": "Freckled Zelda",
+"c": "Freckled Zelda EP",
+"t": "Saria's Song (From \"the Legend of Zelda: Ocarina of TIme\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/be/3b/a4/be3ba42c-fb96-d05b-5966-6ceabae28404/mzaf_7693839083585449918.plus.aac.p.m4a"
+},
+"apple:song|Savages|Pocahontas": {
+"a": "David Ogden Stiers, Jim Cummings, Judy Kuhn & Pocahontas",
+"c": "Pocahontas (Music From the Motion Picture) [Walt Disney Records: The Legacy Collection]",
+"t": "Savages",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/9d/a5/d39da50c-52ca-76db-8296-2c70eb36a49e/mzaf_5642172401458935783.plus.aac.p.m4a"
+},
+"apple:song|Shadow Queen|Paper Mario: TTYD": false,
+"apple:song|Shiny|Moana": {
+"a": "Jemaine Clement",
+"c": "Moana (Original Motion Picture Soundtrack/Deluxe Edition)",
+"t": "Shiny",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/e1/0f/a6e10fac-29d1-6a6f-df93-88800a6b08b3/mzaf_13493823535182455478.plus.aac.p.m4a"
+},
+"apple:song|Show Yourself|Frozen II": {
+"a": "Idina Menzel & Evan Rachel Wood",
+"c": "Frozen 2 (Original Motion Picture Soundtrack) [Deluxe Edition]",
+"t": "Show Yourself",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/9e/56/d29e5604-f966-2bc3-0fd5-a2916d799645/mzaf_3842927868942773290.plus.aac.p.m4a"
+},
+"apple:song|Shriek|Ori and the Will of the Wisps": {
+"a": "Gareth Coker",
+"c": "Ori and the Will of the Wisps (Original Soundtrack Recording)",
+"t": "Shriek",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/e0/ba/f0e0baf4-6b52-06e9-f419-42cf71a79e6d/mzaf_13410667369970366675.plus.aac.p.m4a"
+},
+"apple:song|Sigma|Mega Man X": {
+"a": "Arcade Player",
+"c": "Mega Man X3: Iconic Themes",
+"t": "Sigma (From \"Mega Man X3\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c5/5a/89/c55a8917-774f-bc01-d348-0f3f2b9624dd/mzaf_11861163823535550633.plus.aac.p.m4a"
+},
+"apple:song|Sky Station|Super Mario Galaxy 2": {
+"a": "Goodknight Productions",
+"c": "Super Mario Galaxy Music, Vol. 1",
+"t": "Sky Station (From \"Super Mario Galaxy 2\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/84/c5/3c/84c53ca1-cde0-dd23-ab59-f6e4b7d46b14/mzaf_2027856968842453238.plus.aac.p.m4a"
+},
+"apple:song|Something There|Beauty and the Beast": {
+"a": "Robby Benson, Jerry Orbach, Paige O'Hara, Angela Lansbury, David Ogden Stiers & Disney",
+"c": "Beauty and the Beast (Original Motion Picture Soundtrack)",
+"t": "Something There",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/98/1c/37981c80-8d00-abe8-8eea-747d35fb6fb3/mzaf_9759789952166852553.plus.aac.p.m4a"
+},
+"apple:song|Son of Man|Tarzan": {
+"a": "Phil Collins",
+"c": "Tarzan (Original Motion Picture Soundtrack)",
+"t": "Son of Man",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/16/59/651659aa-2cef-a0d0-769c-ab8e383fd394/mzaf_4593168112816192799.plus.aac.p.m4a"
+},
+"apple:song|Song of Storms|Zelda": {
+"a": "The Marcus Hedges Trend Orchestra",
+"c": "Zelda: Link's Ocarina Orchestrated",
+"t": "Song of Storms",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/97/f0/5297f0c8-90ef-ffe5-08d6-0f8fc8753c32/mzaf_6957613020052666767.plus.aac.p.m4a"
+},
+"apple:song|Spiral Mountain|Banjo-Kazooie": {
+"a": "NinDjent0",
+"c": "Bandj0 Kaz00ka: Banjo Kazooie Original Soundtrack",
+"t": "Spiral Mountain (From \"Banjo Kazooie\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/54/26/e3/5426e39c-6600-fcae-01fa-9cccfcf5eb8d/mzaf_11758116585699811210.plus.aac.p.m4a"
+},
+"apple:song|Splattack!|Splatoon": {
+"a": "The Consouls",
+"c": "Consouls 2 - 3",
+"t": "Splattack (Splatoon)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/58/8a/02588abd-9632-2b8d-fd45-dbce54ad46cd/mzaf_11303466488820469742.plus.aac.p.m4a"
+},
+"apple:song|Stage Theme|Ice Climber": {
+"a": "Konami Kukeiha Club",
+"c": "Monster Chronicles Oreca Battle Original Soundtrack!",
+"t": "Stage Theme (Getsu Fuuma Den)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b9/c0/bc/b9c0bce9-55df-7f91-ef08-4623f3b94901/mzaf_5527484456642813276.plus.aac.p.m4a"
+},
+"apple:song|Star Dream|Kirby Planet Robobot": {
+"a": "Kirby: Planet Robobot Soundteam",
+"c": "Kirby: Planet Robobot Original Soundtrack",
+"t": "Vs. Star Dream",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/71/c7/2d71c74f-15e4-f877-50de-dd9d6d374b08/mzaf_11012786523473815332.plus.aac.p.m4a"
+},
+"apple:song|Stickerbrush Symphony|Donkey Kong Country 2": {
+"a": "Arcade Player",
+"c": "Donkey Kong Country 2: Diddy's Kong Quest, Iconic Themes",
+"t": "Stickerbrush Symphony (Brambles) [From \"Donkey Kong Country 2\"]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/24/fb/a824fb9b-bb73-5655-94cb-0c4d3a945897/mzaf_9183931927248431584.plus.aac.p.m4a"
+},
+"apple:song|Still Alive|Portal": {
+"a": "Aperture Science Psychoacoustic Laboratories",
+"c": "Portal 2: Songs to Test By (Original Game Soundtrack) [Collectors Edition]",
+"t": "Still Alive",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/eb/67/48eb6758-189e-4186-33f9-5cf601619e13/mzaf_12517574215517366652.plus.aac.p.m4a"
+},
+"apple:song|Strangers Like Me|Tarzan": {
+"a": "Phil Collins",
+"c": "Tarzan (Original Motion Picture Soundtrack)",
+"t": "Strangers Like Me",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/4b/4f/aa4b4f72-1a6e-6a8f-eaee-328d93ded3ae/mzaf_11601971678990951425.plus.aac.p.m4a"
+},
+"apple:song|Sunflower|Spider-Verse": {
+"a": "Post Malone & Swae Lee",
+"c": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)",
+"t": "Sunflower (Spider-Man: Into the Spider-Verse)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/f0/d6/98f0d67e-f8bf-762d-cac7-1c6b3b6b35dd/mzaf_4543283896248560946.plus.aac.p.m4a"
+},
+"apple:song|Sunny Beach|Wave Race 64": {
+"a": "Stewart Copeland & Toys For Bob Audio",
+"c": "Spyro Reignited Trilogy (Official Game Soundtrack)",
+"t": "Sunny Beach",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/c8/39/09c83990-f3f7-25bb-fa40-7015c7a9e96d/mzaf_7526558009686115587.plus.aac.p.m4a"
+},
+"apple:song|Super Bell Hill|Super Mario 3D World": {
+"a": "NoteBlock",
+"c": "Super Bell Hill (From \"Super Mario 3d World\") - Single",
+"t": "Super Bell Hill (From \"Super Mario 3d World\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8c/62/04/8c6204c6-9cf6-cc4a-9a5a-1d4f904a3b70/mzaf_7746936534390744422.plus.aac.p.m4a"
+},
+"apple:song|Supercalifragilisticexpialidocious|Mary Poppins": {
+"a": "Julie Andrews, Dick Van Dyke & The Pearly Chorus",
+"c": "Mary Poppins (Original Motion Picture Soundtrack)",
+"t": "Supercalifragilisticexpialidocious",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/a3/8a/4fa38aa4-9f06-6d13-ed88-d76e31c3432f/mzaf_12162048678624997974.plus.aac.p.m4a"
+},
+"apple:song|Surface Pressure|Encanto": {
+"a": "Jessica Darrow",
+"c": "Encanto (Original Motion Picture Soundtrack)",
+"t": "Surface Pressure",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/f6/4f/aaf64f86-db9a-ff3e-fff0-1dd936c5d0d0/mzaf_11597969219394211180.plus.aac.p.m4a"
+},
+"apple:song|Sweden|Minecraft": {
+"a": "C418",
+"c": "Minecraft - Volume Alpha",
+"t": "Sweden",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/31/01/af310107-0572-ec8a-0e8b-d99035407230/mzaf_13152283240780583171.plus.aac.p.m4a"
+},
+"apple:song|Tal Tal Heights|Zelda: Link's Awakening": {
+"a": "Alala",
+"c": "Tal Tal Heights (from 'the Legend of Zelda: Link's Awakening') [Epic Version] - Single",
+"t": "Tal Tal Heights (from 'the Legend of Zelda: Link's Awakening') - Epic Version",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/24/4e/8c/244e8c41-0811-b3c0-0434-436c6829d2a2/mzaf_12372663498971007635.plus.aac.p.m4a"
+},
+"apple:song|Tapu Battle|Sun/Moon": false,
+"apple:song|Techno Syndrome|Mortal Kombat": {
+"a": "The Immortals",
+"c": "Mortal Kombat - The Album",
+"t": "Techno Syndrome (Mortal Kombat)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/4f/eb/ef4feb42-d51a-ff8d-87d4-d375895f1253/mzaf_18118633569990224833.plus.aac.p.m4a"
+},
+"apple:song|Terra's Theme|Final Fantasy VI": {
+"a": "Nobuo Uematsu",
+"c": "FINAL FANTASY VI (Original Soundtrack)",
+"t": "Terra's Theme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/a8/04/1ea804d4-e5a2-7e3a-5771-335d9d97af44/mzaf_13815425037926870217.plus.aac.p.m4a"
+},
+"apple:song|Test Drive|How to Train Your Dragon": {
+"a": "John Powell",
+"c": "How To Train Your Dragon (Original Motion Picture Soundtrack / Deluxe Edition)",
+"t": "Test Drive [3m20]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/78/50/3378509b-e8c7-60b2-ae2d-595683b48431/mzaf_5228964440205754953.plus.aac.p.m4a"
+},
+"apple:song|The Apex of the World|Fire Emblem: Three Houses": {
+"a": "PitTan",
+"c": "Fire Emblem: Phoenix",
+"t": "The Apex of the World (From \"Fire Emblem: Three Houses\") [feat. Rahul Vanamali, Lyrical Lark & V2R Trio]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/d5/26/04d5261d-6289-00cb-4f6b-f78e660332b2/mzaf_3029054125604151687.plus.aac.p.m4a"
+},
+"apple:song|The Bare Necessities|The Jungle Book": {
+"a": "Dr John & The Nite Trippers",
+"c": "The Jungle Book (Original Motion Picture Soundtrack)",
+"t": "The Bare Necessities",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/e6/aa/c9e6aa9b-eeb9-6f25-09f4-952abe7c9947/mzaf_8597804790563580626.plus.aac.p.m4a"
+},
+"apple:song|The Bells of Notre Dame|The Hunchback of Notre Dame": {
+"a": "Chorus, David Ogden Stiers, Paul Kandel & Tony Jay",
+"c": "The Hunchback of Notre Dame (Original Soundtrack)",
+"t": "The Bells of Notre Dame",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/68/11/206811d4-3c37-c7c4-3caf-15d8e0b03a1b/mzaf_493668733102440265.plus.aac.p.m4a"
+},
+"apple:song|The Betrayer|Shovel Knight": {
+"a": "Jake Kaufman",
+"c": "Shovel Knight The Definitive Soundtrack",
+"t": "The Betrayer (Enchantress Final Form)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/98/70/d5987072-d33c-27da-8e92-cd303c8f248a/mzaf_16073007849326141045.plus.aac.p.m4a"
+},
+"apple:song|The Devil|Cuphead": false,
+"apple:song|The Extreme|Final Fantasy VIII": {
+"a": "Nobuo Uematsu",
+"c": "FINAL FANTASY VIII (Original Soundtrack)",
+"t": "The Extreme",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/b0/b7/2bb0b7f5-9bc5-b6b2-0bd6-48fce4c7bd54/mzaf_5135850728921094970.plus.aac.p.m4a"
+},
+"apple:song|The Fellowship|The Lord of the Rings": {
+"a": "The Smashing Pumpkins",
+"c": "The Vampire Diaries (Original Television Soundtrack)",
+"t": "The Fellowship",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/2b/27/1c2b2711-d3fc-558c-f1fe-3e1b46ccaccc/mzaf_15615601254202438096.plus.aac.p.m4a"
+},
+"apple:song|The Final Battle|Mario & Luigi: Bowser's Inside Story": {
+"a": "Jay Vincent & Michael Kramer",
+"c": "Ninjago Masters of Spinjitzu™: 2 (Original Television Soundtrack)",
+"t": "The Final Battle",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/38/fe/3538fe63-8ad9-d43f-2b2f-41c28d5beb48/mzaf_11681141923776337933.plus.aac.p.m4a"
+},
+"apple:song|The Imperial March|Star Wars": {
+"a": "John Williams & London Symphony Orchestra",
+"c": "Star Wars: The Empire Strikes Back (Original Motion Picture Soundtrack)",
+"t": "The Imperial March (Darth Vader's Theme)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/74/e4/ac74e4a8-c0cc-d1be-c860-69b4352aa5bb/mzaf_929035722676796506.plus.aac.p.m4a"
+},
+"apple:song|The Medallion Calls|Pirates of the Caribbean": {
+"a": "Klaus Badelt",
+"c": "Pirates of the Caribbean: The Curse of the Black Pearl (Original Soundtrack)",
+"t": "The Medallion Calls",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/f0/a4/7cf0a4b5-7c0c-2460-24b2-05629e024c7d/mzaf_5311374883154814003.plus.aac.p.m4a"
+},
+"apple:song|The Mob Song|Beauty and the Beast": {
+"a": "Cast of High School Musical: The Musical: The Series",
+"c": "High School Musical: The Musical: The Series (Original Soundtrack/Season 2)",
+"t": "The Mob Song",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/53/38/495338e1-8054-448e-e568-4d7d8bf8b966/mzaf_3636627075294544257.plus.aac.p.m4a"
+},
+"apple:song|The Only Thing They Fear Is You|DOOM Eternal": {
+"a": "Doom Music & Timeless Music",
+"c": "The Only Thing They Fear is You (Doom Eternal) - Single",
+"t": "The Only Thing They Fear is You (Doom Eternal)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/bf/ad/d9bfad54-29f6-601a-a2ce-f8a92a10d969/mzaf_17779862454305531401.plus.aac.p.m4a"
+},
+"apple:song|The World Revolving|Deltarune": {
+"a": "Toby Fox",
+"c": "Deltarune Chapter 1 (Original Game Soundtrack)",
+"t": "The World Revolving",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/54/8d/0f548de4-b034-dc43-70f5-b993b7e1a688/mzaf_2986158437409703607.plus.aac.p.m4a"
+},
+"apple:song|Theme A|Tetris": {
+"a": "Smooth McGroove",
+"c": "VGM Acapella: Volume 3",
+"t": "Theme a (from \"Tetris\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/22/4d/0d224d95-b663-b2c7-bf5e-a14541c064c6/mzaf_150783790451951765.plus.aac.p.m4a"
+},
+"apple:song|Theme|A Holly Jolly Christmas": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Back to the Future": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Batman (1989)": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Chariots of Fire": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Christmas Time Is Here": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Donkey Kong Country": {
+"a": "Goodknight Productions",
+"c": "The Donkey Kong Country Collection, Vol. 3",
+"t": "Theme (From \"Donkey Kong Country\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/06/92/1906925f-b48c-53e9-72cb-883532afc7db/mzaf_4995446759335094020.plus.aac.p.m4a"
+},
+"apple:song|Theme|GTA San Andreas": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Halloween": {
+"a": "Alala",
+"c": "Halloween Collection",
+"t": "Theme (From \"Spider-Man Theme\") [Halloween Version]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/02/33/410233e5-e6d7-d620-318b-b0a38f49a257/mzaf_3035978204243305378.plus.aac.p.m4a"
+},
+"apple:song|Theme|James Bond": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Jaws": {
+"a": "London Symphony Orchestra & John Williams",
+"c": "Greatest Hits 1969-1999",
+"t": "Theme (From \"Jaws\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/70/54/11705446-6d0f-bdbe-57df-42e12b4a36e3/mzaf_13183983856978193151.plus.aac.p.m4a"
+},
+"apple:song|Theme|Jurassic Park": {
+"a": "Los Angeles Philharmonic & Gustavo Dudamel",
+"c": "Celebrating John Williams (Live At Walt Disney Concert Hall, Los Angeles 2019)",
+"t": "Theme - From \"Jurassic Park\" (Live At Walt Disney Concert Hall, Los Angeles 2019)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/91/99/d491995d-7a47-a9eb-c7d8-0e2387c3c1d2/mzaf_9162710823130702622.plus.aac.p.m4a"
+},
+"apple:song|Theme|Linus and Lucy": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Mii Channel": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Mission: Impossible": {
+"a": "MAKSIM",
+"c": "The Movies",
+"t": "Theme (From \"Mission: Impossible\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/0c/14/740c14eb-540c-3e65-d8b2-732fcc3483df/mzaf_2914164249064820852.plus.aac.p.m4a"
+},
+"apple:song|Theme|Rudolph the Red-Nosed Reindeer": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Silver and Gold": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Super Mario 64 title": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Superman (1978)": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|The Avengers": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|The Good, the Bad and the Ugly": {
+"a": "Hollywood Symphony Orchestra",
+"c": "Hollywood Symphony Orchestra Selected Hits (Vol. 11, Original)",
+"t": "Theme (From The Good The Bad And The Ugly)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/0f/2c/470f2ca9-00cb-b2ce-8591-c94c7c62e593/mzaf_12546217481400388925.plus.aac.p.m4a"
+},
+"apple:song|Theme|The Incredibles": {
+"a": "Florida State University Marching Chiefs & Patrick Dunnigan",
+"c": "Come Alive!",
+"t": "Theme (From \"The Incredibles\") [Arr. P. Dunnigan for Band]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/27/1e/50271eb7-63d0-1962-70bb-3c1a5bbd9746/mzaf_17693795180235418688.plus.aac.p.m4a"
+},
+"apple:song|Theme|The Legend of Zelda": {
+"a": "London Music Works & Scott Buckley",
+"c": "Music from the Legend of Zelda",
+"t": "Theme (From \"The Legend of Zelda: Breath of the Wild\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/87/9f/c8879f3a-5c55-0909-1ba9-abfb77b67076/mzaf_16088260374948409638.plus.aac.p.m4a"
+},
+"apple:song|Theme|The Most Wonderful Day of the Year": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|The Pink Panther": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|We're a Couple of Misfits": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Welcome Christmas": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Wii Shop Channel": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|You're a Mean One, Mr. Grinch": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|Theme|Zelda: Ocarina of Time title": {
+"a": "Michael Giacchino",
+"c": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+"t": "Theme (from \"Spider Man\") [Original Television Series]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/3d/98903dea-11ed-69be-f8db-50fd89d178c1/mzaf_12408173817130875504.plus.aac.p.m4a"
+},
+"apple:song|This Is the Thanks I Get?!|Wish": {
+"a": "Chris Pine",
+"c": "Wish (Original Motion Picture Soundtrack)",
+"t": "This Is The Thanks I Get?!",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/15/08/7615080b-deef-f213-849d-e718c9fc8ae3/mzaf_17871514383419267192.plus.aac.p.m4a"
+},
+"apple:song|This Land|The Lion King": {
+"a": "Hans Zimmer & Lebo M",
+"c": "The Lion King (Original Motion Picture Soundtrack)",
+"t": "This Land (Score)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/e4/df/21e4df43-bc78-c426-0eb8-0a36efbfb932/mzaf_1107288295767979370.plus.aac.p.m4a"
+},
+"apple:song|This Wish|Wish": {
+"a": "Ariana DeBose",
+"c": "Wish (Original Motion Picture Soundtrack)",
+"t": "This Wish",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/b4/36/11b436e0-df6e-a9c6-1c99-fcd47423cd43/mzaf_4135231375783750933.plus.aac.p.m4a"
+},
+"apple:song|Time|Inception": {
+"a": "Hans Zimmer",
+"c": "Inception (Music from the Motion Picture)",
+"t": "Time",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/1d/a4/e01da4a2-a75f-7ebf-9971-3d49e17efc57/mzaf_10500078769097048384.plus.aac.p.m4a"
+},
+"apple:song|Title|Animal Crossing": {
+"a": "Omori",
+"c": "Omori (Original Game Soundtrack), Pt.1",
+"t": "Title",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/8d/58/df8d5829-6234-cba0-77bf-386f5b30678e/mzaf_9236064991229072581.plus.aac.p.m4a"
+},
+"apple:song|Title|Crash Bandicoot": {
+"a": "Omori",
+"c": "Omori (Original Game Soundtrack), Pt.1",
+"t": "Title",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/8d/58/df8d5829-6234-cba0-77bf-386f5b30678e/mzaf_9236064991229072581.plus.aac.p.m4a"
+},
+"apple:song|Title|Hollow Knight": {
+"a": "Omori",
+"c": "Omori (Original Game Soundtrack), Pt.1",
+"t": "Title",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/8d/58/df8d5829-6234-cba0-77bf-386f5b30678e/mzaf_9236064991229072581.plus.aac.p.m4a"
+},
+"apple:song|Title|Mega Man 2": {
+"a": "鈴木まり香",
+"c": "Mega Man 11 Original Soundtrack",
+"t": "Title",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/2a/cc/b62acc92-3b98-0875-03a6-b2c944c5f4cf/mzaf_8961929090657108796.plus.aac.p.m4a"
+},
+"apple:song|Title|Metroid": {
+"a": "Respawn Tunes",
+"c": "Metroid Mission One Orchestra",
+"t": "Title",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/bb/9d/20bb9d11-07bf-1d3c-4db4-a2ef5b8f0258/mzaf_7893405821347584276.plus.aac.p.m4a"
+},
+"apple:song|Title|Spyro the Dragon": {
+"a": "Omori",
+"c": "Omori (Original Game Soundtrack), Pt.1",
+"t": "Title",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/8d/58/df8d5829-6234-cba0-77bf-386f5b30678e/mzaf_9236064991229072581.plus.aac.p.m4a"
+},
+"apple:song|Title|Star Fox 64": {
+"a": "Omori",
+"c": "Omori (Original Game Soundtrack), Pt.1",
+"t": "Title",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/8d/58/df8d5829-6234-cba0-77bf-386f5b30678e/mzaf_9236064991229072581.plus.aac.p.m4a"
+},
+"apple:song|Title|Wii Sports": {
+"a": "Omori",
+"c": "Omori (Original Game Soundtrack), Pt.1",
+"t": "Title",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/8d/58/df8d5829-6234-cba0-77bf-386f5b30678e/mzaf_9236064991229072581.plus.aac.p.m4a"
+},
+"apple:song|To Zanarkand|Final Fantasy X": {
+"a": "Taylor Davis",
+"c": "Gaming Fantasy",
+"t": "To Zanarkand (Final Fantasy X)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/5d/20/e15d2099-b617-38df-e93e-ab01b4c8542c/mzaf_3217101076741750220.plus.aac.p.m4a"
+},
+"apple:song|Trainer Battle|Diamond/Pearl": {
+"a": "Arcade Player",
+"c": "Pokémon Diamond, Pearl: Iconic Themes",
+"t": "Trainer Battle (From \"Pokémon: Diamond, Pearl\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/ce/a0/35cea09f-12b8-e9fc-9dc2-1ff95ecc2eff/mzaf_16396940029521442632.plus.aac.p.m4a"
+},
+"apple:song|Trainer Battle|Gold/Silver": {
+"a": "The Greatest Bits",
+"c": "Pokemon Gold & Silver Game Boy Classics",
+"t": "Trainer Battle",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2a/28/94/2a2894da-8a9a-b3f9-05e7-b0eb57b47d6f/mzaf_9648586241089740006.plus.aac.p.m4a"
+},
+"apple:song|Trainer Battle|Red/Blue": {
+"a": "Daniel Tidwell",
+"c": "Versus Video Games 3",
+"t": "Trainer Battle (Pokémon Red, Blue and Yellow)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/88/a3/d288a360-3a20-3fc1-58b7-482283b1665d/mzaf_8084085150309803889.plus.aac.p.m4a"
+},
+"apple:song|Trainer Battle|Ruby/Sapphire": {
+"a": "gabocarina96",
+"c": "Vgm Covers, Vol. 6",
+"t": "Trainer Battle (From \"Pokémon Ruby / Sapphire\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/38/c3/95/38c395ee-774d-f030-2820-e40f14db6ff9/mzaf_16641899380006927615.plus.aac.p.m4a"
+},
+"apple:song|Tristram|Diablo II": {
+"a": "Neal Acree, Russell Brower, Derek Duke, Edo Guidotti, Jason Hayes, Joseph Lawrence & Glenn Stafford",
+"c": "Diablo III: Haunted Sounds of Sanctuary",
+"t": "Tristram",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/50/55/6e505584-97a1-6535-3c1a-8680239451d2/mzaf_14547651840968225245.plus.aac.p.m4a"
+},
+"apple:song|Trust in Me|The Jungle Book": {
+"a": "Sterling Holloway",
+"c": "The Jungle Book (Original Soundtrack)",
+"t": "Trust In Me (The Python's Song)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/b6/c8/a1b6c894-4983-ac58-d919-1f105c5bc659/mzaf_17924911667335404099.plus.aac.p.m4a"
+},
+"apple:song|Try Everything|Zootopia": {
+"a": "Shakira",
+"c": "Zootopia (Original Motion Picture Soundtrack)",
+"t": "Try Everything",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/c8/2d/28c82d58-fe60-4517-a0da-e322fe96e979/mzaf_16490713264143380765.plus.aac.p.m4a"
+},
+"apple:song|Tubular Bells|The Exorcist": {
+"a": "David Wingo & Amman Abbasi",
+"c": "The Exorcist: Believer (Original Motion Picture Soundtrack)",
+"t": "Tubular Bells - Believer",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/18/a0/28/18a028df-8c92-5be7-5bed-ea3a23302ead/mzaf_2800780809470382143.plus.aac.p.m4a"
+},
+"apple:song|Two Worlds|Tarzan": {
+"a": "Phil Collins",
+"c": "Tarzan (Original Motion Picture Soundtrack)",
+"t": "Two Worlds",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/b7/40/91b7401c-5888-bed2-3a30-b81ecb00ebb4/mzaf_7689147845756406890.plus.aac.p.m4a"
+},
+"apple:song|Ultra Necrozma|Ultra Sun/Moon": false,
+"apple:song|Un Poco Loco|Coco": {
+"a": "Anthony Gonzalez & Gael García Bernal",
+"c": "Coco (Original Motion Picture Soundtrack)",
+"t": "Un Poco Loco",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/c8/23/01c82378-2e20-9c98-9c91-7d5226b48c74/mzaf_2131918418545124741.plus.aac.p.m4a"
+},
+"apple:song|Under the Sea|The Little Mermaid": {
+"a": "Samuel E. Wright",
+"c": "The Little Mermaid (Original Motion Picture Soundtrack) [Special Edition]",
+"t": "Under the Sea",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/56/f1/6d56f14e-6eb9-bccb-f35f-cc095198b214/mzaf_12691324882737178120.plus.aac.p.m4a"
+},
+"apple:song|Underground|Super Mario Bros.": {
+"a": "The Marcus Hedges Trend Orchestra",
+"c": "Super Mario: The Classics (Orchestrated)",
+"t": "Underground (From Super Mario Bros.\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/30/95/d9/3095d9e8-a7e0-6b02-336b-74a29a37e841/mzaf_5606491005017626135.plus.aac.p.m4a"
+},
+"apple:song|Undertale|Undertale": {
+"a": "Toby Fox",
+"c": "Undertale Soundtrack",
+"t": "Undertale",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/5a/49/e85a49d2-59d9-9f9c-ce61-a2362f0f977a/mzaf_2403731029991969987.plus.aac.p.m4a"
+},
+"apple:song|Vigil|Mass Effect": {
+"a": "The Nerdy Flutist",
+"c": "Vigil (from Mass Effect original game soundtrack) - Single",
+"t": "Vigil (from Mass Effect original game soundtrack)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/5c/31/9e5c31ad-a135-e897-99a5-5e1667b5e651/mzaf_16639130489747583284.plus.aac.p.m4a"
+},
+"apple:song|Waiting on a Miracle|Encanto": {
+"a": "Stephanie Beatriz",
+"c": "Encanto (Original Motion Picture Soundtrack)",
+"t": "Waiting On A Miracle",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/49/4b/fd494ba9-0b17-6c17-d714-7ee5beff46a9/mzaf_17907062781142189431.plus.aac.p.m4a"
+},
+"apple:song|Wakanda|Black Panther": {
+"a": "Ludwig Göransson",
+"c": "Black Panther (Original Score)",
+"t": "Wakanda",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/5f/63/725f631d-a53f-447b-dcfd-bde1155f666d/mzaf_5334822440807334287.plus.aac.p.m4a"
+},
+"apple:song|Wake Up, Get Up, Get Out There|Persona 5": {
+"a": "Lyn",
+"c": "Persona 5 (Original Soundtrack)",
+"t": "Wake Up, Get Up, Get Out There",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/29/09/552909d8-c0ca-9abb-0434-143c90877fa2/mzaf_15962778708506970121.plus.aac.p.m4a"
+},
+"apple:song|We Don't Talk About Bruno|Encanto": {
+"a": "Carolina Gaitán - La Gaita, Mauro Castillo, Adassa, Rhenzy Feliz, Diane Guerrero, Stephanie Beatriz & Encanto - Cast",
+"c": "Encanto (Original Motion Picture Soundtrack)",
+"t": "We Don't Talk About Bruno",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/0a/76/550a76f2-cf9c-3e07-8b9c-5c210e73af44/mzaf_13858819433882654714.plus.aac.p.m4a"
+},
+"apple:song|Weight of the World|NieR: Automata": {
+"a": "Keiichi Okabe",
+"c": "NieR:Automata Ver1.1a (Original Soundtrack)",
+"t": "Weight of the World - English Version (Ver1.1a)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/2f/94/602f9464-109b-6202-a140-fff7bd3f4ce4/mzaf_8723059719664842054.plus.aac.p.m4a"
+},
+"apple:song|Welcome to Jurassic World|Jurassic World": {
+"a": "Michael Giacchino",
+"c": "Jurassic World (Original Motion Picture Soundtrack)",
+"t": "Welcome to Jurassic World",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/52/0a/77520ae3-ceb1-941a-fd01-abff67eb61b6/mzaf_6558404206009662700.plus.aac.p.m4a"
+},
+"apple:song|What I'm Made Of|Sonic Heroes": {
+"a": "GaMetal",
+"c": "What I'm Made of (Sonic Heroes) [feat. Jonny Atma] - Single",
+"t": "What I'm Made of (Sonic Heroes) [feat. Jonny Atma]",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/91/d5/5391d5f3-32bb-b830-6cb5-4446d03f566c/mzaf_1230337916405913796.plus.aac.p.m4a"
+},
+"apple:song|What's My Name (Descendants 2)|Descendants 2": {
+"a": "China Anne McClain, Thomas Doherty & Dylan Playfair",
+"c": "Descendants 2 (Original TV Movie Soundtrack)",
+"t": "What's My Name",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/76/a8/b576a8f0-b1ce-54c7-6ead-cb4023a2f519/mzaf_6308617997329712326.plus.aac.p.m4a"
+},
+"apple:song|When Will My Life Begin|Tangled": {
+"a": "Mandy Moore",
+"c": "Tangled (Soundtrack from the Motion Picture)",
+"t": "When Will My Life Begin",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/1b/eb/201bebe1-9201-c7d2-d6d6-f7eea91e4d47/mzaf_795081222795515404.plus.aac.p.m4a"
+},
+"apple:song|When You Wish Upon a Star|Pinocchio": {
+"a": "Cliff Edwards & Disney Studio Chorus",
+"c": "Pinocchio (Original Motion Picture Soundtrack)",
+"t": "When You Wish Upon a Star",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/69/68/bb6968bb-f685-21fa-fb1b-51d88e37d290/mzaf_1955589852381212005.plus.aac.p.m4a"
+},
+"apple:song|Why So Serious?|The Dark Knight": {
+"a": "James Newton Howard & Hans Zimmer",
+"c": "The Dark Knight (Original Motion Picture Soundtrack)",
+"t": "Why So Serious?",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/98/5d/97985da8-5a50-bf01-ad64-3387d26ef2f7/mzaf_1097861028012296191.plus.aac.p.m4a"
+},
+"apple:song|Wii Moo Moo Meadows|Mario Kart Wii": {
+"a": "The Greatest Bits",
+"c": "Mario Kart Wii, Vol. 2",
+"t": "Moo Moo Meadows (From \"Mario Kart Wii\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/30/f9/a3/30f9a32b-cbf0-d23d-68f1-bf2c21dd43a8/mzaf_15478495587913142369.plus.aac.p.m4a"
+},
+"apple:song|Wild Battle|Black/White": false,
+"apple:song|Wild Battle|Diamond/Pearl": false,
+"apple:song|Wild Battle|Gold/Silver": false,
+"apple:song|Wild Battle|Red/Blue": {
+"a": "Rod Herold",
+"c": "Video Game Epic Covers, Vol. 2",
+"t": "Wild Battle (From \"Pokemon Red / Blue / Yellow\")",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/43/cb/75/43cb7538-5755-3ff5-6bb4-bcb74ce0e584/mzaf_3227470916798269775.plus.aac.p.m4a"
+},
+"apple:song|Wild Battle|Ruby/Sapphire": false,
+"apple:song|Wild Battle|Sun/Moon": false,
+"apple:song|Wild Battle|X/Y": false,
+"apple:song|World Revolution|Chrono Trigger": {
+"a": "Yasunori Mitsuda",
+"c": "Chrono Trigger (Original Soundtrack) [DS Version]",
+"t": "World Revolution",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/20/90/852090bd-8682-bb93-2ac6-b175792819fd/mzaf_16573908993986415386.plus.aac.p.m4a"
+},
+"apple:song|You Can Do Anything|Sonic CD": {
+"a": "Celestial Sky Studios",
+"c": "Sonic CD: A Timeless Discovery",
+"t": "You Can Do Anything (Title Screen)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/db/e2/5fdbe28d-4658-1865-2f25-e1aa00f57de2/mzaf_15366156153345526698.plus.aac.p.m4a"
+},
+"apple:song|You Will Know Our Names|Xenoblade Chronicles": {
+"a": "JDV",
+"c": "You Will Know Our Names (From \"Xenoblade Chronicles\") [feat. Kyle Kraft] - Single",
+"t": "You Will Know Our Names (From \"Xenoblade Chronicles\") (feat. Kyle Kraft)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/95/44/64/9544647b-8d6d-2db9-febd-819e6ee0b145/mzaf_13198902424000608010.plus.aac.p.m4a"
+},
+"apple:song|You'll Be in My Heart|Tarzan": {
+"a": "Phil Collins",
+"c": "Tarzan (Original Motion Picture Soundtrack)",
+"t": "You'll Be In My Heart",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/fc/47/08fc476e-a468-6d99-7a38-10dd069438ad/mzaf_9160167947158091816.plus.aac.p.m4a"
+},
+"apple:song|You're Only Second Rate|The Return of Jafar": {
+"a": "Jafar & Jonathan Freeman",
+"c": "Aladdin and the King of Thieves (Original Soundtrack)",
+"t": "You're Only Second Rate (The Return of Jafar)",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/74/a8/ba74a884-8195-a245-7172-03749089fc71/mzaf_458939187362777247.plus.aac.p.m4a"
+},
+"apple:song|You're Welcome|Moana": {
+"a": "Dwayne Johnson",
+"c": "Moana (Original Motion Picture Soundtrack/Deluxe Edition)",
+"t": "You're Welcome",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/86/82/9d8682fb-a9fd-87d3-a48f-19d30afa57b6/mzaf_18144097467738737166.plus.aac.p.m4a"
+},
+"apple:song|You've Got a Friend in Me|Toy Story": {
+"a": "Randy Newman",
+"c": "Toy Story (An Original Walt Disney Records Soundtrack)",
+"t": "You've Got a Friend In Me",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/33/7d/74337de2-3b51-db2e-3f46-2b4159212c89/mzaf_1795543695107107317.plus.aac.p.m4a"
+},
+"apple:song|Zero to Hero|Hercules": {
+"a": "Lillias White, Cheryl Freeman, LaChanze, Roz Ryan, Vaneese Thomas & Tawatha Agee",
+"c": "Hercules (Original Motion Picture Soundtrack)",
+"t": "Zero To Hero",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/26/7a/f7267a0c-c68f-ea63-0993-958686ce7aa7/mzaf_355220326730073745.plus.aac.p.m4a"
+},
 "yt:101 Dalmatians: The Series theme song intro": [
 {
 "d": 61,
