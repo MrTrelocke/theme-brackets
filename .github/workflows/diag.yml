@@ -1,0 +1,24 @@
+name: Diag
+on:
+  push:
+    branches: [diag]
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q yt-dlp
+          {
+          echo "== AT anime filter"; curl -s -m 20 -o /dev/null -w "%{http_code} %{time_total}s\n" -A "theme-brackets/1.0" "https://api.animethemes.moe/anime?filter[name]=Cowboy%20Bebop"
+          echo "== AT body head"; curl -s -m 20 -A "theme-brackets/1.0" "https://api.animethemes.moe/anime?filter[name]=Cowboy%20Bebop&fields[anime]=slug,name" | head -c 300; echo
+          echo "== AT search"; curl -s -m 20 -A "theme-brackets/1.0" "https://api.animethemes.moe/search?q=Shingeki%20no%20Kyojin&fields[search]=anime&fields[anime]=slug,name" | head -c 300; echo
+          echo "== AT headers"; curl -s -m 20 -I -A "theme-brackets/1.0" "https://api.animethemes.moe/anime/cowboy_bebop" | head -20
+          echo "== AT cors"; curl -s -m 20 -I -H "Origin: https://mrtrelocke.github.io" "https://api.animethemes.moe/anime/cowboy_bebop" | grep -i access-control
+          echo "== YT"; time yt-dlp --flat-playlist --print "%(id)s %(duration)s %(title)s" "ytsearch3:DuckTales theme song intro" 2>&1 | head -5
+          } > diag.txt 2>&1
+          git config user.name bot; git config user.email actions@users.noreply.github.com
+          git add diag.txt; git commit -qm diag; git push
