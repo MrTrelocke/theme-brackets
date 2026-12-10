@@ -115,6 +115,8 @@ def slim_anime(a):
 
 
 def anime_item(display, query, slug, tags=""):
+    if time.time() - START > BUDGET and ("anime:" + query) not in cache:
+        return None
     a = find_anime(query)
     if not a:
         report.append(f"ANIME NOT FOUND: {display} (search '{query}')")
@@ -145,21 +147,28 @@ def parse_anime(block, has_tags=True):
 
 
 # ---------- YouTube ----------
-_ydl = None
+import threading
+from concurrent.futures import ThreadPoolExecutor
+_tl = threading.local()
+START = time.time()
+BUDGET = float(os.environ.get("BUDGET_MIN", "70")) * 60
+_lock = threading.Lock()
 
 
 def yt_search(query, lo, hi):
-    global _ydl
     key = f"yt:{query}"
     if key in cache and cache[key] is not None:
         return cache[key]
-    if _ydl is None:
+    if time.time() - START > BUDGET:
+        return None
+    if not hasattr(_tl, "ydl"):
         import yt_dlp
-        _ydl = yt_dlp.YoutubeDL({"quiet": True, "extract_flat": True, "skip_download": True, "noplaylist": True})
+        _tl.ydl = yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "extract_flat": True, "skip_download": True, "noplaylist": True, "socket_timeout": 20})
     try:
-        info = _ydl.extract_info("ytsearch8:" + query, download=False)
+        info = _tl.ydl.extract_info("ytsearch8:" + query, download=False)
     except Exception as e:
-        report.append(f"YT ERROR: {query}: {str(e)[:120]}")
+        with _lock:
+            report.append(f"YT ERROR: {query}: {str(e)[:120]}")
         return None
     cands = []
     for e in info.get("entries") or []:
@@ -170,7 +179,8 @@ def yt_search(query, lo, hi):
     if not cands:
         cands = [{"id": e["id"], "t": (e.get("title") or "")[:90], "d": int(e.get("duration") or 0)} for e in (info.get("entries") or [])[:3] if e.get("id")]
     cands = cands[:4]
-    cache[key] = cands
+    with _lock:
+        cache[key] = cands
     return cands
 
 
@@ -180,7 +190,7 @@ RANGES = {"theme song intro": (15, 200), "English opening theme": (20, 200), "in
 
 def yt_items(cid, suffix, block):
     lo, hi = RANGES.get(suffix, (30, 480))
-    items = []
+    items, todo = [], []
     for line in block.strip().splitlines():
         line = line.strip()
         if not line:
@@ -203,7 +213,10 @@ def yt_items(cid, suffix, block):
             title = title or "English opening"
         if cid == "jingles":
             title = title or "Jingle"
-        cands = yt_search(query, lo, hi)
+        todo.append((label, query, media, title))
+    with ThreadPoolExecutor(6) as ex:
+        results = list(ex.map(lambda t: yt_search(t[1], lo, hi), todo))
+    for (label, query, media, title), cands in zip(todo, results):
         if not cands:
             report.append(f"YT NO RESULTS: [{cid}] {label}")
             continue
