@@ -188,7 +188,7 @@ def yt_search(query, lo, hi, want=None):
             nums = re.findall(r"(?i)(?:op|opening)\s*[#.]?\s*0*(\d+)", c["t"])
             return 0 if want in nums else (2 if nums else 1)
         cands.sort(key=num_ok)
-        cands = [c for c in cands if num_ok(c) < 2] or cands
+        cands = [c for c in cands if num_ok(c) < 2]
     cands = cands[:4]
     with _lock:
         cache[key] = cands
