@@ -114,16 +114,27 @@ def slim_anime(a):
     return {"slug": a["slug"], "name": a["name"], "year": a.get("year"), "img": img, "themes": themes}
 
 
+NOISE = re.compile(r"(?i)^(creditless|clean|textless|nc ?op|nc ?ed|non ?credit|4k|uhd|hd|1080p|60 ?fps|full|tv ?size|official|opening|ending|op|ed|\d+|\W+|\s+)+$")
+
+
+def _similar(a, b):
+    import difflib
+    a, b = norm(a), norm(b)
+    return bool(a) and (a in b or b in a or difflib.SequenceMatcher(None, a, b[:len(a) + 3]).ratio() > 0.75)
+
+
 def clean_song(yt_title, display):
     t = yt_title or ""
-    m = re.search(r'["“「『]([^"”」』]{2,60})["”」』]', t)
-    if m:
-        return m.group(1).strip()
-    for pat in [r"\[[^\]]*\]", r"\([^)]*\)", r"(?i)\b(creditless|clean|textless|nc ?op|nc ?ed|4k|1080p|60 ?fps|hd|full|tv ?size|official|ver\.?|version)\b",
-                r"(?i)\b(opening|ending|op|ed)\s*\d*\b", r"(?i)season\s*\d+", r"(?i)" + re.escape(display)]:
+    for m in re.finditer(r'["\u201c\u300c\u300e]([^"\u201d\u300d\u300f]{2,60})["\u201d\u300d\u300f]', t):
+        seg = m.group(1).strip()
+        if not NOISE.match(seg) and norm(seg) != norm(display) and not re.search(r"[\u3040-\u30ff\u4e00-\u9fff]{6,}", seg):
+            return seg
+    t = re.sub(r'["\u201c\u300c\u300e][^"\u201d\u300d\u300f]*["\u201d\u300d\u300f]', " ", t)
+    for pat in [r"\[[^\]]*\]", r"\([^)]*\)", r"(?i)\b(creditless|clean|textless|non ?credit|nc ?op|nc ?ed|4k|uhd|1080p|2160p|60 ?fps|24 ?fps|hd|full|tv ?size|official|ver\.?|version|blu-?ray|remastered)\b",
+                r"(?i)\b(opening|ending|op|ed)\s*[#.\u2116]?\s*\d*\b", r"(?i)season\s*\d+", r"(?i)\bv\d\b", r"(?i)" + re.escape(display)]:
         t = re.sub(pat, " ", t)
-    parts = [p.strip(" -|:・/") for p in re.split(r"[|–—-]", t)]
-    parts = [p for p in parts if len(p) > 1]
+    parts = [p.strip(" -|:\u30fb/,.") for p in re.split(r"[|/\u2013\u2014-]", t)]
+    parts = [p for p in parts if len(p) > 1 and not NOISE.match(p) and not _similar(p, display)]
     return (parts[0] if parts else "")[:60]
 
 
@@ -137,7 +148,7 @@ def anime_item(display, query, slug, tags="", strict=False):
         return None
     year = spec.YEARS.get(f"{display}|{slug}") or spec.YEARS.get(display)
     return {"id": "a-" + norm(display)[:40] + "-" + slug.lower(), "src": "yt", "yt": [c["id"] for c in cands],
-            "ytTitle": cands[0]["t"], "media": display, "title": clean_song(cands[0]["t"], display),
+            "ytTitle": cands[0]["t"], "media": display, "title": "",
             "artist": "", "tag": f"{word} {num}", "year": year, "tags": tags}
 
 
