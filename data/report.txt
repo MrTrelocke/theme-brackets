@@ -1,4 +1,4 @@
-BEST PART: 350 Apple previews, 0 most-replayed starts, 1030 from 0:00 (of 1380); 1561 heatmaps still to fetch; 466 Apple calls this run
+BEST PART: 676 Apple previews, 0 most-replayed starts, 704 from 0:00 (of 1380); 600 songs still to check; 1618 Apple calls this run
 
 CATEGORIES
 anime-ops: 231
@@ -43,5 +43,5 @@ sitcom: 66
 jingles: 32
 xmas: 32
 
-PROBLEMS (1)
-HEATMAP: stopped after repeated errors (ERROR: [youtube] z3ZiVn5L9vM: Sign in to confirm you’re not a bot. This helps protect our community.)
+PROBLEMS (0)
+
