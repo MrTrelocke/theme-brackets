@@ -305,6 +305,20 @@ def main():
         yt_cats[cid] = yt_items(cid, suffix, block)
         save_cache()
 
+    # best part for Quick listen (Apple previews, then YouTube most-replayed)
+    import bestpart
+    kind_of = lambda c: "song" if c in bestpart.SONG_CATS else "theme" if c in bestpart.THEME_CATS else None
+    groups = [(kind_of(c), v) for c, v in yt_cats.items() if kind_of(c) == "song"]
+    groups += [("anime", pools["ops"]), ("anime", pools["eds"])] + [("anime", v) for v in series_items.values()]
+    groups += [(kind_of(c), v) for c, v in yt_cats.items() if kind_of(c) != "song"]
+    info = bestpart.enrich(groups, cache, report, clean_song, budget_min=float(os.environ.get("BEST_MIN", "45")), save=save_cache)
+    allit = {i["id"]: i for _, v in groups for i in v}
+    n_pv = sum(1 for i in allit.values() if i.get("pv"))
+    n_hm = sum(1 for i in allit.values() if not i.get("pv") and i.get("hm"))
+    bp = (f"BEST PART: {n_pv} Apple previews, {n_hm} most-replayed starts, {len(allit) - n_pv - n_hm} from 0:00 "
+          f"(of {len(allit)}); {info['heatmap_missing']} heatmaps still to fetch; {info['apple_calls']} Apple calls this run")
+    save_cache()
+
     index = []
     for cid, name, group, kind, p in spec.CATEGORIES:
         if kind == "anime":
@@ -340,8 +354,9 @@ def main():
     save_cache()
     summary = [f"{c['id']}: {c['count']}" for c in index]
     open(os.path.join(ROOT, "data", "report.txt"), "w").write(
-        "CATEGORIES\n" + "\n".join(summary) + "\n\nPROBLEMS (" + str(len(report)) + ")\n" + "\n".join(report) + "\n")
+        bp + "\n\nCATEGORIES\n" + "\n".join(summary) + "\n\nPROBLEMS (" + str(len(report)) + ")\n" + "\n".join(report) + "\n")
     print("\n".join(summary))
+    print(bp)
     print(f"{len(report)} problems")
 
 

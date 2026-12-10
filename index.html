@@ -164,6 +164,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   </div>
   <div class="bar"><i id="npBar"></i></div>
 </div>
+<audio id="aud" preload="none"></audio>
 <script>
 {
 const REPO = "MrTrelocke/theme-brackets";
@@ -176,7 +177,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
 let INDEX = null, S = null;
-let autoplay = store.get("tb:auto", true), quick = store.get("tb:quick", false);
+let autoplay = store.get("tb:auto", true), listen = store.get("tb:listen", store.get("tb:quick", false) ? "best" : "full");
 const cache = {};
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 function toast(msg, ms = 1800) {
@@ -366,37 +367,65 @@ function ytState(e) { if (!now) return; if (e.data === 1) setPP(true); if (e.dat
 function ytError() {
   if (!now) return;
   now.cand++;
-  if (now.cand < now.list.length) yt.loadVideoById(now.list[now.cand]);
+  if (now.cand < now.list.length) { now.start = clipStart(now.item, now.list[now.cand]); yt.loadVideoById({videoId: now.list[now.cand], startSeconds: now.start}); }
   else { setPP(false); $("#npSub").textContent = "This clip won't play. Try Swap video, or report it."; }
 }
-function stopAll() { if (yt && yt.pauseVideo) try { yt.pauseVideo(); } catch {} clearInterval(ytTimer); setPP(false); }
+function stopAll() { aud.pause(); if (yt && yt.pauseVideo) try { yt.pauseVideo(); } catch {} clearInterval(ytTimer); setPP(false); }
+const aud = $("#aud");
+const clipStart = (item, v) => listen === "best" ? ((item.hm && item.hm[v]) || 0) : 0;
 async function play(item, side, onEnd, hide) {
   stopAll();
-  now = {item, side, cand: 0, onEnd, list: vids(item)};
+  now = {item, side, cand: 0, onEnd, list: vids(item), mode: listen};
   document.documentElement.style.setProperty("--np", side === "A" ? "var(--a)" : side === "B" ? "var(--b)" : "var(--win)");
   $("#player").hidden = false;
   $("#player").classList.toggle("blind", !!hide);
+  const usePv = listen === "best" && item.pv && item.pv.u;
   $("#npTitle").textContent = hide ? (side === "A" || side === "B" ? `Song ${side}` : "Mystery song") : item.media;
-  $("#npSub").textContent = hide ? "Names hidden" : [item.tag, item.title].filter(Boolean).join(" · ");
+  $("#npSub").textContent = hide ? (listen === "full" ? "Names hidden" : "Names hidden · 30s clip")
+    : usePv ? `Apple Music preview · ${item.pv.t}${item.pv.a ? " · " + item.pv.a : ""}`
+    : [item.tag, item.title, listen === "best" ? ((item.hm && item.hm[now.list[0]]) ? "best 30s" : "first 30s") : listen === "start" ? "first 30s" : ""].filter(Boolean).join(" · ");
   $("#npBar").style.width = "0";
   $$(".card").forEach(c => c.classList.toggle("playing", c.dataset.side === side));
+  if (usePv) {
+    now.pv = true;
+    $("#yt").hidden = true;
+    aud.src = item.pv.u; aud.currentTime = 0;
+    aud.play().then(() => setPP(true)).catch(() => { now.pv = false; playYT(item); });
+    return;
+  }
+  playYT(item);
+}
+async function playYT(item) {
   $("#yt").hidden = false;
+  if ($("#npSub").textContent.startsWith("Apple Music preview")) $("#npSub").textContent = [item.tag, item.title].filter(Boolean).join(" · ");
   await loadYT();
   if (now?.item !== item) return;
-  yt.loadVideoById(now.list[0]);
+  const v = now.list[now.cand] || now.list[0];
+  now.start = clipStart(item, v);
+  yt.loadVideoById({videoId: v, startSeconds: now.start});
+  clearInterval(ytTimer);
   ytTimer = setInterval(() => {
     try {
-      const d = yt.getDuration(), t = yt.getCurrentTime();
-      if (d) $("#npBar").style.width = (Math.min(t, quick ? 30 : d) / (quick ? Math.min(30, d) : d) * 100) + "%";
-      if (quick && t >= 30 && yt.getPlayerState() === 1) { yt.pauseVideo(); ended(); }
+      const d = yt.getDuration(), t = yt.getCurrentTime(), clip = now && now.mode !== "full";
+      const st = clip ? now.start : 0, len = clip ? Math.min(30, d - st) : d;
+      if (d) $("#npBar").style.width = (Math.max(0, Math.min(t - st, len)) / len * 100) + "%";
+      if (clip && t >= st + 30 && yt.getPlayerState() === 1) { yt.pauseVideo(); ended(); }
     } catch {}
   }, 400);
 }
+aud.addEventListener("timeupdate", () => { if (now?.pv && aud.duration) $("#npBar").style.width = (aud.currentTime / aud.duration * 100) + "%"; });
+aud.addEventListener("ended", () => { if (now?.pv) ended(); });
+aud.addEventListener("error", () => { if (now?.pv) { now.pv = false; playYT(now.item); } });
 function setPP(on) { $("#ppBtn").textContent = on ? "❚❚" : "▶"; }
 function ended() { setPP(false); const f = now?.onEnd; if (f) { now.onEnd = null; f(); } }
-$("#ppBtn").onclick = () => { if (now && yt) yt.getPlayerState() === 1 ? yt.pauseVideo() : yt.playVideo(); };
-$("#back10").onclick = () => { if (now && yt) try { yt.seekTo(Math.max(0, yt.getCurrentTime() - 10), true); } catch {} };
-$("#fwd10").onclick = () => { if (now && yt) try { yt.seekTo(yt.getCurrentTime() + 10, true); } catch {} };
+$("#ppBtn").onclick = () => {
+  if (!now) return;
+  if (now.pv) { if (aud.paused) aud.play().then(() => setPP(true)).catch(() => {}); else { aud.pause(); setPP(false); } return; }
+  if (yt) yt.getPlayerState() === 1 ? yt.pauseVideo() : yt.playVideo();
+};
+const seek = d => { if (!now) return; if (now.pv) { aud.currentTime = Math.max(0, aud.currentTime + d); return; } if (yt) try { yt.seekTo(Math.max(0, yt.getCurrentTime() + d), true); } catch {} };
+$("#back10").onclick = () => seek(-10);
+$("#fwd10").onclick = () => seek(10);
 function hidePlayer() { stopAll(); now = null; $("#player").hidden = true; }
 
 /* ---------- routing ---------- */
@@ -454,7 +483,7 @@ function viewHome() {
     ${mine.length ? `<h2>Your brackets</h2><div class="cats">${mine.map(c => `<button class="cat" data-go="setup-${esc(c.id)}"><b>${esc(c.name)}</b><small>${c.items.length} songs</small></button>`).join("")}</div>` : ""}
     ${Object.entries(groups).map(([g, cs]) => `<h2>${esc(g)}</h2><div class="cats">${cs.map(c =>
       `<button class="cat" data-go="setup-${esc(c.id)}"><b>${esc(c.name)}</b><small>${c.count} songs</small></button>`).join("")}</div>`).join("")}
-    <p class="lede" style="margin-top:30px;font-size:13px">Updated ${esc(INDEX.built)}. Songs play from YouTube.</p>`;
+    <p class="lede" style="margin-top:30px;font-size:13px">Updated ${esc(INDEX.built)}. Songs play from YouTube; some 30-second clips are Apple Music previews.</p>`;
   wire();
   app.querySelectorAll("[data-quit]").forEach(b => confirmBtn(b, "Quit?", () => { dropSave(b.dataset.quit); viewHome(); }));
   scrollTo(0, 0);
@@ -544,9 +573,19 @@ function cardHTML(item, side, blind, group) {
   </div>`;
 }
 let reveal = null;
+async function refreshItems(s) {
+  if (s.fresh === 2 || !s.cat || s.cat === "mashup" || s.cat.startsWith("c-")) return;
+  try {
+    const cat = await loadCat(s.cat), by = Object.fromEntries(cat.items.map(i => [i.id, i]));
+    s.items.forEach(it => { const f = by[it.id]; if (f) { if (f.pv) it.pv = f.pv; if (f.hm) it.hm = f.hm; if (f.yt) it.yt = f.yt; } });
+    s.fresh = 2;
+    const all = saves(); if (all[keyOf(s)]) { all[keyOf(s)] = s; store.set("tb:saves", all); }
+  } catch {}
+}
 function viewPlay(key) {
   const sv = saves()[key]; if (!sv) return go("setup-" + key);
   S = sv; S.opts ||= {}; S.mode ||= "bracket";
+  if (S.fresh !== 2) refreshItems(S);
   if (finished()) return go("results-" + key);
   const [A, B] = pair();
   const t = totals(), o = S.opts, blind = !!o.blind, group = o.players && o.players.length > 1;
@@ -569,7 +608,7 @@ function viewPlay(key) {
     ${group ? `<div class="votes">${o.players.map((p, i) => `<div class="vrow"><span>${esc(p)}</span><button data-v="A" data-p="${i}">A</button><button data-v="B" data-p="${i}">B</button></div>`).join("")}
       <button class="go lock" id="lock" disabled>Lock in votes</button></div>` : ""}
     <label class="auto"><input type="checkbox" id="auto" ${autoplay ? "checked" : ""}> Auto-play both songs back to back</label>
-    <label class="auto"><input type="checkbox" id="quick" ${quick ? "checked" : ""}> Quick listen (first 30 seconds)</label>
+    <div class="auto" style="flex-wrap:wrap"><span>Listen:</span><span class="switch" style="margin:0">${[["full", "Full song"], ["best", "Best 30s"], ["start", "First 30s"]].map(([k, t]) => `<button data-listen="${k}" aria-pressed="${listen === k}" style="padding:7px 11px;font-size:14px">${t}</button>`).join("")}</span></div>
     <div class="tools">
       <button id="undo" ${S.hist.length ? "" : "disabled style='opacity:.4'"}>↶ Undo</button>
       ${S.mode === "bracket" ? `<button data-go="tree-${esc(key)}">Bracket view</button>` : ""}
@@ -580,7 +619,11 @@ function viewPlay(key) {
   $("#undo").onclick = () => { if (!S.hist.length) return; hidePlayer(); undo(); viewPlay(key); };
   confirmBtn($("#quitp"), "Tap again to quit", () => { hidePlayer(); dropSave(key); S = null; go(""); });
   $("#auto").onchange = e => { autoplay = e.target.checked; store.set("tb:auto", autoplay); };
-  $("#quick").onchange = e => { quick = e.target.checked; store.set("tb:quick", quick); };
+  app.querySelectorAll("[data-listen]").forEach(b => b.onclick = () => {
+    listen = b.dataset.listen; store.set("tb:listen", listen);
+    app.querySelectorAll("[data-listen]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    if (now) { const n = now; play(n.item, n.side, n.onEnd, S.opts.blind); }
+  });
   app.querySelectorAll("[data-play]").forEach(b => b.onclick = () => {
     const side = b.dataset.play, it = side === "A" ? A : B;
     if (now && now.side === side && now.item === it) return $("#ppBtn").click();
