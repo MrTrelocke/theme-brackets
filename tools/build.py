@@ -127,10 +127,11 @@ def clean_song(yt_title, display):
     return (parts[0] if parts else "")[:60]
 
 
-def anime_item(display, query, slug, tags=""):
+def anime_item(display, query, slug, tags="", strict=False):
     kind, num = slug[:2], slug[2:] or "1"
     word = "Opening" if kind == "OP" else "Ending"
-    cands = yt_search(f"{display} {word} {num} creditless", 45, 150)
+    q = query or f"{display} {word} {num} creditless"
+    cands = yt_search(q, 45, 150, want=num if strict else None)
     if not cands:
         report.append(f"ANIME NO RESULTS: {display} {slug}")
         return None
@@ -146,7 +147,7 @@ def parse_anime(block, has_tags=True):
         parts = [p.strip() for p in line.split("|")]
         if len(parts) < 3:
             continue
-        out.append((parts[0], parts[1] or parts[0], parts[2], parts[3] if len(parts) > 3 else ""))
+        out.append((parts[0], parts[4] if len(parts) > 4 and parts[4] else "", parts[2], parts[3] if len(parts) > 3 else ""))
     return out
 
 
@@ -159,8 +160,8 @@ BUDGET = float(os.environ.get("BUDGET_MIN", "70")) * 60
 _lock = threading.Lock()
 
 
-def yt_search(query, lo, hi):
-    key = f"yt:{query}"
+def yt_search(query, lo, hi, want=None):
+    key = f"yt:{query}" + (f"#n{want}" if want else "")
     if key in cache and cache[key] is not None:
         return cache[key]
     if time.time() - START > BUDGET:
@@ -182,6 +183,12 @@ def yt_search(query, lo, hi):
     # if nothing in range, fall back to the top results
     if not cands:
         cands = [{"id": e["id"], "t": (e.get("title") or "")[:90], "d": int(e.get("duration") or 0)} for e in (info.get("entries") or [])[:3] if e.get("id")]
+    if want:
+        def num_ok(c):
+            nums = re.findall(r"(?i)(?:op|opening)\s*[#.]?\s*0*(\d+)", c["t"])
+            return 0 if want in nums else (2 if nums else 1)
+        cands.sort(key=num_ok)
+        cands = [c for c in cands if num_ok(c) < 2] or cands
     cands = cands[:4]
     with _lock:
         cache[key] = cands
@@ -279,7 +286,7 @@ def main():
     series_items = {}
     for key, shows in spec.SERIES_OPS.items():
         series_items[key] = [it for show, n in shows for k in range(1, n + 1)
-                             if (it := anime_item(show, show, f"OP{k}"))]
+                             if (it := anime_item(show, f"{show} Opening {k} creditless", f"OP{k}", strict=True))]
         save_cache()
 
     yt_cats = {}

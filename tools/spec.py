@@ -68,7 +68,7 @@ Sword Art Online II|Sword Art Online II|OP1|i
 Fate/Zero|Fate/Zero|OP1|
 Sailor Moon|Bishoujo Senshi Sailor Moon|OP1|
 Cardcaptor Sakura|Cardcaptor Sakura|OP1|
-Pokémon (Japanese)|Pocket Monsters|OP1|
+Pokémon (Japanese)|Pocket Monsters|OP1||Pokemon Mezase Pokemon Master original Japanese opening
 Digimon Adventure|Digimon Adventure|OP1|
 Yu Yu Hakusho|Yu☆Yu☆Hakusho|OP1|s
 Rurouni Kenshin|Rurouni Kenshin: Meiji Kenkaku Romantan|OP1|s
@@ -76,7 +76,7 @@ Inuyasha|Inuyasha|OP1|si
 Inuyasha|Inuyasha|OP2|si
 Haikyu!!|Haikyuu!!|OP1|ps
 Haikyu!! Season 2|Haikyuu!! Second Season|OP1|ps
-Haikyu!! Season 3|Haikyuu!!: Karasuno Koukou vs. Shiratorizawa Gakuen Koukou|OP1|ps
+Haikyu!! Season 3|Haikyuu!!: Karasuno Koukou vs. Shiratorizawa Gakuen Koukou|OP1|ps|Haikyuu season 3 opening Hikari Are creditless
 Haikyu!! To the Top|Haikyuu!! To the Top|OP1|ps
 Kaguya-sama: Love Is War|Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen|OP1|r
 Kaguya-sama: Love Is War Season 2|Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen|OP1|r
@@ -110,7 +110,7 @@ Super Dimension Fortress Macross|Choujikuu Yousai Macross|OP1|m
 Darling in the Franxx|Darling in the FranXX|OP1|m
 Eureka Seven|Koukyoushihen Eureka Seven|OP1|m
 Full Metal Panic!|Full Metal Panic!|OP1|m
-Aldnoah.Zero|Aldnoah.Zero|OP1|m
+Aldnoah.Zero|Aldnoah.Zero|OP1|m|Aldnoah Zero opening 1 heavenly blue creditless
 86 Eighty-Six|86|OP1|m
 The Big O|The Big O|OP1|m
 The Vision of Escaflowne|Tenkuu no Escaflowne|OP1|mi
@@ -145,7 +145,7 @@ Akame ga Kill!|Akame ga Kill!|OP1|s
 No Game No Life|No Game No Life|OP1|i
 Re:Zero|Re:Zero kara Hajimeru Isekai Seikatsu|OP1|i
 Re:Zero|Re:Zero kara Hajimeru Isekai Seikatsu|OP2|i
-Re:Zero Season 2|Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season|OP1|i
+Re:Zero Season 2|Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season|OP1|i|Re Zero season 2 opening Realize creditless
 KonoSuba|Kono Subarashii Sekai ni Shukufuku wo!|OP1|i
 KonoSuba Season 2|Kono Subarashii Sekai ni Shukufuku wo! 2|OP1|i
 Overlord|Overlord|OP1|i
@@ -169,12 +169,12 @@ Made in Abyss|Made in Abyss|OP1|
 Yuri!!! on Ice|Yuri!!! on Ice|OP1|p
 Kuroko's Basketball|Kuroko no Basket|OP1|ps
 Kuroko's Basketball Season 2|Kuroko no Basket 2nd Season|OP1|ps
-Kuroko's Basketball Season 3|Kuroko no Basket 3rd Season|OP1|ps
+Kuroko's Basketball Season 3|Kuroko no Basket 3rd Season|OP1|ps|Kuroko no Basket season 3 opening Punky Funky Love creditless
 Hajime no Ippo|Hajime no Ippo|OP1|ps
 Slam Dunk|Slam Dunk|OP1|ps
 Free!|Free!|OP1|p
 Ping Pong the Animation|Ping Pong the Animation|OP1|p
-Run with the Wind|Kaze ga Tsuyoku Fuiteiru|OP1|p
+Run with the Wind|Kaze ga Tsuyoku Fuiteiru|OP1|p|Kaze ga Tsuyoku Fuiteiru opening 1 creditless
 The Prince of Tennis|Tennis no Oujisama|OP1|ps
 Eyeshield 21|Eyeshield 21|OP1|ps
 Ace of Diamond|Diamond no Ace|OP1|ps
@@ -294,7 +294,7 @@ Mob Psycho 100|Mob Psycho 100|ED1
 86 Eighty-Six|86|ED1
 Bocchi the Rock!|Bocchi the Rock!|ED1
 Lucky Star|Lucky☆Star|ED1
-Nichijou|Nichijou|ED1
+Nichijou|Nichijou|ED1||Nichijou ending Zzz Sasaki Sayaka creditless
 Haikyu!!|Haikyuu!!|ED1
 Cyberpunk: Edgerunners|Cyberpunk: Edgerunners|ED1
 Fruits Basket (2019)|Fruits Basket (2019)|ED1
@@ -625,7 +625,7 @@ Over the Garden Wall
 OK K.O.! Let's Be Heroes
 Craig of the Creek
 Apple & Onion
-Infinity Train
+Infinity Train | Infinity Train opening intro theme
 Victor and Valentino
 Mao Mao: Heroes of Pure Heart
 Teen Titans Go!
@@ -646,7 +646,7 @@ Star Wars: Clone Wars (2003)
 Batman: The Brave and the Bold
 Secret Mountain Fort Awesome
 Robotomy
-Level Up
+Level Up | Level Up Cartoon Network show intro 2012
 Chowder
 The Problem Solverz
 Sonic Boom
@@ -796,7 +796,7 @@ YT["dub"] = ("English dub anime themes", "English opening theme", """
 Pokémon (Gotta Catch 'Em All) | Pokemon theme song English season 1
 Pokémon: The Johto Journeys | Pokemon Johto Journeys English opening
 Pokémon: Advanced | Pokemon Advanced English opening "I wanna be a hero"
-Pokémon: Diamond and Pearl | Pokemon Diamond and Pearl English opening We Will Be Heroes
+Pokémon: Diamond and Pearl | Pokemon We Will Be Heroes Diamond and Pearl season 10 opening
 Pokémon: XY | Pokemon XY English opening Be a Hero
 Pokémon: Master Quest | Pokemon Master Quest English opening
 Digimon: Digital Monsters | Digimon Digital Monsters English theme
@@ -812,7 +812,7 @@ Dragon Ball GT | Dragon Ball GT English opening Funimation
 Dragon Ball (Funimation) | Dragon Ball English opening Funimation
 Sailor Moon (DiC) | Sailor Moon English opening DiC
 Cardcaptors | Cardcaptors English opening
-Beyblade (Let It Rip) | Beyblade English opening Let It Rip
+Beyblade (Let It Rip) | Beyblade 2001 original English opening Let It Rip
 Medabots | Medabots English opening
 Monster Rancher | Monster Rancher English opening
 Shaman King (4Kids) | Shaman King 4Kids English opening
@@ -1393,7 +1393,7 @@ Kenan & Kel
 Drake & Josh
 iCarly
 Hannah Montana
-Wizards of Waverly Place
+Wizards of Waverly Place | Wizards of Waverly Place intro opening credits
 The Suite Life of Zack & Cody
 That's So Raven
 Lizzie McGuire
@@ -1424,7 +1424,7 @@ The Lord of the Rings - The Fellowship | Lord of the Rings Fellowship theme
 Gladiator - Now We Are Free | Now We Are Free Gladiator
 Inception - Time | Inception Time Hans Zimmer
 Interstellar - Main Theme | Interstellar main theme
-Batman (1989) - Theme | Batman 1989 theme Danny Elfman
+Batman (1989) - Theme | Batman 1989 Danny Elfman main title theme
 Mission: Impossible - Theme | Mission Impossible theme
 James Bond - Theme | James Bond theme
 Rocky - Gonna Fly Now | Gonna Fly Now Rocky
@@ -1433,7 +1433,7 @@ Top Gun - Danger Zone | Danger Zone Kenny Loggins
 Terminator 2 - Main Theme | Terminator 2 main theme
 Halloween - Theme | Halloween theme John Carpenter
 The Godfather - Love Theme | Godfather love theme
-The Good, the Bad and the Ugly - Theme | The Good the Bad and the Ugly theme
+The Good, the Bad and the Ugly - Theme | The Good the Bad and the Ugly main title Ennio Morricone
 Titanic - My Heart Will Go On | My Heart Will Go On
 Forrest Gump - Feather Theme | Forrest Gump feather theme
 Up - Married Life | Married Life Up
@@ -1456,7 +1456,7 @@ Guardians of the Galaxy - Come and Get Your Love | Come and Get Your Love Redbon
 Tron: Legacy - Derezzed | Derezzed Daft Punk
 Blade Runner - End Titles | Blade Runner end titles Vangelis
 The Matrix - Clubbed to Death | Clubbed to Death Matrix
-Beverly Hills Cop - Axel F | Axel F Harold Faltermeyer
+Beverly Hills Cop - Axel F | Axel F Harold Faltermeyer 1984 original
 The Terminator - Main Theme | The Terminator main theme
 The Exorcist - Tubular Bells | Tubular Bells Exorcist
 The Super Mario Bros. Movie - Peaches | Peaches Jack Black
@@ -1474,7 +1474,7 @@ Rocky III - Eye of the Tiger | Eye of the Tiger Survivor
 """)
 
 YT["jingles"] = ("Commercial jingles", "commercial jingle", """
-Toys "R" Us - I Don't Wanna Grow Up
+Toys "R" Us - I Don't Wanna Grow Up | Toys R Us I don't wanna grow up I'm a Toys R Us kid commercial
 Kit Kat - Give Me a Break
 Oscar Mayer - Wiener Song
 Band-Aid - I Am Stuck on Band-Aid
@@ -1639,6 +1639,5 @@ SERIES_OPS = {
  "onepiece": [("One Piece", 26)],
  "bleach": [("Bleach", 15), ("Bleach: Thousand-Year Blood War", 3)],
  "dragonball": [("Dragon Ball", 1), ("Dragon Ball Z", 2), ("Dragon Ball GT", 1), ("Dragon Ball Z Kai", 2), ("Dragon Ball Super", 2), ("Dragon Ball Daima", 1)],
- "mha": [("My Hero Academia", 1), ("My Hero Academia Season 2", 2), ("My Hero Academia Season 3", 2), ("My Hero Academia Season 4", 2),
-         ("My Hero Academia Season 5", 2), ("My Hero Academia Season 6", 2), ("My Hero Academia Season 7", 1)],
+ "mha": [("My Hero Academia", 12)],
 }
