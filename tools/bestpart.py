@@ -135,7 +135,7 @@ class Apple:
                 ok = (ccore == mn and not NOT_TV.search(coll) and (official or norm(artist) == mn)) and (
                     re.search(r"(?i)theme|intro|opening|main title", track) or strip_track(track) == mn)
             elif kind == "anime":
-                ok = title_match(title, track) and mn not in norm(track) and norm(title) not in mn and norm(title) not in ("shippuden", "opening", "ending") and (
+                ok = "netflix" not in coll.lower() and title_match(title, track) and mn not in norm(track) and norm(title) not in mn and norm(title) not in ("shippuden", "opening", "ending") and (
                     (len(mn) >= 4 and mn in norm(coll) and official)
                     or (len(norm(artist)) >= 3 and norm(artist) in norm(hint)))
             else:
