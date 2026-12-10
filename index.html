@@ -47,11 +47,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .meta{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}
 .arena{display:grid;gap:0;margin-top:14px;position:relative}
 .vs{justify-self:center;font-family:"Archivo Black";font-size:26px;color:var(--win);margin:-14px 0;z-index:2;background:var(--bg);border:2px solid var(--win);border-radius:99px;width:56px;height:56px;display:grid;place-items:center;transform:rotate(-8deg)}
-.card{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;background:var(--panel);border:2px solid var(--line);border-radius:18px;padding:14px;position:relative;overflow:hidden}
+.card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;background:var(--panel);border:2px solid var(--line);border-radius:18px;padding:14px;position:relative;overflow:hidden}
 .card::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--side)}
 .card.A{--side:var(--a)}.card.B{--side:var(--b)}
 .card.playing{border-color:var(--side)}
-.art{width:84px;height:112px;border-radius:10px;background:var(--panel2) center/cover no-repeat;display:grid;place-items:center;font-family:"Archivo Black";font-size:30px;color:var(--side)}
+.art{width:112px;height:84px;border-radius:10px;background:var(--panel2) center/cover no-repeat;display:grid;place-items:center;font-family:"Archivo Black";font-size:30px;color:var(--side)}
 .info{display:flex;flex-direction:column;gap:2px}
 .media{font-family:"Archivo Black";font-size:clamp(18px,5vw,23px);line-height:1.1;overflow-wrap:anywhere}
 .song{font-weight:700;font-size:16px;overflow-wrap:anywhere}
@@ -76,7 +76,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .m .tbd{color:var(--mute)}
 .champ{text-align:center;padding:20px 0}
 .crown{font-family:"Archivo Black";color:var(--win);font-size:15px;letter-spacing:.08em}
-.champ .art{width:150px;height:200px;margin:16px auto;font-size:54px;--side:var(--win);border:3px solid var(--win)}
+.champ .art{width:240px;height:180px;margin:16px auto;font-size:54px;--side:var(--win);border:3px solid var(--win)}
 .champ .media{font-size:clamp(28px,8vw,40px)}
 .podium{display:grid;gap:8px;text-align:left;margin:22px 0}
 .podium div{display:flex;gap:12px;align-items:baseline;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px}
@@ -268,7 +268,7 @@ function viewHome() {
       return `<button class="cat resume" data-go="play-${esc(s.cat)}"><b>${esc(s.name)}</b><small>${t.done} of ${t.total} picks · ${s.items.length} songs</small></button>`; }).join("")}</div>` : ""}
     ${Object.entries(groups).map(([g, cs]) => `<h2>${esc(g)}</h2><div class="cats">${cs.map(c =>
       `<button class="cat" data-go="setup-${esc(c.id)}"><b>${esc(c.name)}</b><small>${c.count} songs</small></button>`).join("")}</div>`).join("")}
-    <p class="lede" style="margin-top:30px;font-size:13px">Updated ${esc(INDEX.built)}. Anime audio from AnimeThemes.moe, everything else plays from YouTube.</p>`;
+    <p class="lede" style="margin-top:30px;font-size:13px">Updated ${esc(INDEX.built)}. Songs play from YouTube.</p>`;
   app.querySelectorAll("[data-go]").forEach(b => b.onclick = () => go(b.dataset.go));
   scrollTo(0, 0);
 }
@@ -283,7 +283,7 @@ async function viewSetup(id) {
     app.innerHTML = `
       <div class="top"><button class="back" id="back">← All brackets</button></div>
       <h1 style="font-size:clamp(30px,8vw,44px)">${esc(meta.name)}</h1>
-      <p class="lede">${meta.count} songs. ${meta.src === "at" ? "TV-size audio from AnimeThemes." : "Plays from YouTube."}</p>
+      <p class="lede">${meta.count} songs. Plays from YouTube.</p>
       <div class="sheet">
         <b>How many songs?</b>
         <div class="sizes">${sizes.map(n => `<button data-n="${n}" aria-pressed="${n === size}">${n === meta.count ? `All ${n}` : n}</button>`).join("")}</div>
@@ -300,8 +300,9 @@ async function viewSetup(id) {
 }
 
 function art(item, side) {
-  const st = item.img ? ` style="background-image:url('${esc(item.img)}')"` : "";
-  return `<div class="art"${st}>${item.img ? "" : esc((item.media || "?")[0])}</div>`;
+  const img = item.img || (item.yt && item.yt[0] ? `https://i.ytimg.com/vi/${encodeURIComponent(item.yt[0])}/mqdefault.jpg` : "");
+  const st = img ? ` style="background-image:url('${esc(img)}')"` : "";
+  return `<div class="art"${st}>${img ? "" : esc((item.media || "?")[0])}</div>`;
 }
 function cardHTML(item, side) {
   return `<div class="card ${side}" data-side="${side}">
@@ -309,7 +310,7 @@ function cardHTML(item, side) {
     <div class="info">
       <div class="tag">${esc(item.tag || "")}</div>
       <div class="media">${esc(item.media)}</div>
-      <div class="song">${esc(item.title)}</div>
+      ${item.title ? `<div class="song">${esc(item.title)}</div>` : ""}
       ${item.artist ? `<div class="by">${esc(item.artist)}</div>` : ""}
     </div>
     <div class="acts"><button class="play" data-play="${side}">▶ Play</button><button class="pick" data-pick="${side}">Pick this</button></div>

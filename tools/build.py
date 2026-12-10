@@ -114,26 +114,30 @@ def slim_anime(a):
     return {"slug": a["slug"], "name": a["name"], "year": a.get("year"), "img": img, "themes": themes}
 
 
+def clean_song(yt_title, display):
+    t = yt_title or ""
+    m = re.search(r'["“「『]([^"”」』]{2,60})["”」』]', t)
+    if m:
+        return m.group(1).strip()
+    for pat in [r"\[[^\]]*\]", r"\([^)]*\)", r"(?i)\b(creditless|clean|textless|nc ?op|nc ?ed|4k|1080p|60 ?fps|hd|full|tv ?size|official|ver\.?|version)\b",
+                r"(?i)\b(opening|ending|op|ed)\s*\d*\b", r"(?i)season\s*\d+", r"(?i)" + re.escape(display)]:
+        t = re.sub(pat, " ", t)
+    parts = [p.strip(" -|:・/") for p in re.split(r"[|–—-]", t)]
+    parts = [p for p in parts if len(p) > 1]
+    return (parts[0] if parts else "")[:60]
+
+
 def anime_item(display, query, slug, tags=""):
-    if time.time() - START > BUDGET and ("anime:" + query) not in cache:
+    kind, num = slug[:2], slug[2:] or "1"
+    word = "Opening" if kind == "OP" else "Ending"
+    cands = yt_search(f"{display} {word} {num} creditless", 45, 150)
+    if not cands:
+        report.append(f"ANIME NO RESULTS: {display} {slug}")
         return None
-    a = find_anime(query)
-    if not a:
-        report.append(f"ANIME NOT FOUND: {display} (search '{query}')")
-        return None
-    th = next((t for t in a["themes"] if t["slug"] == slug), None)
-    if not th:
-        report.append(f"THEME NOT FOUND: {display} {slug} (matched '{a['name']}', has {[t['slug'] for t in a['themes']]})")
-        return None
-    if not th["audio"]:
-        report.append(f"NO AUDIO: {display} {slug}")
-        return None
-    if norm(a["name"]) != norm(query):
-        report.append(f"CHECK MATCH: {display} -> '{a['name']}' ({a.get('year')})")
-    label = re.sub(r"^(OP|ED)(\d*)", lambda m: ("Opening" if m.group(1) == "OP" else "Ending") + (" " + m.group(2) if m.group(2) else ""), slug)
-    return {"id": a["slug"] + "-" + slug, "src": "at", "audio": th["audio"], "media": display,
-            "title": th["title"] or label, "artist": th["artist"], "tag": label,
-            "year": a.get("year"), "img": a.get("img"), "tags": tags, "matched": a["name"]}
+    year = spec.YEARS.get(f"{display}|{slug}") or spec.YEARS.get(display)
+    return {"id": "a-" + norm(display)[:40] + "-" + slug.lower(), "src": "yt", "yt": [c["id"] for c in cands],
+            "ytTitle": cands[0]["t"], "media": display, "title": clean_song(cands[0]["t"], display),
+            "artist": "", "tag": f"{word} {num}", "year": year, "tags": tags}
 
 
 def parse_anime(block, has_tags=True):
@@ -273,20 +277,9 @@ def main():
     save_cache()
 
     series_items = {}
-    for key, (label, names) in spec.SERIES.items():
-        lst = []
-        for name in names:
-            a = find_anime(name)
-            if not a:
-                report.append(f"SERIES ANIME NOT FOUND: {name}")
-                continue
-            for th in a["themes"]:
-                if th["type"] == "OP" and th["audio"]:
-                    num = th["slug"][2:] or "1"
-                    lst.append({"id": a["slug"] + "-" + th["slug"], "src": "at", "audio": th["audio"],
-                                "media": a["name"], "title": th["title"] or th["slug"], "artist": th["artist"],
-                                "tag": "Opening " + num, "year": a.get("year"), "img": a.get("img")})
-        series_items[key] = lst
+    for key, shows in spec.SERIES_OPS.items():
+        series_items[key] = [it for show, n in shows for k in range(1, n + 1)
+                             if (it := anime_item(show, show, f"OP{k}"))]
         save_cache()
 
     yt_cats = {}
@@ -323,7 +316,7 @@ def main():
         json.dump({"id": cid, "name": name, "group": group, "items": uniq},
                   open(os.path.join(OUT, cid + ".json"), "w"), ensure_ascii=False)
         index.append({"id": cid, "name": name, "group": group, "count": len(uniq),
-                      "src": "at" if kind in ("anime", "series") else "yt"})
+                      "src": "yt"})
     json.dump({"built": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "categories": index},
               open(os.path.join(OUT, "index.json"), "w"), ensure_ascii=False)
     save_cache()
