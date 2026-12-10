@@ -10,8 +10,10 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          pip install -q yt-dlp
+      - shell: bash
+        run: |
+          set +e
+          pipx install yt-dlp >/dev/null 2>&1 || pip install --break-system-packages -q yt-dlp
           {
           echo "== AT anime filter"; curl -s -m 20 -o /dev/null -w "%{http_code} %{time_total}s\n" -A "theme-brackets/1.0" "https://api.animethemes.moe/anime?filter[name]=Cowboy%20Bebop"
           echo "== AT body head"; curl -s -m 20 -A "theme-brackets/1.0" "https://api.animethemes.moe/anime?filter[name]=Cowboy%20Bebop&fields[anime]=slug,name" | head -c 300; echo
