@@ -366,18 +366,22 @@ def main():
     for lst in yt_cats.values():
         resolve_collisions([lst])
 
-    # best part for Quick listen (Apple previews, then YouTube most-replayed)
-    import bestpart
-    kind_of = lambda c: "song" if c in bestpart.SONG_CATS else "theme" if c in bestpart.THEME_CATS else None
-    groups = [(kind_of(c), v) for c, v in yt_cats.items() if kind_of(c) == "song"]
-    groups += [("anime", pools["ops"]), ("anime", pools["eds"])] + [("anime", v) for v in series_items.values()]
-    groups += [(kind_of(c), v) for c, v in yt_cats.items() if kind_of(c) != "song"]
-    info = bestpart.enrich(groups, cache, report, clean_song, budget_min=float(os.environ.get("BEST_MIN", "95")), save=save_cache)
-    allit = {i["id"]: i for _, v in groups for i in v}
-    n_pv = sum(1 for i in allit.values() if i.get("pv"))
-    n_hm = sum(1 for i in allit.values() if not i.get("pv") and i.get("hm"))
-    bp = (f"BEST PART: {n_pv} Apple previews, {n_hm} most-replayed starts, {len(allit) - n_pv - n_hm} from 0:00 "
-          f"(of {len(allit)}); {info['heatmap_missing']} songs still to check; {info['apple_calls']} Apple calls this run")
+    # best part for Quick listen (Apple previews, then YouTube most-replayed).
+    # Paused for now: set APPLE_PREVIEWS = True in spec.py to bring it back (cache is kept).
+    if not getattr(spec, "APPLE_PREVIEWS", False):
+        bp = "BEST PART: Apple previews switched off (spec.APPLE_PREVIEWS = False)"
+    else:
+        import bestpart
+        kind_of = lambda c: "song" if c in bestpart.SONG_CATS else "theme" if c in bestpart.THEME_CATS else None
+        groups = [(kind_of(c), v) for c, v in yt_cats.items() if kind_of(c) == "song"]
+        groups += [("anime", pools["ops"]), ("anime", pools["eds"])] + [("anime", v) for v in series_items.values()]
+        groups += [(kind_of(c), v) for c, v in yt_cats.items() if kind_of(c) != "song"]
+        info = bestpart.enrich(groups, cache, report, clean_song, budget_min=float(os.environ.get("BEST_MIN", "95")), save=save_cache)
+        allit = {i["id"]: i for _, v in groups for i in v}
+        n_pv = sum(1 for i in allit.values() if i.get("pv"))
+        n_hm = sum(1 for i in allit.values() if not i.get("pv") and i.get("hm"))
+        bp = (f"BEST PART: {n_pv} Apple previews, {n_hm} most-replayed starts, {len(allit) - n_pv - n_hm} from 0:00 "
+              f"(of {len(allit)}); {info['heatmap_missing']} songs still to check; {info['apple_calls']} Apple calls this run")
     save_cache()
 
     index = []

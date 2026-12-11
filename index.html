@@ -269,7 +269,10 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
 let INDEX = null, S = null, bigMode = store.get("tb:big", false);
+// Apple "Best 30s" previews are switched off for now; set BEST30 = true (and APPLE_PREVIEWS in tools/spec.py) to bring them back.
+const BEST30 = false;
 let autoplay = store.get("tb:auto", true), listen = store.get("tb:listen", store.get("tb:quick", false) ? "best" : "full");
+if (!BEST30 && listen === "best") listen = "start";
 const cache = {};
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 function toast(msg, ms = 1800) {
@@ -1009,7 +1012,7 @@ function viewPlay(key) {
       <button class="go lock" id="lock" disabled>Lock in votes</button></div>` : ""}
     ${group ? "" : `<p class="kbd">Keys: ${N === 2 ? "<kbd>1</kbd>/<kbd>2</kbd> or <kbd>←</kbd>/<kbd>→</kbd>" : P.map((_, k) => `<kbd>${k + 1}</kbd>`).join("/")} pick · <kbd>Space</kbd> play/pause · <kbd>S</kbd> skip 10s · <kbd>Z</kbd> undo · <kbd>B</kbd> big screen</p>`}
     <label class="auto"><input type="checkbox" id="auto" ${autoplay ? "checked" : ""}> Auto-play ${N === 2 ? "both songs" : "all songs"} back to back</label>
-    <div class="auto" style="flex-wrap:wrap"><span>Listen:</span><span class="switch" style="margin:0">${[["full", "Full song"], ["best", "Best 30s"], ["start", "First 30s"]].map(([k, tt]) => `<button data-listen="${k}" aria-pressed="${listen === k}" style="padding:7px 11px;font-size:14px">${tt}</button>`).join("")}</span></div>
+    <div class="auto" style="flex-wrap:wrap"><span>Listen:</span><span class="switch" style="margin:0">${[["full", "Full song"], ["best", "Best 30s"], ["start", "First 30s"]].filter(([k]) => BEST30 || k !== "best").map(([k, tt]) => `<button data-listen="${k}" aria-pressed="${listen === k}" style="padding:7px 11px;font-size:14px">${tt}</button>`).join("")}</span></div>
     <div class="tools">
       <button id="undo" ${canUndo ? "" : "disabled style='opacity:.4'"}>↶ Undo</button>
       ${S.mode === "bracket" ? `<button data-go="tree-${esc(key)}">Bracket view</button>` : isFmt() ? `<button data-go="table-${esc(key)}">Standings</button>` : ""}

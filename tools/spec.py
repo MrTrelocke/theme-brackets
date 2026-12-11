@@ -1656,6 +1656,8 @@ SERIES_OPS = {
 
 
 # ---------- content batch 2 ----------
+# Apple 30-second previews for "Best 30s". Off for now; flip to True to bring them back.
+APPLE_PREVIEWS = False
 import content2 as _c2
 def _anime_lines(block):
     out = []
