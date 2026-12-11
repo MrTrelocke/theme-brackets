@@ -230,7 +230,7 @@ def yt_items(cid, suffix, block):
             media, title = (movie or "Disney"), label
             if "|" not in line:
                 query = f"{label} {movie or 'Disney'} song"
-        if cid in ("cartoon80s", "cartoon90s", "cartoon00s", "nick", "cn", "disney", "saturday", "superhero", "pbs", "adult", "sitcom", "toonami"):
+        if cid in ("cartoon80s", "cartoon90s", "cartoon00s", "nick", "cn", "disney", "saturday", "superhero", "pbs", "adult", "sitcom", "toonami", "tvthemes"):
             title = title or "Theme song"
         if cid == "dub":
             title = title or "English opening"
@@ -380,14 +380,18 @@ def main():
     index = []
     for cid, name, group, kind, p in spec.CATEGORIES:
         if kind == "anime":
-            items = [i for i in pools[p["pool"]]
+            items = [i for i in (pools["ops"] + pools["eds"] if p["pool"] == "all" else pools[p["pool"]])
                      if ("tag" not in p or p["tag"] in (i.get("tags") or ""))
                      and ("years" not in p or (i.get("year") and p["years"][0] <= i["year"] <= p["years"][1]))]
         elif kind == "series":
             items = [i for k in p["series"] for i in series_items.get(k, [])]
         elif kind == "union":
             seen, items = set(), []
-            for k in p["of"]:
+            for k in p.get("anime", []):
+                for i in pools[k]:
+                    if i["id"] not in seen:
+                        seen.add(i["id"]); items.append(i)
+            for k in (list(yt_cats) if p["of"] == "*" else p["of"]):
                 for i in yt_cats.get(k, []):
                     if i["id"] not in seen:
                         seen.add(i["id"]); items.append(i)
@@ -395,11 +399,14 @@ def main():
             items = yt_cats.get(cid, [])
             name = spec.YT[cid][0]
         # de-dupe by id
-        seen, uniq = set(), []
+        seen, seenv, uniq = set(), set(), []
         for i in items:
-            if i["id"] in seen:
+            v = (i.get("yt") or [None])[0]
+            if i["id"] in seen or (v and v in seenv):
                 continue
             seen.add(i["id"]); uniq.append(i)
+            if v:
+                seenv.add(v)
         if len(uniq) < 4:
             report.append(f"CATEGORY TOO SMALL, skipped: {cid} ({len(uniq)})")
             continue

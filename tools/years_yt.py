@@ -143,3 +143,7 @@ for line in RAW.strip().splitlines():
         if "=" in part:
             k, v = part.rsplit("=", 1)
             YEARS[k.strip()] = int(v)
+
+import content2 as _c2
+for _k, _v in _c2.years2().items():
+    YEARS.setdefault(_k, _v)

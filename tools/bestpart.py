@@ -211,8 +211,8 @@ def heatmaps(vids, cache, report, budget_s, workers=4):
         list(ex.map(one, todo))
 
 
-SONG_CATS = {"disneysongs", "villains", "renaissance", "vgthemes", "finalboss", "nintendo", "pokebattle", "movies", "xmas"}
-THEME_CATS = {"cartoon80s", "cartoon90s", "cartoon00s", "nick", "cn", "disney", "saturday", "superhero", "toonami", "adult", "pbs", "sitcom", "dub"}
+SONG_CATS = {"gamesmore", "pixar", "moviesongs", "musicals", "disneysongs", "villains", "renaissance", "vgthemes", "finalboss", "nintendo", "pokebattle", "movies", "xmas"}
+THEME_CATS = {"tvthemes", "cartoon80s", "cartoon90s", "cartoon00s", "nick", "cn", "disney", "saturday", "superhero", "toonami", "adult", "pbs", "sitcom", "dub"}
 
 
 def enrich(groups, cache, report, clean_song, budget_min=45, save=None):

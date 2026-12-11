@@ -1637,3 +1637,20 @@ SERIES_OPS = {
  "dragonball": [("Dragon Ball", 1), ("Dragon Ball Z", 2), ("Dragon Ball GT", 1), ("Dragon Ball Z Kai", 2), ("Dragon Ball Super", 2), ("Dragon Ball Daima", 1)],
  "mha": [("My Hero Academia", 12)],
 }
+
+
+# ---------- content batch 2 ----------
+import content2 as _c2
+def _anime_lines(block):
+    out = []
+    for line in block.strip().splitlines():
+        d, slug, tags, year = [x.strip() for x in line.split("|")]
+        out.append(f"{d}|{d}|{slug}|{tags}")
+        if d not in YEARS:
+            YEARS[d] = int(year)
+    return "\n".join(out)
+ANIME_OPS = ANIME_OPS.rstrip() + "\n" + _anime_lines(_c2.ANIME_OPS_MORE) + "\n"
+ANIME_EDS = ANIME_EDS.rstrip() + "\n" + _anime_lines(_c2.ANIME_EDS_MORE) + "\n"
+YT.update(_c2.YT2)
+_big = [c for c in _c2.CATS2 if c[2] == "Big brackets"]
+CATEGORIES = _big + CATEGORIES + [c for c in _c2.CATS2 if c[2] != "Big brackets"]
