@@ -8,6 +8,7 @@ import json, os, re, sys, time, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
 import spec
+import years_yt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE_PATH = os.path.join(ROOT, "data", "cache.json")
@@ -243,7 +244,7 @@ def yt_items(cid, suffix, block):
             report.append(f"YT NO RESULTS: [{cid}] {label}")
             continue
         items.append({"id": "yt-" + norm(label)[:40], "src": "yt", "yt": [c["id"] for c in cands],
-                      "ytTitle": cands[0]["t"], "_c": [[c["id"], c["t"]] for c in cands], "media": media, "title": title or "Theme", "artist": ""})
+                      "ytTitle": cands[0]["t"], "_c": [[c["id"], c["t"]] for c in cands], "media": media, "title": title or "Theme", "artist": "", "year": years_yt.YEARS.get(media)})
     return items
 
 

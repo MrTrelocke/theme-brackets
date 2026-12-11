@@ -13,7 +13,7 @@
 <style>
 /* VOICE occasion: a game. IDEA a fighting-game versus screen. PICTURE the two contestant cards clashing.
    COLOUR night ink, coral vs cyan sides, yellow for the win. TYPE Archivo Black + Archivo. LAYOUT phone-first stack. */
-:root{--bg:#14111f;--panel:#1e1a2e;--panel2:#272240;--ink:#f4f1ff;--mute:#a59fc4;--a:#ff5d6c;--b:#33c8dc;--win:#ffd23f;--line:#352f52}
+:root{--bg:#14111f;--panel:#1e1a2e;--panel2:#272240;--ink:#f4f1ff;--mute:#a59fc4;--a:#ff5d6c;--b:#33c8dc;--c:#5ee08a;--d:#b48cff;--win:#ffd23f;--line:#352f52}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Archivo,system-ui,sans-serif}
 body{padding:env(safe-area-inset-top) max(16px,env(safe-area-inset-right)) calc(120px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));overflow-x:clip}
@@ -53,7 +53,22 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .vs{justify-self:center;font-family:"Archivo Black";font-size:26px;color:var(--win);margin:-14px 0;z-index:2;background:var(--bg);border:2px solid var(--win);border-radius:99px;width:56px;height:56px;display:grid;place-items:center;transform:rotate(-8deg)}
 .card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;background:var(--panel);border:2px solid var(--line);border-radius:18px;padding:14px;position:relative;overflow:hidden}
 .card::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--side)}
-.card.A{--side:var(--a)}.card.B{--side:var(--b)}
+.card.A{--side:var(--a)}.card.B{--side:var(--b)}.card.C{--side:var(--c)}.card.D{--side:var(--d)}
+.arena.multi{gap:10px}
+.vrow button[aria-pressed=true][data-v=C]{background:var(--c);color:#10101a;border-color:var(--c)}
+.vrow button[aria-pressed=true][data-v=D]{background:var(--d);color:#10101a;border-color:var(--d)}
+.vrow button{width:auto;min-width:46px;padding:10px 8px}
+.filt{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.filt button{padding:8px 12px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);font-size:14px;font-weight:700}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0 16px}
+.modes button{text-align:left;padding:10px 12px;border-radius:12px;background:var(--panel2);border:1px solid var(--line)}
+.modes button b{display:block;font-size:15px}
+.modes button small{display:block;color:var(--mute);font-size:12.5px;line-height:1.3}
+.modes button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.modes button[aria-pressed=true] small{color:#4a4560}
+.gtab{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-top:10px;overflow:hidden}
+.gtab h3{margin:0;padding:8px 12px;font-size:14px;background:var(--panel2)}
 .card.playing{border-color:var(--side)}
 .art{width:112px;height:84px;border-radius:10px;background:var(--panel2) center/cover no-repeat;display:grid;place-items:center;font-family:"Archivo Black";font-size:30px;color:var(--side)}
 .info{display:flex;flex-direction:column;gap:2px}
@@ -157,6 +172,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .tcol .m{margin-top:0}
 .tcol .m div span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media (min-width:1000px){
+body{padding-bottom:calc(200px + env(safe-area-inset-bottom))}
 main{max-width:1180px}
 .sheet{max-width:760px}
 .arena{grid-template-columns:minmax(0,1fr) 76px minmax(0,1fr);align-items:stretch;margin-top:20px}
@@ -175,7 +191,17 @@ main{max-width:1180px}
 .bar{max-width:1180px}
 .kbd{display:block}
 .cats{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.arena.multi{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.arena.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.arena.multi .card{padding:14px 14px 12px 20px}
+.arena.multi .media{font-size:22px}
+.arena.multi .acts{grid-template-columns:1fr}
+.arena.multi .acts button{padding:12px 10px;font-size:16px}
+.arena.multi .minis{flex-wrap:wrap;gap:4px 12px}
+.modes{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gtabs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
 }
+@media (max-width:999px){.arena.multi .card{grid-template-columns:88px minmax(0,1fr);padding:12px 12px 10px 18px;gap:10px}.arena.multi .art{width:88px;height:66px}.arena.multi .vt{display:none}.arena.multi .acts button{padding:11px 8px}.arena.multi .minis{margin-top:-4px}}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:no-preference){.card{transition:transform .15s,border-color .15s}.card.chosen{transform:scale(1.03)}}
 </style>
@@ -223,10 +249,12 @@ async function loadIndex() {
 const customs = () => store.get("tb:custom", []);
 const saveCustoms = c => store.set("tb:custom", c);
 function catMeta(id) {
+  if (id === "fav") { const n = Object.keys(favs()).length; return {id, name: "Your favorites", group: "Yours", count: n}; }
   if (id.startsWith("c-")) { const c = customs().find(x => x.id === id); return c && {id, name: c.name, group: "Yours", count: c.items.length}; }
   return INDEX.categories.find(c => c.id === id);
 }
 async function loadCat(id) {
+  if (id === "fav") return {id: "fav", name: "Your favorites", items: Object.values(favs())};
   if (id.startsWith("c-")) return customs().find(x => x.id === id);
   if (!cache[id]) cache[id] = await (await fetch(`data/${id}.json`)).json();
   return cache[id];
@@ -275,6 +303,7 @@ function newSession(cat, size, opts) {
     items = shuffle(cat.items.slice()).slice(0, size).sort((a, b) => score(b) - score(a));
   } else items = shuffle(cat.items.slice()).slice(0, size);
   S = {key: opts.key || cat.id, cat: cat.id, name: cat.name, items, opts, mode: opts.mode || "bracket", hist: [], started: Date.now()};
+  if (FMT[S.mode]) { S.st = FMT[S.mode].init(items.length); S.snaps = []; persist(); return; }
   if (S.mode === "rank") {
     S.rank = {runs: shuffle(items.map((_, i) => [i])), cur: null};
     S.snaps = [];
@@ -315,6 +344,7 @@ function current() {
 }
 const roundName = r => { const n = S.rounds[0].length * 2 / 2 ** r; return n === 2 ? "Final" : n === 4 ? "Semifinals" : n === 8 ? "Quarterfinals" : `Round of ${n}`; };
 function totals() {
+  if (isFmt()) return FMT[S.mode].progress(S.st);
   if (S.mode === "rank") { const n = S.items.length, L = Math.ceil(Math.log2(Math.max(2, n))); const est = Math.max(S.hist.length + (rankDone() ? 0 : 1), n * L - 2 ** L + 1); return {total: rankDone() ? S.hist.length : est, done: S.hist.length}; }
   const P = S.rounds[0].length * 2, byes = S.rounds[0].filter(p => p[1] === null).length;
   return {total: P - 1 - byes, done: S.hist.length};
@@ -334,6 +364,16 @@ function rankPick(side) {
 }
 // one decided matchup
 function decide(side) {
+  if (isFmt()) {
+    const k = typeof side === "number" ? side : SIDES.indexOf(side), P = pair(), w = P[k];
+    S.snaps.push(JSON.stringify(S.st)); if (S.snaps.length > 100) S.snaps.shift();
+    FMT[S.mode].apply(S.st, k);
+    const ls = P.filter((_, j) => j !== k);
+    S.hist.push({w: w.id, ls: ls.map(x => x.id)});
+    ls.forEach(l => statAdd(w, l));
+    persist(); return;
+  }
+  if (typeof side === "number") side = side ? "B" : "A";
   const [A, B] = pair();
   const w = side === "A" ? A : B, l = side === "A" ? B : A;
   if (S.mode === "rank") {
@@ -352,6 +392,11 @@ function decide(side) {
 function undo() {
   const h = S.hist.pop(); if (!h) return;
   const byId = id => S.items.find(i => i.id === id);
+  if (isFmt()) {
+    (h.ls || []).forEach(l => { if (byId(h.w) && byId(l)) statAdd(byId(h.w), byId(l), -1); });
+    if (S.snaps.length) S.st = JSON.parse(S.snaps.pop());
+    S.done = false; persist(); return;
+  }
   if (h.w && byId(h.w) && byId(h.l)) statAdd(byId(h.w), byId(h.l), -1);
   if (S.mode === "rank") { if (S.snaps.length) S.rank = JSON.parse(S.snaps.pop()); }
   else { const r = Array.isArray(h) ? h[0] : h.r, m = Array.isArray(h) ? h[1] : h.m; S.rounds.length = r + 1; S.picks.length = r + 1; delete S.picks[r][m]; }
@@ -359,13 +404,15 @@ function undo() {
   persist();
 }
 function pair() {
+  if (isFmt()) { const ix = FMT[S.mode].next(S.st); return ix ? ix.map(i => S.items[i]) : []; }
   if (S.mode === "rank") { const c = S.rank.cur; return c ? [S.items[c.L[0]], S.items[c.R[0]]] : []; }
   const c = current(); if (!c) return [];
   const [ia, ib] = S.rounds[c.r][c.m]; return [S.items[ia], S.items[ib]];
 }
-const finished = () => S.mode === "rank" ? rankDone() : !current();
+const finished = () => isFmt() ? !FMT[S.mode].next(S.st) : S.mode === "rank" ? rankDone() : !current();
 // final standings for a bracket: [{place, item}]
 function standings() {
+  if (isFmt()) return FMT[S.mode].standings(S.st).map(x => ({place: x.place, item: S.items[x.i], rec: x.rec || ""}));
   if (S.mode === "rank") return S.rank.runs[0].map((i, k) => ({place: k + 1, item: S.items[i]}));
   const out = [], last = S.rounds.length - 1;
   out.push({place: 1, item: S.items[S.picks[last][0]]});
@@ -377,6 +424,224 @@ function standings() {
   }
   return out;
 }
+
+/* ---------- extra formats (snapshot-undo engine) ---------- */
+const MODES = {bracket: "Bracket", double: "Double elimination", rr: "Round robin", groups: "Groups + knockout", swiss: "Swiss", koth: "King of the hill", four: "4-way", rank: "Full ranking"};
+const SIDES = ["A", "B", "C", "D"];
+const recOf = n => Array.from({length: n}, () => ({w: 0, l: 0}));
+function circle(ids) {
+  const a = ids.slice(); if (a.length % 2) a.push(null);
+  const m = a.length, rounds = [];
+  for (let r = 0; r < m - 1; r++) {
+    const ps = [];
+    for (let i = 0; i < m / 2; i++) { const x = a[i], y = a[m - 1 - i]; if (x !== null && y !== null) ps.push(r % 2 ? [y, x] : [x, y]); }
+    rounds.push(ps);
+    a.splice(1, 0, a.pop());
+  }
+  return rounds;
+}
+// rank a set of indices by wins, splitting ties by results among the tied songs; returns [[idx,...], ...] groups of equal place
+function leagueOrder(ids, rec, h2h) {
+  const byW = {};
+  ids.forEach(i => (byW[rec[i].w] ??= []).push(i));
+  const out = [];
+  Object.keys(byW).map(Number).sort((a, b) => b - a).forEach(w => {
+    const g = byW[w];
+    if (g.length === 1) return out.push(g);
+    const mini = {}; g.forEach(i => mini[i] = 0);
+    g.forEach(i => g.forEach(j => { if (i < j) { const x = h2h[i + "-" + j]; if (x != null) mini[x]++; } }));
+    const byM = {}; g.forEach(i => (byM[mini[i]] ??= []).push(i));
+    Object.keys(byM).map(Number).sort((a, b) => b - a).forEach(m => out.push(byM[m]));
+  });
+  return out;
+}
+const h2hKey = (a, b) => Math.min(a, b) + "-" + Math.max(a, b);
+function placesFrom(groups, extra) { const out = []; groups.forEach(g => { const place = out.length + 1; g.forEach(i => out.push({place, i, ...(extra ? extra(i) : {})})); }); return out; }
+function koCurrent(ko) { for (let r = 0; r < ko.rounds.length; r++) for (let m = 0; m < ko.rounds[r].length; m++) if (ko.picks[r][m] == null) return {r, m}; return null; }
+function koAdvance(ko) {
+  const r = ko.rounds.length - 1, rd = ko.rounds[r];
+  if (rd.length === 1 || rd.some((_, m) => ko.picks[r][m] == null)) return;
+  const nx = []; for (let m = 0; m < rd.length; m += 2) nx.push([ko.picks[r][m], ko.picks[r][m + 1]]);
+  ko.rounds.push(nx); ko.picks.push([]);
+}
+const koName = n => n === 2 ? "Final" : n === 4 ? "Semifinals" : n === 8 ? "Quarterfinals" : `Round of ${n}`;
+function heatsOf(pool) {
+  if (pool.length <= 4) return [pool.slice()];
+  const h = Math.ceil(pool.length / 4), out = Array.from({length: h}, () => []);
+  pool.forEach((x, k) => out[k % h].push(x));
+  return out;
+}
+
+const FMT = {
+  rr: {
+    sizes: n => [4, 6, 8, 10, 12, 16].filter(x => x <= n),
+    est: n => n * (n - 1) / 2,
+    init(n) { const rounds = circle([...Array(n).keys()]); return {sched: rounds.flatMap((ps, r) => ps.map(p => ({r, p}))), R: rounds.length, pos: 0, rec: recOf(n), h2h: {}}; },
+    next: st => st.pos < st.sched.length ? st.sched[st.pos].p : null,
+    apply(st, k) { const p = st.sched[st.pos].p, w = p[k], l = p[1 - k]; st.rec[w].w++; st.rec[l].l++; st.h2h[h2hKey(w, l)] = w; st.pos++; },
+    progress: st => ({done: st.pos, total: st.sched.length}),
+    label: st => ({title: `Round ${st.sched[st.pos].r + 1} of ${st.R}`, sub: `Match ${st.pos + 1} of ${st.sched.length}`}),
+    standings: st => placesFrom(leagueOrder([...st.rec.keys()], st.rec, st.h2h), i => ({rec: `${st.rec[i].w}-${st.rec[i].l}`})),
+  },
+  groups: {
+    sizes: n => [8, 16, 32, 64, 128].filter(x => x <= n),
+    est: n => n / 4 * 6 + n / 2 - 1,
+    init(n) {
+      const G = n / 4, groups = Array.from({length: G}, (_, g) => [4 * g, 4 * g + 1, 4 * g + 2, 4 * g + 3]);
+      const per = groups.map(g => circle(g)), sched = [];
+      for (let r = 0; r < 3; r++) per.forEach((rounds, g) => rounds[r].forEach(p => sched.push({g, p})));
+      return {groups, sched, pos: 0, rec: recOf(n), h2h: {}, rnd: groups.map(() => Math.random()), ko: null};
+    },
+    gTable(st, g) { return leagueOrder(st.groups[g], st.rec, st.h2h).flatMap(x => x.length > 1 ? x.slice().sort((a, b) => st.rec[b].w - st.rec[a].w || a - b) : x); },
+    next(st) {
+      if (st.pos < st.sched.length) return st.sched[st.pos].p;
+      const c = st.ko && koCurrent(st.ko); return c ? st.ko.rounds[c.r][c.m] : null;
+    },
+    apply(st, k) {
+      if (st.pos < st.sched.length) {
+        const p = st.sched[st.pos].p, w = p[k], l = p[1 - k]; st.rec[w].w++; st.rec[l].l++; st.h2h[h2hKey(w, l)] = w; st.pos++;
+        if (st.pos === st.sched.length) {
+          const t = st.groups.map((_, g) => FMT.groups.gTable(st, g)), first = [], second = [];
+          for (let j = 0; j < t.length; j += 2) { first.push([t[j][0], t[j + 1][1]]); second.push([t[j + 1][0], t[j][1]]); }
+          st.ko = {rounds: [first.concat(second)], picks: [[]]};
+        }
+        return;
+      }
+      const c = koCurrent(st.ko); st.ko.picks[c.r][c.m] = st.ko.rounds[c.r][c.m][k]; koAdvance(st.ko);
+    },
+    progress: st => ({done: st.pos + (st.ko ? st.ko.picks.reduce((a, p) => a + p.filter(x => x != null).length, 0) : 0), total: st.sched.length + st.groups.length * 2 - 1}),
+    label(st) {
+      if (st.pos < st.sched.length) { const g = st.sched[st.pos].g; return {title: `Group ${String.fromCharCode(65 + g)}`, sub: `Group stage · match ${st.pos + 1} of ${st.sched.length}`}; }
+      const c = koCurrent(st.ko); return {title: koName(st.ko.rounds[c.r].length * 2), sub: `Knockout · match ${c.m + 1} of ${st.ko.rounds[c.r].length}`};
+    },
+    standings(st) {
+      const groups = [], inKO = new Set();
+      if (st.ko) {
+        const last = st.ko.rounds.length - 1, champ = st.ko.picks[last][0];
+        if (champ != null) groups.push([champ]);
+        for (let r = last; r >= 0; r--) {
+          const ls = []; st.ko.rounds[r].forEach((p, m) => { const w = st.ko.picks[r][m]; p.forEach(i => { inKO.add(i); if (w != null && i !== w) ls.push(i); }); });
+          if (ls.length) groups.push(ls);
+        }
+        const undecided = [...inKO].filter(i => !groups.flat().includes(i)); if (undecided.length) groups.unshift(undecided);
+      }
+      const rest = [...st.rec.keys()].filter(i => !inKO.has(i));
+      leagueOrder(rest, st.rec, st.h2h).forEach(g => groups.push(g));
+      return placesFrom(groups, i => ({rec: `${st.rec[i].w}-${st.rec[i].l} in group ${String.fromCharCode(65 + Math.floor(i / 4))}`}));
+    },
+  },
+  swiss: {
+    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x < n).concat(n >= 4 ? [n] : []),
+    est: n => Math.ceil(Math.log2(n)) * Math.floor(n / 2),
+    init(n) { const st = {R: Math.ceil(Math.log2(n)), round: 0, pos: 0, cur: [], rec: recOf(n), opp: Array.from({length: n}, () => []), bye: [], rnd: Array.from({length: n}, () => Math.random())}; FMT.swiss.make(st); return st; },
+    buch: (st, i) => st.opp[i].reduce((a, o) => a + st.rec[o].w, 0),
+    make(st) {
+      const n = st.rec.length, order = [...Array(n).keys()].sort((a, b) => st.rec[b].w - st.rec[a].w || FMT.swiss.buch(st, b) - FMT.swiss.buch(st, a) || st.rnd[a] - st.rnd[b]);
+      if (n % 2) { const b = [...order].reverse().find(i => !st.bye.includes(i)) ?? order[n - 1]; st.bye.push(b); st.rec[b].w++; order.splice(order.indexOf(b), 1); }
+      const cur = [], left = order.slice();
+      while (left.length) {
+        const a = left.shift(); let j = left.findIndex(b => !st.opp[a].includes(b)); if (j < 0) j = 0;
+        cur.push([a, left.splice(j, 1)[0]]);
+      }
+      st.cur = cur; st.pos = 0;
+    },
+    next: st => st.pos < st.cur.length ? st.cur[st.pos] : null,
+    apply(st, k) {
+      const p = st.cur[st.pos], w = p[k], l = p[1 - k]; st.rec[w].w++; st.rec[l].l++; st.opp[w].push(l); st.opp[l].push(w); st.pos++;
+      if (st.pos === st.cur.length && st.round + 1 < st.R) { st.round++; FMT.swiss.make(st); }
+    },
+    progress: st => ({done: st.round * Math.floor(st.rec.length / 2) + st.pos, total: st.R * Math.floor(st.rec.length / 2)}),
+    label: st => ({title: `Round ${st.round + 1} of ${st.R}`, sub: `Match ${st.pos + 1} of ${st.cur.length} · records ${st.rec[st.cur[st.pos][0]].w}-${st.rec[st.cur[st.pos][0]].l} vs ${st.rec[st.cur[st.pos][1]].w}-${st.rec[st.cur[st.pos][1]].l}`}),
+    standings(st) {
+      const ids = [...st.rec.keys()], key = i => st.rec[i].w * 1000 + FMT.swiss.buch(st, i);
+      ids.sort((a, b) => key(b) - key(a));
+      const groups = []; ids.forEach(i => { const g = groups[groups.length - 1]; if (g && key(g[0]) === key(i)) g.push(i); else groups.push([i]); });
+      return placesFrom(groups, i => ({rec: `${st.rec[i].w}-${st.rec[i].l}${st.bye.includes(i) ? " (incl. bye)" : ""}`}));
+    },
+  },
+  double: {
+    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x < n).concat(n >= 4 ? [n] : []),
+    est: n => 2 * n - 2,
+    init(n) { const st = {W: [...Array(n).keys()], L: [], newL: [], out: [], wr: 0, lr: 0, last: "", batch: null, reset: false, champ: null, losses: Array(n).fill(0)}; FMT.double.build(st); return st; },
+    build(st) {
+      const Ln = st.L.length + st.newL.length;
+      let kind;
+      if (st.W.length > 1 && (st.last !== "W" || Ln <= 1)) kind = "W";
+      else if (Ln > 1) kind = "L";
+      else if (st.W.length > 1) kind = "W";
+      else if (st.W.length === 1 && Ln === 1) kind = "GF";
+      else { st.batch = null; if (st.W.length === 1 && st.champ == null) st.champ = st.W[0]; return; }
+      let pool;
+      if (kind === "W") { pool = st.W; st.wr++; }
+      else { st.L = st.L.concat(st.newL.reverse()); st.newL = []; pool = kind === "L" ? st.L : [st.W[0], st.L[0]]; if (kind === "L") st.lr++; }
+      const pairs = [], byes = [];
+      for (let k = 0; k + 1 < pool.length; k += 2) pairs.push([pool[k], pool[k + 1]]);
+      if (pool.length % 2 && kind !== "GF") byes.push(pool[pool.length - 1]);
+      st.batch = {kind, pairs, byes, pos: 0, win: [], tag: kind === "W" ? `Winners round ${st.wr}` : kind === "L" ? `Losers round ${st.lr}` : st.reset ? "Grand final reset" : "Grand final"};
+      st.last = kind;
+    },
+    next: st => st.batch && st.batch.pos < st.batch.pairs.length ? st.batch.pairs[st.batch.pos] : null,
+    apply(st, k) {
+      const b = st.batch, p = b.pairs[b.pos], w = p[k], l = p[1 - k]; b.pos++;
+      st.losses[l]++;
+      if (b.kind === "W") { b.win.push(w); st.newL.push(l); }
+      else if (b.kind === "L") { b.win.push(w); st.out.push([b.tag, l]); }
+      else {
+        if (k === 0 || st.reset) { st.out.push([b.tag, l]); st.champ = w; st.W = [w]; st.L = []; st.batch = null; return; }
+        st.reset = true; st.W = [w]; st.L = [l]; st.last = ""; FMT.double.build(st); return;
+      }
+      if (b.pos === b.pairs.length) {
+        if (b.kind === "W") st.W = b.win.concat(b.byes); else st.L = b.win.concat(b.byes);
+        FMT.double.build(st);
+      }
+    },
+    progress: st => { const done = st.losses.reduce((a, x) => a + x, 0); return {done, total: Math.max(done + (st.champ == null ? 1 : 0), 2 * st.losses.length - 2 + (st.reset ? 1 : 0))}; },
+    label: st => ({title: st.batch.tag, sub: `Match ${st.batch.pos + 1} of ${st.batch.pairs.length}${st.batch.kind === "GF" ? " · the left song is unbeaten" : ""}`}),
+    standings(st) {
+      const groups = []; if (st.champ != null) groups.push([st.champ]);
+      const alive = [...new Set([...st.W, ...st.L, ...st.newL])].filter(i => i !== st.champ); if (alive.length) groups.push(alive);
+      for (let k = st.out.length - 1; k >= 0; k--) { const g = groups[groups.length - 1], prev = st.out[k + 1]; if (prev && prev[0] === st.out[k][0] && g) g.push(st.out[k][1]); else groups.push([st.out[k][1]]); }
+      return placesFrom(groups, i => ({rec: `${st.losses[i]} loss${st.losses[i] === 1 ? "" : "es"}`}));
+    },
+  },
+  koth: {
+    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x < n).concat(n >= 4 ? [n] : []),
+    est: n => n - 1,
+    init: n => ({champ: 0, queue: [...Array(n).keys()].slice(1), wins: Array(n).fill(0), out: [], best: 0, bestBy: null}),
+    next: st => st.queue.length ? [st.champ, st.queue[0]] : null,
+    apply(st, k) {
+      const c = st.queue.shift();
+      if (k === 0) { st.wins[st.champ]++; st.out.push(c); } else { st.out.push(st.champ); st.champ = c; st.wins[c]++; }
+      if (st.wins[st.champ] > st.best) { st.best = st.wins[st.champ]; st.bestBy = st.champ; }
+    },
+    progress: st => ({done: st.out.length, total: st.out.length + st.queue.length}),
+    label: st => ({title: `Champ: ${st.wins[st.champ]}-win streak`, sub: `Challenger ${st.out.length + 1} of ${st.out.length + st.queue.length}`}),
+    standings(st) {
+      const ids = [st.champ, ...st.out.slice().reverse()];
+      const rest = ids.slice(1).sort((a, b) => st.wins[b] - st.wins[a] || ids.indexOf(a) - ids.indexOf(b));
+      return [st.champ, ...rest].map((i, k) => ({place: k + 1, i, rec: st.wins[i] ? `${st.wins[i]}-win streak` : ""}));
+    },
+    sideTag: (st, k) => k === 0 ? `Champ · ${st.wins[st.champ]} win${st.wins[st.champ] === 1 ? "" : "s"}` : "Challenger",
+  },
+  four: {
+    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x < n).concat(n >= 4 ? [n] : []),
+    est: n => { let t = 0, len = n; while (len > 1) { const h = Math.ceil(len / 4); t += h; len = h; } return t; },
+    init(n) { return {round: 0, heats: heatsOf([...Array(n).keys()]), pos: 0, win: [], out: [], n}; },
+    next: st => st.pos < st.heats.length ? st.heats[st.pos] : null,
+    apply(st, k) {
+      const h = st.heats[st.pos]; st.win.push(h[k]); h.forEach((x, j) => { if (j !== k) st.out.push([st.round, x]); }); st.pos++;
+      if (st.pos === st.heats.length && st.win.length > 1) { st.round++; st.heats = heatsOf(st.win); st.win = []; st.pos = 0; }
+    },
+    progress: st => { let d = 0, len = st.n, r = 0, t = 0; while (len > 1) { const h = Math.ceil(len / 4); t += h; if (r < st.round) d += h; len = h; r++; } return {done: d + st.pos, total: t}; },
+    label: st => ({title: st.heats.length === 1 ? "Final four" : `Round ${st.round + 1}`, sub: `Heat ${st.pos + 1} of ${st.heats.length} · pick 1 of ${st.heats[st.pos].length}`}),
+    standings(st) {
+      const groups = []; if (st.pos >= st.heats.length && st.win.length === 1) groups.push([st.win[0]]);
+      for (let r = st.round; r >= 0; r--) { const g = st.out.filter(x => x[0] === r).map(x => x[1]); if (g.length) groups.push(g); }
+      return placesFrom(groups);
+    },
+  },
+};
+const isFmt = () => !!(S && FMT[S.mode]);
 
 /* ---------- player ---------- */
 let yt = null, ytReady = null, now = null, ytTimer = null;
@@ -404,11 +669,11 @@ const clipStart = (item, v) => listen === "best" ? ((item.hm && item.hm[v]) || 0
 async function play(item, side, onEnd, hide) {
   stopAll();
   now = {item, side, cand: 0, onEnd, list: vids(item), mode: listen};
-  document.documentElement.style.setProperty("--np", side === "A" ? "var(--a)" : side === "B" ? "var(--b)" : "var(--win)");
+  document.documentElement.style.setProperty("--np", {A: "var(--a)", B: "var(--b)", C: "var(--c)", D: "var(--d)"}[side] || "var(--win)");
   $("#player").hidden = false;
   $("#player").classList.toggle("blind", !!hide);
   const usePv = listen === "best" && item.pv && item.pv.u;
-  $("#npTitle").textContent = hide ? (side === "A" || side === "B" ? `Song ${side}` : "Mystery song") : item.media;
+  $("#npTitle").textContent = hide ? (SIDES.includes(side) ? `Song ${side}` : "Mystery song") : item.media;
   $("#npSub").textContent = hide ? (listen === "full" ? "Names hidden" : "Names hidden · 30s clip")
     : usePv ? `Apple Music preview · ${item.pv.t}${item.pv.a ? " · " + item.pv.a : ""}`
     : [item.tag, item.title, listen === "best" ? ((item.hm && item.hm[now.list[0]]) ? "best 30s" : "first 30s") : listen === "start" ? "first 30s" : ""].filter(Boolean).join(" · ");
@@ -464,6 +729,7 @@ function route() {
   if (h.startsWith("setup-")) return viewSetup(h.slice(6));
   if (h.startsWith("play-")) return viewPlay(h.slice(5));
   if (h.startsWith("tree-")) return viewTree(h.slice(5));
+  if (h.startsWith("table-")) return viewTable(h.slice(6));
   if (h.startsWith("results-")) return viewResults(h.slice(8));
   if (h.startsWith("quiz-")) return viewQuiz(h.slice(5));
   if (h.startsWith("edit-")) return viewEdit(h.slice(5));
@@ -500,13 +766,14 @@ function viewHome() {
     ${resume.length ? `<h2>Keep going</h2><div class="cats">${resume.map(s => {
       const keep = S; S = s; const t = totals(); S = keep;
       const k = keyOf(s);
-      return `<div class="rwrap"><button class="cat resume" data-go="play-${esc(k)}"><b>${esc(s.name)}</b><small>${s.mode === "rank" ? "Ranking · " : ""}${t.done} of ${s.mode === "rank" ? "~" : ""}${t.total} picks</small></button><button class="quitx" data-quit="${esc(k)}" aria-label="Quit this bracket">✕</button></div>`; }).join("")}</div>` : ""}
+      return `<div class="rwrap"><button class="cat resume" data-go="play-${esc(k)}"><b>${esc(s.name)}</b><small>${s.mode && s.mode !== "bracket" ? esc(MODES[s.mode] || "") + " · " : ""}${t.done} of ${s.mode === "rank" ? "~" : ""}${t.total} picks</small></button><button class="quitx" data-quit="${esc(k)}" aria-label="Quit this bracket">✕</button></div>`; }).join("")}</div>` : ""}
     <h2>Extras</h2>
     <div class="feat">
       <button class="cat" data-go="mashup"><b>Mashup</b><small>Mix categories together</small></button>
       <button class="cat" data-go="edit-new"><b>Build your own</b><small>Paste YouTube links</small></button>
       <button class="cat" data-go="hof"><b>Hall of fame</b><small>${store.get("tb:hof", []).length} champions</small></button>
       <button class="cat" data-go="stats"><b>Song stats</b><small>Wins and losses</small></button>
+      <button class="cat" data-go="setup-fav"><b>Favorites</b><small>${Object.keys(favs()).length} starred songs</small></button>
     </div>
     ${mine.length ? `<h2>Your brackets</h2><div class="cats">${mine.map(c => `<button class="cat" data-go="setup-${esc(c.id)}"><b>${esc(c.name)}</b><small>${c.items.length} songs</small></button>`).join("")}</div>` : ""}
     ${Object.entries(groups).map(([g, cs]) => `<h2>${esc(g)}</h2><div class="cats">${cs.map(c =>
@@ -519,43 +786,73 @@ function viewHome() {
 
 /* ---------- setup (any category, mashup, custom) ---------- */
 let pendingMashup = null;
+const MODE_INFO = [
+  ["bracket", "Bracket", "Classic single elimination"],
+  ["double", "Double elim", "Out after two losses"],
+  ["swiss", "Swiss", "Fair ranking in a few rounds"],
+  ["groups", "Groups + KO", "Groups of 4, then a bracket"],
+  ["rr", "Round robin", "Everyone plays everyone"],
+  ["koth", "King of the hill", "Winner stays on"],
+  ["four", "4-way", "Pick 1 of 4 each heat"],
+  ["rank", "Full ranking", "Sort every song, 1 to N"],
+];
+const DECADES = [["old", "Before 1990", y => y < 1990], ["90s", "1990s", y => y >= 1990 && y < 2000], ["00s", "2000s", y => y >= 2000 && y < 2010], ["10s", "2010s", y => y >= 2010 && y < 2020], ["20s", "2020s", y => y >= 2020]];
 async function viewSetup(id) {
   let meta = id === "mashup" ? pendingMashup && {id: "mashup", name: pendingMashup.name, count: pendingMashup.items.length} : catMeta(id);
   if (!meta) return go("");
+  let cat;
+  try { cat = id === "mashup" ? {...pendingMashup, id: "mashup"} : await loadCat(id); } catch { app.innerHTML = `<p class="empty">Couldn't load this bracket. Check your connection and refresh.</p>`; return; }
   const prev = store.get("tb:setup", {});
-  let mode = prev.mode || "bracket", blind = !!prev.blind, seeded = !!prev.seeded, players = prev.players || ["Player 1", "Player 2"], group = !!prev.group;
-  const sizesFor = () => {
+  let mode = MODES[prev.mode] ? prev.mode : "bracket", blind = !!prev.blind, seeded = !!prev.seeded, players = prev.players || ["Player 1", "Player 2"], group = !!prev.group;
+  let decs = [], onlyFav = false, rec = "";
+  const all = cat.items || [];
+  const st0 = stats();
+  const hasYears = all.filter(i => i.year).length >= all.length * 0.7;
+  const decCount = Object.fromEntries(DECADES.map(([k, , f]) => [k, all.filter(i => i.year && f(i.year)).length]));
+  const favN = all.filter(isFav).length;
+  const pool = () => all.filter(i =>
+    (!decs.length || (i.year && DECADES.some(([k, , f]) => decs.includes(k) && f(i.year))))
+    && (!onlyFav || isFav(i))
+    && (rec !== "win" || (st0[i.id] && st0[i.id].w > st0[i.id].l))
+    && (rec !== "new" || !st0[i.id]));
+  const sizesFor = n => {
+    if (FMT[mode]) return FMT[mode].sizes(n);
     const cap = mode === "rank" ? 64 : Infinity;
-    const s = [8, 16, 32, 64, 128, 256].filter(n => n < meta.count && n <= cap);
-    if (meta.count <= cap) s.push(meta.count);
+    const s = [8, 16, 32, 64, 128, 256].filter(x => x < n && x <= cap);
+    if (n <= cap && n >= 2) s.push(n);
     return s;
   };
   let size = null;
   const has = saves()[id];
   const draw = () => {
-    const sizes = sizesFor();
-    if (!sizes.includes(size)) size = sizes.includes(mode === "rank" ? 16 : 64) ? (mode === "rank" ? 16 : 64) : sizes[sizes.length - 1];
-    const L = Math.ceil(Math.log2(Math.max(2, size)));
-    const picks = mode === "rank" ? `about ${size * L - 2 ** L + 1}` : size - 1;
+    const items = pool(), n = items.length, sizes = sizesFor(n);
+    if (!sizes.includes(size)) { const pref = mode === "rank" ? 16 : mode === "rr" ? 8 : mode === "groups" ? 32 : 64; size = sizes.includes(pref) ? pref : sizes[sizes.length - 1]; }
+    const L = Math.ceil(Math.log2(Math.max(2, size || 2)));
+    const picks = !size ? 0 : FMT[mode] ? FMT[mode].est(size) : mode === "rank" ? `about ${size * L - 2 ** L + 1}` : size - 1;
+    const filtered = n !== all.length;
     app.innerHTML = `
       ${topbar("", "All brackets")}
       <h1 style="font-size:clamp(30px,8vw,44px)">${esc(meta.name)}</h1>
-      <p class="lede">${meta.count} songs.</p>
+      <p class="lede">${all.length} songs${filtered ? `, ${n} after filters` : ""}.</p>
       <div class="sheet">
         <b>Mode</b>
-        <div class="switch">
-          <button data-mode="bracket" aria-pressed="${mode === "bracket"}">Bracket</button>
-          <button data-mode="rank" aria-pressed="${mode === "rank"}">Full ranking</button>
-        </div>
+        <div class="modes">${MODE_INFO.map(([k, t, d]) => `<button data-mode="${k}" aria-pressed="${mode === k}"><b>${t}</b><small>${d}</small></button>`).join("")}</div>
+        ${hasYears || favN || Object.keys(st0).length ? `<b>Filters</b>
+        ${hasYears ? `<div class="filt">${DECADES.filter(([k]) => decCount[k]).map(([k, t]) => `<button data-dec="${k}" aria-pressed="${decs.includes(k)}">${t} <span style="opacity:.6">${decCount[k]}</span></button>`).join("")}</div>` : ""}
+        <div class="filt">
+          ${favN ? `<button id="fFav" aria-pressed="${onlyFav}">★ Favorites only <span style="opacity:.6">${favN}</span></button>` : ""}
+          ${Object.keys(st0).length ? `<button data-rec="win" aria-pressed="${rec === "win"}">Winning record</button><button data-rec="new" aria-pressed="${rec === "new"}">Never played</button>` : ""}
+        </div>` : ""}
         <b>How many songs?</b>
-        <div class="sizes">${sizes.map(n => `<button data-n="${n}" aria-pressed="${n === size}">${n === meta.count ? `All ${n}` : n}</button>`).join("")}</div>
-        <p class="lede" style="margin:-6px 0 12px;font-size:14px">${size} songs = ${picks} picks.${mode === "rank" ? " Ends with a full 1-to-" + size + " list and tier list." : size === meta.count && (size & (size - 1)) ? " Some songs get a first-round bye." : ""}</p>
+        ${sizes.length ? `<div class="sizes">${sizes.map(x => `<button data-n="${x}" aria-pressed="${x === size}">${x === n && filtered ? `All ${x}` : x === all.length ? `All ${x}` : x}</button>`).join("")}</div>
+        <p class="lede" style="margin:-6px 0 12px;font-size:14px">${size} songs = ${picks} picks.${mode === "rank" ? " Ends with a full 1-to-" + size + " list and tier list." : mode === "bracket" && size === n && (size & (size - 1)) ? " Some songs get a first-round bye." : mode === "groups" ? ` ${size / 4} groups of 4, then a ${size / 2}-song bracket.` : mode === "swiss" ? ` ${Math.ceil(Math.log2(size))} rounds; every song plays every round.` : mode === "double" ? " A loss drops a song to the losers bracket; a second loss knocks it out." : mode === "koth" ? " The winner stays on until something beats it." : mode === "four" ? " One song from each heat moves on." : mode === "rr" ? " Every song plays every other song once." : ""}</p>`
+        : `<p class="err" style="margin:6px 0 14px">${n < 4 ? "Not enough songs left after filters. Loosen them to play." : `This mode needs at least ${mode === "groups" ? 8 : 4} songs.`}</p>`}
         <label class="opt"><div><b>Blind mode</b><small>Names hidden until you pick</small></div><input type="checkbox" id="oBlind" ${blind ? "checked" : ""}></label>
         ${mode === "bracket" ? `<label class="opt"><div><b>Seeded by your stats</b><small>Your best songs won't meet early</small></div><input type="checkbox" id="oSeed" ${seeded ? "checked" : ""}></label>` : ""}
         <label class="opt"><div><b>Pass-and-play</b><small>2 to 6 people vote each matchup, majority wins</small></div><input type="checkbox" id="oGroup" ${group ? "checked" : ""}></label>
-        ${group ? `<div class="row" style="margin:4px 0 6px">${[2, 3, 4, 5, 6].map(n => `<button class="ghost" data-pc="${n}" style="${players.length === n ? "background:var(--ink);color:var(--bg)" : ""}">${n}</button>`).join("")}</div>
+        ${group ? `<div class="row" style="margin:4px 0 6px">${[2, 3, 4, 5, 6].map(x => `<button class="ghost" data-pc="${x}" style="${players.length === x ? "background:var(--ink);color:var(--bg)" : ""}">${x}</button>`).join("")}</div>
           <div class="names">${players.map((p, i) => `<input data-pn="${i}" value="${esc(p)}" maxlength="16" aria-label="Player ${i + 1} name">`).join("")}</div>` : ""}
-        <button class="go" id="start" style="margin-top:16px">Start ${mode === "rank" ? "ranking" : "bracket"}</button>
+        <button class="go" id="start" style="margin-top:16px" ${size ? "" : "disabled"}>${mode === "rank" ? "Start ranking" : mode === "bracket" ? "Start bracket" : "Start " + esc(MODES[mode])}</button>
         ${has ? `<p class="lede" style="font-size:14px">You have one in progress. Starting over replaces it. <button class="ghost" data-go="play-${esc(id)}" style="margin-top:10px;display:block">Resume instead</button></p>` : ""}
       </div>
       <div class="tools"><button data-go="quiz-${esc(id)}">Play Guess the show instead</button>${id.startsWith("c-") ? `<button data-go="edit-${esc(id)}">Edit this bracket</button>` : ""}</div>`;
@@ -563,16 +860,19 @@ async function viewSetup(id) {
     const remember = () => store.set("tb:setup", {mode, blind, seeded, players, group});
     app.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => { mode = b.dataset.mode; remember(); draw(); });
     app.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { size = +b.dataset.n; draw(); });
+    app.querySelectorAll("[data-dec]").forEach(b => b.onclick = () => { const k = b.dataset.dec; decs = decs.includes(k) ? decs.filter(x => x !== k) : decs.concat(k); draw(); });
+    app.querySelectorAll("[data-rec]").forEach(b => b.onclick = () => { rec = rec === b.dataset.rec ? "" : b.dataset.rec; draw(); });
+    if ($("#fFav")) $("#fFav").onclick = () => { onlyFav = !onlyFav; draw(); };
     $("#oBlind").onchange = e => { blind = e.target.checked; remember(); };
     if ($("#oSeed")) $("#oSeed").onchange = e => { seeded = e.target.checked; remember(); };
     $("#oGroup").onchange = e => { group = e.target.checked; remember(); draw(); };
     app.querySelectorAll("[data-pc]").forEach(b => b.onclick = () => {
-      const n = +b.dataset.pc; players = Array.from({length: n}, (_, i) => players[i] || `Player ${i + 1}`); remember(); draw();
+      const x = +b.dataset.pc; players = Array.from({length: x}, (_, i) => players[i] || `Player ${i + 1}`); remember(); draw();
     });
     app.querySelectorAll("[data-pn]").forEach(inp => inp.oninput = () => { players[+inp.dataset.pn] = inp.value.trim() || `Player ${+inp.dataset.pn + 1}`; remember(); });
-    $("#start").onclick = async () => {
-      const cat = id === "mashup" ? {...pendingMashup, id: "mashup"} : await loadCat(id);
-      newSession(cat, size, {mode, blind, seeded: mode === "bracket" && seeded, players: group ? players.slice() : null, key: id});
+    $("#start").onclick = () => {
+      if (!size) return;
+      newSession({...cat, items: items}, size, {mode, blind, seeded: mode === "bracket" && seeded, players: group ? players.slice() : null, key: id});
       go("play-" + id);
     };
   };
@@ -586,23 +886,32 @@ function art(item, blind) {
   const img = item.img || (v ? `https://i.ytimg.com/vi/${encodeURIComponent(v)}/mqdefault.jpg` : "");
   return `<div class="art"${img ? ` style="background-image:url('${esc(img)}')"` : ""}>${img ? "" : esc((item.media || "?")[0])}</div>`;
 }
-function cardHTML(item, side, blind, group) {
+const favs = () => store.get("tb:fav", {});
+const isFav = it => !!favs()[it.id];
+function toggleFav(it) {
+  const f = favs();
+  if (f[it.id]) delete f[it.id];
+  else f[it.id] = Object.fromEntries(Object.entries(it).filter(([k]) => ["id", "media", "title", "tag", "ytTitle", "yt", "pv", "hm", "img", "year", "src"].includes(k)));
+  store.set("tb:fav", f); toast(f[it.id] ? "Added to favorites" : "Removed from favorites", 1200);
+}
+const favBtn = (it, side) => `<button data-fav="${side}" aria-pressed="${isFav(it)}" style="${isFav(it) ? "color:var(--win)" : ""}">${isFav(it) ? "★ Favorite" : "☆ Favorite"}</button>`;
+function cardHTML(item, side, blind, group, tagOverride) {
   return `<div class="card ${side}" data-side="${side}">
     ${art(item, blind)}
     <div class="info">
-      ${blind ? `<div class="tag">Song ${side}</div><div class="media">Mystery song</div>` : `
-      <div class="tag">${esc(item.tag || "")}</div>
+      ${blind ? `<div class="tag">${tagOverride ? esc(tagOverride) + " · " : ""}Song ${side}</div><div class="media">Mystery song</div>` : `
+      <div class="tag">${esc([tagOverride, item.tag].filter(Boolean).join(" · "))}</div>
       <div class="media">${esc(item.media)}</div>
       ${item.title ? `<div class="song">${esc(item.title)}</div>` : ""}
       ${item.ytTitle ? `<div class="vt">${esc(item.ytTitle)}</div>` : ""}`}
     </div>
     <div class="acts" ${group ? 'style="grid-template-columns:1fr"' : ""}><button class="play" data-play="${side}">▶ Play</button>${group ? "" : `<button class="pick" data-pick="${side}">Pick this</button>`}</div>
-    ${blind ? "" : `<div class="minis"><button data-swap="${side}">↻ Swap video</button><a href="${esc(reportURL(item))}" target="_blank" rel="noopener">⚑ Report</a></div>`}
+    ${blind ? "" : `<div class="minis">${favBtn(item, side)}<button data-swap="${side}">↻ Swap video</button><a href="${esc(reportURL(item))}" target="_blank" rel="noopener">⚑ Report</a></div>`}
   </div>`;
 }
 let reveal = null;
 async function refreshItems(s) {
-  if (s.fresh === 2 || !s.cat || s.cat === "mashup" || s.cat.startsWith("c-")) return;
+  if (s.fresh === 2 || !s.cat || s.cat === "mashup" || s.cat === "fav" || s.cat.startsWith("c-")) return;
   try {
     const cat = await loadCat(s.cat), by = Object.fromEntries(cat.items.map(i => [i.id, i]));
     s.items.forEach(it => { const f = by[it.id]; if (f) { if (f.pv) it.pv = f.pv; if (f.hm) it.hm = f.hm; if (f.yt) it.yt = f.yt; } });
@@ -615,37 +924,41 @@ function viewPlay(key) {
   S = sv; S.opts ||= {}; S.mode ||= "bracket";
   if (S.fresh !== 2) refreshItems(S);
   if (finished()) return go("results-" + key);
-  const [A, B] = pair();
+  const P = pair(), N = P.length;
   const t = totals(), o = S.opts, blind = !!o.blind, group = o.players && o.players.length > 1;
   let head;
-  if (S.mode === "rank") head = `<span class="disp" style="color:var(--ink);font-size:20px">Ranking</span><span>${S.items.length} songs</span>`;
+  if (isFmt()) { const lb = FMT[S.mode].label(S.st); head = `<span class="disp" style="color:var(--ink);font-size:20px">${esc(lb.title)}</span><span>${esc(lb.sub)}</span>`; }
+  else if (S.mode === "rank") head = `<span class="disp" style="color:var(--ink);font-size:20px">Ranking</span><span>${S.items.length} songs</span>`;
   else {
     const c = current();
     const inRound = S.rounds[c.r].filter(p => p[1] !== null).length;
     const doneInRound = S.rounds[c.r].filter((p, m) => p[1] !== null && S.picks[c.r][m] != null).length;
     head = `<span class="disp" style="color:var(--ink);font-size:20px">${roundName(c.r)}</span><span>Match ${doneInRound + 1} of ${inRound}</span>`;
   }
+  const canUndo = isFmt() ? S.snaps.length > 0 : S.hist.length > 0;
+  const tagFor = k => S.mode === "koth" ? FMT.koth.sideTag(S.st, k) : null;
   const votes = {};
+  const cards = P.map((it, k) => cardHTML(it, SIDES[k], blind, group, tagFor(k)));
   app.innerHTML = `
     ${topbar("", "Brackets", S.name)}
     <div class="meta">${head}</div>
-    <div class="prog"><i style="width:${t.done / t.total * 100}%"></i></div>
-    <div class="meta"><span>${t.done} of ${S.mode === "rank" ? "~" : ""}${t.total} picks</span><span>${Math.round(t.done / t.total * 100)}%</span></div>
-    ${reveal ? `<div class="reveal"><small>You picked</small><div class="media">${esc(label(reveal.w))}</div><small>over ${esc(label(reveal.l))}${reveal.msg ? " · " + esc(reveal.msg) : ""}</small></div>` : ""}
-    <div class="arena">${cardHTML(A, "A", blind, group)}<div class="vs">VS</div>${cardHTML(B, "B", blind, group)}</div>
-    ${group ? `<div class="votes">${o.players.map((p, i) => `<div class="vrow"><span>${esc(p)}</span><button data-v="A" data-p="${i}">A</button><button data-v="B" data-p="${i}">B</button></div>`).join("")}
+    <div class="prog"><i style="width:${t.done / Math.max(1, t.total) * 100}%"></i></div>
+    <div class="meta"><span>${t.done} of ${S.mode === "rank" ? "~" : ""}${t.total} picks</span><span>${MODES[S.mode] || ""} · ${Math.round(t.done / Math.max(1, t.total) * 100)}%</span></div>
+    ${reveal ? `<div class="reveal"><small>You picked</small><div class="media">${esc(label(reveal.w))}</div><small>over ${esc(reveal.l.map(label).join(", "))}${reveal.msg ? " · " + esc(reveal.msg) : ""}</small></div>` : ""}
+    ${N === 2 ? `<div class="arena">${cards[0]}<div class="vs">VS</div>${cards[1]}</div>` : `<div class="arena multi n${N}">${cards.join("")}</div>`}
+    ${group ? `<div class="votes">${o.players.map((p, i) => `<div class="vrow"><span>${esc(p)}</span>${P.map((_, k) => `<button data-v="${SIDES[k]}" data-p="${i}">${SIDES[k]}</button>`).join("")}</div>`).join("")}
       <button class="go lock" id="lock" disabled>Lock in votes</button></div>` : ""}
-    ${group ? "" : `<p class="kbd">Keys: <kbd>1</kbd>/<kbd>2</kbd> or <kbd>←</kbd>/<kbd>→</kbd> pick · <kbd>Space</kbd> play/pause · <kbd>S</kbd> skip 10s · <kbd>Z</kbd> undo</p>`}
-    <label class="auto"><input type="checkbox" id="auto" ${autoplay ? "checked" : ""}> Auto-play both songs back to back</label>
-    <div class="auto" style="flex-wrap:wrap"><span>Listen:</span><span class="switch" style="margin:0">${[["full", "Full song"], ["best", "Best 30s"], ["start", "First 30s"]].map(([k, t]) => `<button data-listen="${k}" aria-pressed="${listen === k}" style="padding:7px 11px;font-size:14px">${t}</button>`).join("")}</span></div>
+    ${group ? "" : `<p class="kbd">Keys: ${N === 2 ? "<kbd>1</kbd>/<kbd>2</kbd> or <kbd>←</kbd>/<kbd>→</kbd>" : P.map((_, k) => `<kbd>${k + 1}</kbd>`).join("/")} pick · <kbd>Space</kbd> play/pause · <kbd>S</kbd> skip 10s · <kbd>Z</kbd> undo</p>`}
+    <label class="auto"><input type="checkbox" id="auto" ${autoplay ? "checked" : ""}> Auto-play ${N === 2 ? "both songs" : "all songs"} back to back</label>
+    <div class="auto" style="flex-wrap:wrap"><span>Listen:</span><span class="switch" style="margin:0">${[["full", "Full song"], ["best", "Best 30s"], ["start", "First 30s"]].map(([k, tt]) => `<button data-listen="${k}" aria-pressed="${listen === k}" style="padding:7px 11px;font-size:14px">${tt}</button>`).join("")}</span></div>
     <div class="tools">
-      <button id="undo" ${S.hist.length ? "" : "disabled style='opacity:.4'"}>↶ Undo</button>
-      ${S.mode === "bracket" ? `<button data-go="tree-${esc(key)}">Bracket view</button>` : ""}
+      <button id="undo" ${canUndo ? "" : "disabled style='opacity:.4'"}>↶ Undo</button>
+      ${S.mode === "bracket" ? `<button data-go="tree-${esc(key)}">Bracket view</button>` : isFmt() ? `<button data-go="table-${esc(key)}">Standings</button>` : ""}
       <button id="quitp" class="del">Quit</button>
     </div>`;
   reveal = null;
   wire();
-  $("#undo").onclick = () => { if (!S.hist.length) return; hidePlayer(); undo(); viewPlay(key); };
+  $("#undo").onclick = () => { if (!canUndo) return; hidePlayer(); undo(); viewPlay(key); };
   confirmBtn($("#quitp"), "Tap again to quit", () => { hidePlayer(); dropSave(key); S = null; go(""); });
   $("#auto").onchange = e => { autoplay = e.target.checked; store.set("tb:auto", autoplay); };
   app.querySelectorAll("[data-listen]").forEach(b => b.onclick = () => {
@@ -653,24 +966,26 @@ function viewPlay(key) {
     app.querySelectorAll("[data-listen]").forEach(x => x.setAttribute("aria-pressed", x === b));
     if (now) { const n = now; play(n.item, n.side, n.onEnd, S.opts.blind); }
   });
+  const itOf = side => P[SIDES.indexOf(side)];
   app.querySelectorAll("[data-play]").forEach(b => b.onclick = () => {
-    const side = b.dataset.play, it = side === "A" ? A : B;
+    const side = b.dataset.play, it = itOf(side);
     if (now && now.side === side && now.item === it) return $("#ppBtn").click();
     play(it, side, null, blind);
   });
   app.querySelectorAll("[data-swap]").forEach(b => b.onclick = () => {
-    const side = b.dataset.swap, it = side === "A" ? A : B;
+    const side = b.dataset.swap, it = itOf(side);
     if (swapVideo(it)) { const card = app.querySelector(".card." + side); card.querySelector(".art").outerHTML = art(it, blind); play(it, side, null, blind); }
   });
-  const commit = (side, msg) => {
-    const w = side === "A" ? A : B, l = side === "A" ? B : A;
-    app.querySelector(".card." + side)?.classList.add("chosen");
+  app.querySelectorAll("[data-fav]").forEach(b => b.onclick = () => { const it = itOf(b.dataset.fav); toggleFav(it); b.outerHTML = favBtn(it, b.dataset.fav); viewPlayFavRewire(); });
+  const commit = (k, msg) => {
+    const w = P[k], l = P.filter((_, j) => j !== k);
+    app.querySelector(".card." + SIDES[k])?.classList.add("chosen");
     hidePlayer();
-    decide(side);
+    decide(k);
     if (blind || msg) reveal = {w, l, msg};
     setTimeout(() => { viewPlay(key); if (autoplay && !finished()) autoPair(); }, 160);
   };
-  app.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => commit(b.dataset.pick));
+  app.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => commit(SIDES.indexOf(b.dataset.pick)));
   if (group) {
     app.querySelectorAll("[data-v]").forEach(b => b.onclick = () => {
       votes[b.dataset.p] = b.dataset.v;
@@ -679,19 +994,23 @@ function viewPlay(key) {
     });
     $("#lock").onclick = () => {
       if (Object.keys(votes).length < o.players.length) return;
-      const a = Object.values(votes).filter(v => v === "A").length, bb = o.players.length - a;
-      let side, msg;
-      if (a === bb) { side = Math.random() < .5 ? "A" : "B"; msg = `${a}-${bb} tie, coin flip went to Song ${side}`; }
-      else { side = a > bb ? "A" : "B"; msg = `${Math.max(a, bb)}-${Math.min(a, bb)} vote`; }
-      commit(side, msg);
+      const cnt = P.map((_, k) => Object.values(votes).filter(v => v === SIDES[k]).length), top = Math.max(...cnt);
+      const lead = cnt.map((c, k) => c === top ? k : -1).filter(k => k >= 0);
+      const k = lead[Math.floor(Math.random() * lead.length)];
+      const tally = cnt.filter(c => c).sort((a, b) => b - a).join("-");
+      commit(k, lead.length > 1 ? `${tally} tie, coin flip went to Song ${SIDES[k]}` : `${tally} vote`);
     };
   }
   scrollTo(0, 0);
 }
+function viewPlayFavRewire() {
+  app.querySelectorAll("[data-fav]").forEach(b => b.onclick = () => { const P = pair(), it = P[SIDES.indexOf(b.dataset.fav)]; toggleFav(it); b.outerHTML = favBtn(it, b.dataset.fav); viewPlayFavRewire(); });
+}
 function autoPair() {
-  const [A, B] = pair(); if (!A) return;
-  const blind = !!S.opts.blind, h = S.hist.length;
-  play(A, "A", () => { if (S && S.hist.length === h && pair()[1]?.id === B.id) play(B, "B", null, blind); }, blind);
+  const P = pair(); if (!P.length) return;
+  const blind = !!S.opts.blind, h = S.hist.length, ids = P.map(x => x.id).join();
+  const step = k => { if (k >= P.length) return; play(P[k], SIDES[k], () => { if (S && S.hist.length === h && pair().map(x => x.id).join() === ids) step(k + 1); }, blind); };
+  step(0);
 }
 
 const wide = () => matchMedia("(min-width:1000px)").matches;
@@ -702,6 +1021,8 @@ document.addEventListener("keydown", e => {
   const k = e.key;
   if (k === "1" || k === "ArrowLeft") click('[data-pick="A"]');
   else if (k === "2" || k === "ArrowRight") click('[data-pick="B"]');
+  else if (k === "3") click('[data-pick="C"]');
+  else if (k === "4") click('[data-pick="D"]');
   else if (k === "z" || k === "Z") click("#undo");
   else if (k === "s" || k === "S") { if (!$("#player").hidden) { e.preventDefault(); $("#fwd10").click(); } }
   else if (k === " ") { e.preventDefault(); if (!$("#player").hidden) $("#ppBtn").click(); else click('[data-play="A"]'); }
@@ -746,6 +1067,31 @@ function viewTree(key) {
   draw(); scrollTo(0, 0);
 }
 
+/* ---------- standings (non-bracket formats) ---------- */
+function viewTable(key) {
+  const sv = saves()[key]; if (!sv || !FMT[sv.mode]) return go("");
+  S = sv;
+  const blind = !!(S.opts && S.opts.blind), st = standings(), fin = finished();
+  const nm = it => blind && !fin ? "Hidden until the end" : label(it);
+  const row = x => `<div class="li"><span class="n">${st.filter(y => y.place === x.place).length > 1 ? "T" + x.place : x.place}</span><span class="t"><b>${esc(nm(x.item))}</b></span><span class="r">${esc(x.rec)}</span></div>`;
+  let body;
+  if (S.mode === "groups" && S.st.pos < S.st.sched.length) {
+    body = `<div class="gtabs">${S.st.groups.map((g, gi) => `<div class="gtab"><h3>Group ${String.fromCharCode(65 + gi)}</h3>${FMT.groups.gTable(S.st, gi).map((i, k) => `<div class="li" style="border:0;border-radius:0;border-top:1px solid var(--line)"><span class="n">${k + 1}</span><span class="t"><b>${esc(nm(S.items[i]))}</b></span><span class="r">${S.st.rec[i].w}-${S.st.rec[i].l}</span></div>`).join("")}</div>`).join("")}</div>
+      <p class="lede" style="font-size:14px">Top 2 in each group go to the knockout.</p>`;
+  } else if (S.mode === "koth") {
+    const q = S.st.queue.length;
+    body = `<p class="lede">Current champ: <b style="color:var(--win)">${esc(nm(S.items[S.st.champ]))}</b>, ${S.st.wins[S.st.champ]} straight wins. ${q} challenger${q === 1 ? "" : "s"} left.</p>
+      ${S.st.bestBy != null ? `<p class="lede">Longest streak so far: ${S.st.best} by ${esc(nm(S.items[S.st.bestBy]))}.</p>` : ""}
+      <div class="list">${st.filter(x => x.rec).map(row).join("")}</div>`;
+  } else body = `<div class="list">${st.map(row).join("")}</div>`;
+  app.innerHTML = `
+    ${topbar(fin ? "results-" + key : "play-" + key, fin ? "Back to results" : "Back to matchup", S.name)}
+    <h1 style="font-size:32px">${S.mode === "groups" && S.st.pos < S.st.sched.length ? "Group tables" : "Standings so far"}</h1>
+    <p class="lede">${esc(MODES[S.mode])} · ${totals().done} of ${totals().total} picks</p>
+    ${body}`;
+  wire(); scrollTo(0, 0);
+}
+
 /* ---------- results ---------- */
 const TIERS = [["S", .1, "#ffd23f"], ["A", .3, "#ff8f5d"], ["B", .6, "#33c8dc"], ["C", .85, "#9b8cff"], ["D", 1, "#6f6890"]];
 function viewResults(key) {
@@ -777,10 +1123,10 @@ function viewResults(key) {
       <div class="row" style="justify-content:center;margin-top:16px"><button class="ghost" id="pw">▶ Play the winner</button><button class="ghost" id="share">Share image</button></div>
     </div>
     ${tierHTML ? `<h2>Tier list</h2>${tierHTML}` : ""}
-    <h2>${S.mode === "rank" ? "Full ranking" : "Final standings"}</h2>
-    <div class="list">${top.map(x => `<div class="li"><span class="n">${S.mode === "rank" ? x.place : tie(x)}</span><span class="t"><b>${esc(x.item.media)}</b><small>${esc(x.item.tag || x.item.ytTitle || "")}</small></span></div>`).join("")}</div>
+    <h2>${S.mode === "rank" ? "Full ranking" : "Final standings"}</h2>${S.mode === "koth" && S.st.bestBy != null ? `<p class="lede">Longest streak: ${S.st.best} by ${esc(label(S.items[S.st.bestBy]))}</p>` : ""}
+    <div class="list">${top.map(x => `<div class="li"><span class="n">${S.mode === "rank" ? x.place : tie(x)}</span><span class="t"><b>${esc(x.item.media)}</b><small>${esc(x.item.tag || x.item.ytTitle || "")}</small></span>${x.rec ? `<span class="r">${esc(x.rec)}</span>` : ""}</div>`).join("")}</div>
     <div class="row" style="margin-top:18px"><button class="go" id="again" style="flex:1">Run it back</button></div>
-    <div class="tools">${S.mode === "bracket" ? `<button data-go="tree-${esc(key)}">See full bracket</button>` : ""}<button id="done">Clear and go home</button></div>`;
+    <div class="tools">${S.mode === "bracket" ? `<button data-go="tree-${esc(key)}">See full bracket</button>` : isFmt() ? `<button data-go="table-${esc(key)}">All standings</button>` : ""}<button id="done">Clear and go home</button></div>`;
   wire();
   $("#pw").onclick = () => play(champ, "W", null);
   $("#share").onclick = () => shareImage(st);
