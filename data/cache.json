@@ -435,7 +435,9 @@
 "apple:anime|アオイトリ|Bleach": false,
 "apple:anime|ドロヘドロ|Dorohedoro": false,
 "apple:anime|ノンテロップOP|Grimgar": false,
+"apple:anime|マクロスΔ|Macross Delta": false,
 "apple:anime|モブサイコ100 Ⅲ|Mob Psycho 100 III": false,
+"apple:anime|呪術廻戦|Jujutsu Kaisen Season 2": false,
 "apple:anime|宝石の国|Land of the Lustrous": false,
 "apple:anime|攻殻機動隊 STAND ALONE COMPLEX|Ghost in the Shell: Stand Alone Complex": false,
 "apple:anime|暗殺教室|Assassination Classroom": false,
@@ -259541,6 +259543,220 @@
 ],
 "applesr:ノンテロップOP": [],
 "applesr:ノンテロップOP Grimgar": [],
+"applesr:マクロスΔ": [
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/44/b8/7444b891-dcfb-ea82-6b37-8ef99653e70d/mzaf_6230666324860566548.plus.aac.p.m4a",
+"trackName": "Run Ni Hanasaku Koi Mo Aru -movie edition-",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Zettai Reido Novatic / Hametsu no Junjyo - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/01/cd/c201cd1f-c768-c80b-3b36-2fc51fe99814/mzaf_15300979197355397292.plus.aac.p.m4a",
+"trackName": "Hametsu no Junjyo",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ",
+"collectionName": "Ichido dakeno Koi nara / Rune ga Pikatto Hikattara - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/51/07/e15107ff-1a73-ae1b-fb0d-efe93319c615/mzaf_13863172250254677320.plus.aac.p.m4a",
+"trackName": "Ichido dakeno Koi nara",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/8c/a7/288ca736-52ae-d4f7-41a0-5d7f48c02780/mzaf_9844434484583834245.plus.aac.p.m4a",
+"trackName": "Ikenai Borderline - album version -",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/9c/68/9b9c68e5-0652-019f-bc9f-8260af06afa1/mzaf_4359137106391464849.plus.aac.p.m4a",
+"trackName": "Bokura no Senjyo",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/83/80/2383806a-2b71-25cc-c032-722e43992c5d/mzaf_1765131278701788549.plus.aac.p.m4a",
+"trackName": "Ichido dakeno Koi nara",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/5e/73/a05e73c3-68ec-fdab-6038-3f0ea9624d73/mzaf_12725638156659986624.plus.aac.p.m4a",
+"trackName": "AXIA - Daisuki de Daikirai -",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/44/14/894414e7-4f32-9ad8-febd-b68e9ef29e01/mzaf_7230058120601721194.plus.aac.p.m4a",
+"trackName": "Walkure wa Akiramenai",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/a0/2f/76a02f5f-e46d-5f31-0c65-6a6b5a48fe9c/mzaf_3012155560775727151.plus.aac.p.m4a",
+"trackName": "GIRAFFE BLUES",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross 40th Anniversary Collaboration Album \"Deculture!! Mixture!!!!!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/e2/a0/2be2a065-0eb0-362e-ec17-2d6d61896ceb/mzaf_304355655555443891.plus.aac.p.m4a",
+"trackName": "Lion",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Zettai Reido Novatic / Hametsu no Junjyo - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/07/89/ff0789fc-6ec7-9699-e031-b88bbe29f742/mzaf_5471258567331867556.plus.aac.p.m4a",
+"trackName": "Zettai Reido Novatic",
+"wrapperType": "track"
+},
+{
+"artistName": "シェリル・ランカ・ワルキューレ",
+"collectionName": "Macross 40th Anniversary Collaboration Album \"Deculture!! Mixture!!!!!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/5a/47/1b5a4771-2bdc-edae-5969-3aa09c2f8db4/mzaf_11210384332088204462.plus.aac.p.m4a",
+"trackName": "Ai, Oboeteimasuka (40th Anniversary Deculture Edition)",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION2 \"Walkure TRAP!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/d0/c1/88d0c1f0-57df-215c-9dab-a6e1684c270f/mzaf_13467330682438868363.plus.aac.p.m4a",
+"trackName": "Absolute 5",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/74/98/cb749807-31c8-a123-c994-16cbf877890d/mzaf_6609997494394079606.plus.aac.p.m4a",
+"trackName": "ALIVE-Inori no Uta-",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ",
+"collectionName": "Ichido dakeno Koi nara / Rune ga Pikatto Hikattara - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/f3/59/72f35914-8e74-92c9-259f-7fa1c2608763/mzaf_7276195456292329474.plus.aac.p.m4a",
+"trackName": "Ikenai Borderline",
+"wrapperType": "track"
+}
+],
+"applesr:マクロスΔ Macross Delta": [
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/44/b8/7444b891-dcfb-ea82-6b37-8ef99653e70d/mzaf_6230666324860566548.plus.aac.p.m4a",
+"trackName": "Run Ni Hanasaku Koi Mo Aru -movie edition-",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/8c/a7/288ca736-52ae-d4f7-41a0-5d7f48c02780/mzaf_9844434484583834245.plus.aac.p.m4a",
+"trackName": "Ikenai Borderline - album version -",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/9c/68/9b9c68e5-0652-019f-bc9f-8260af06afa1/mzaf_4359137106391464849.plus.aac.p.m4a",
+"trackName": "Bokura no Senjyo",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/83/80/2383806a-2b71-25cc-c032-722e43992c5d/mzaf_1765131278701788549.plus.aac.p.m4a",
+"trackName": "Ichido dakeno Koi nara",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/5e/73/a05e73c3-68ec-fdab-6038-3f0ea9624d73/mzaf_12725638156659986624.plus.aac.p.m4a",
+"trackName": "AXIA - Daisuki de Daikirai -",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/44/14/894414e7-4f32-9ad8-febd-b68e9ef29e01/mzaf_7230058120601721194.plus.aac.p.m4a",
+"trackName": "Walkure wa Akiramenai",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/a0/2f/76a02f5f-e46d-5f31-0c65-6a6b5a48fe9c/mzaf_3012155560775727151.plus.aac.p.m4a",
+"trackName": "GIRAFFE BLUES",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/4a/b6/2c4ab64a-3d07-446b-ab54-548b063288f6/mzaf_2098332359668070692.plus.aac.p.m4a",
+"trackName": "Sora no Kakera",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION2 \"Walkure TRAP!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/d0/c1/88d0c1f0-57df-215c-9dab-a6e1684c270f/mzaf_13467330682438868363.plus.aac.p.m4a",
+"trackName": "Absolute 5",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/74/98/cb749807-31c8-a123-c994-16cbf877890d/mzaf_6609997494394079606.plus.aac.p.m4a",
+"trackName": "ALIVE-Inori no Uta-",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  RARE TRACKS COLLECTION \"Walkure ga Tomaranai!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/ce/21/11ce210e-f971-920d-abea-5268ca6700e3/mzaf_7890046986303647562.plus.aac.p.m4a",
+"trackName": "Walkure ga Tomaranai",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/9a/85/e69a852f-90f9-d3a3-2c12-62d9753366e3/mzaf_15812834507545666951.plus.aac.p.m4a",
+"trackName": "Rune ga Pikatto Hikattara -TV size-",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/d8/0e/cdd80e67-420b-6726-1587-fbf545b54f4f/mzaf_3126022162079510247.plus.aac.p.m4a",
+"trackName": "Walkure Attack!",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/35/07/d43507e3-5ed7-000d-76cf-8e4c75a8d878/mzaf_880032478086285146.plus.aac.p.m4a",
+"trackName": "Kuchibiru no Tosho",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross delta The Movie \"ZETTAI LIVE!!!!!!\" Vocal Song Collection  Walkure Reborn!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/1f/38/951f388f-1172-b4e6-d359-b827b65edf42/mzaf_15915769467544713459.plus.aac.p.m4a",
+"trackName": "Mirai wa Onna no Tameni Aru -movie edition-",
+"wrapperType": "track"
+}
+],
 "applesr:モブサイコ100 Ⅲ": [
 {
 "artistName": "ShiroNeko",
@@ -259661,6 +259877,220 @@
 "collectionName": "The Golden Age of Hollywood",
 "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/b4/34/abb43431-98f9-7e8f-ac71-16c14a5e0ad4/mzaf_11214951531448977824.plus.aac.p.m4a",
 "trackName": "Psycho - Suite: III. The Murder",
+"wrapperType": "track"
+}
+],
+"applesr:呪術廻戦": [
+{
+"artistName": "King Gnu",
+"collectionName": "SPECIALZ - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/5d/57/045d57fb-d1c4-2979-31ef-485662a97783/mzaf_7661994685536659402.plus.aac.p.m4a",
+"trackName": "SPECIALZ",
+"wrapperType": "track"
+},
+{
+"artistName": "Sliverk",
+"collectionName": "青のすみか 呪術廻戦 第2期 懐玉玉折 - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/0f/03/a60f03fa-ca6a-aca0-f9a0-64952af6aaf1/mzaf_10261028585007695517.plus.aac.p.m4a",
+"trackName": "青のすみか 呪術廻戦 第2期 懐玉玉折",
+"wrapperType": "track"
+},
+{
+"artistName": "HalcyonMusic",
+"collectionName": "Where Our Blue Is (From \"Jujutsu Kaisen\") [Piano Version] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ea/c3/80/eac3801d-69ef-6ee7-4af8-c981214f2c2e/mzaf_11929550261383800210.plus.aac.p.m4a",
+"trackName": "Where Our Blue Is (From \"Jujutsu Kaisen\") [Piano Version]",
+"wrapperType": "track"
+},
+{
+"artistName": "ShiroNeko",
+"collectionName": "Anime: Powerful Collection ◆ Vol. 01",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/4b/0e/d14b0e07-f853-956f-f648-be477617c13e/mzaf_7508110152105820013.plus.aac.p.m4a",
+"trackName": "廻廻奇譚 『Tvアニメ「呪術廻戦」』",
+"wrapperType": "track"
+},
+{
+"artistName": "Noa no Karasu",
+"collectionName": "ANI-song Spirit No. 1 The BEST - Cover Music Selection - TV Anime Series Sorcery Fight OP Theme songs Collection - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/4d/7e/7b4d7e3d-08c6-5125-245a-d94f10387230/mzaf_6966050276747692139.plus.aac.p.m4a",
+"trackName": "Kaikai Kitan (1st OP)",
+"wrapperType": "track"
+},
+{
+"artistName": "Shiroku",
+"collectionName": "Jujutsu Kaisen (Songs from \"Jujutsu Kaisen\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/5b/43/a55b432c-6382-8de1-f544-53d326e5a5e6/mzaf_17962303730670960.plus.aac.p.m4a",
+"trackName": "Ao No Sumika (From \"Jujutsu Kaisen\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Amy B",
+"collectionName": "JUJUTSU KAISEN Opening (Emotional Version) 呪術廻戦 OP - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e8/95/76/e89576fe-179b-4cd2-fab7-1e8a9a2c604f/mzaf_10760501392030735208.plus.aac.p.m4a",
+"trackName": "JUJUTSU KAISEN Opening (Emotional Version) 呪術廻戦 OP",
+"wrapperType": "track"
+},
+{
+"artistName": "Music Lah",
+"collectionName": "Jujutsu Kaisen: Specialz - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/55/40/bd/5540bdc7-f87d-b34f-2999-20af0d6791b2/mzaf_6150162427357056926.plus.aac.p.m4a",
+"trackName": "Specialz (From Jujutsu Kaisen) [Piano Only]",
+"wrapperType": "track"
+},
+{
+"artistName": "Steve Hansen",
+"collectionName": "Kaikai Kitan (From \"Jujutsu Kaisen\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/4c/ea/974ceab3-c241-935a-03ff-14983ad4aa4d/mzaf_4401861508196534488.plus.aac.p.m4a",
+"trackName": "Kaikai Kitan (From \"Jujutsu Kaisen\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Music Lah",
+"collectionName": "Jujutsu Kaisen: Specialz - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/02/5e/ec/025eec64-2f09-f82c-aa3b-32f97fe1742c/mzaf_4307404948054972421.plus.aac.p.m4a",
+"trackName": "Specialz (From Jujutsu Kaisen)",
+"wrapperType": "track"
+},
+{
+"artistName": "Shiroku",
+"collectionName": "Jujutsu Kaisen (Songs from \"Jujutsu Kaisen\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/ff/6d/42ff6d69-6ef5-8b15-dcb6-a6e54a45605f/mzaf_7555920290586293869.plus.aac.p.m4a",
+"trackName": "Kaikai Kitan (From \"Jujutsu Kaisen\")",
+"wrapperType": "track"
+},
+{
+"artistName": "HalcyonMusic",
+"collectionName": "Specialz (From \"Jujutsu Kaisen Season 2: Shibuya Incident Arc\") [Piano Version] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2f/3c/08/2f3c08bb-f634-3f19-7f94-8f3acb544736/mzaf_8310449905055561719.plus.aac.p.m4a",
+"trackName": "Specialz (From \"Jujutsu Kaisen Season 2: Shibuya Incident Arc\") [Piano Version]",
+"wrapperType": "track"
+},
+{
+"artistName": "Coke Duck",
+"collectionName": "呪術廻戦 - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/24/45/99244522-f8ca-a554-2ceb-dc57223ac0e6/mzaf_1091844836033484254.plus.aac.p.m4a",
+"trackName": "呪術廻戦",
+"wrapperType": "track"
+},
+{
+"artistName": "Vmak Music",
+"collectionName": "Jujutsu Kaisen Opening Theme - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/1b/70/551b70c9-64e3-4dd1-a66c-7d3cdc9bd367/mzaf_13380695979305926651.plus.aac.p.m4a",
+"trackName": "Aizo (From \"Jujutsu Kaisen\") [Epic Orchestra]",
+"wrapperType": "track"
+},
+{
+"artistName": "Hoshino Miku",
+"collectionName": "8bit AIZO BGM - 呪術廻戦 死滅回游前編 - Jujutsu Kaisen op 3 song - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/d3/34/78d334b6-7cb6-9c82-1b7c-c799f00452e0/mzaf_7033034268545073422.plus.aac.p.m4a",
+"trackName": "8bit AIZO BGM - 呪術廻戦 死滅回游前編 - Jujutsu Kaisen op 3 song",
+"wrapperType": "track"
+}
+],
+"applesr:呪術廻戦 Jujutsu Kaisen Season 2": [
+{
+"artistName": "HalcyonMusic",
+"collectionName": "Specialz (From \"Jujutsu Kaisen Season 2: Shibuya Incident Arc\") [Piano Version] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2f/3c/08/2f3c08bb-f634-3f19-7f94-8f3acb544736/mzaf_8310449905055561719.plus.aac.p.m4a",
+"trackName": "Specialz (From \"Jujutsu Kaisen Season 2: Shibuya Incident Arc\") [Piano Version]",
+"wrapperType": "track"
+},
+{
+"artistName": "Who-ya Extended",
+"collectionName": "VIVID VICE - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/df/99/01df998d-de51-5fcf-06ea-ce2fba392efd/mzaf_13798467611775417036.plus.aac.p.m4a",
+"trackName": "VIVID VICE",
+"wrapperType": "track"
+},
+{
+"artistName": "Miura Jam",
+"collectionName": "Lost In Paradise (Jujutsu Kaisen) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/cf/8a/75cf8a3b-dc77-6418-140a-1364959eb780/mzaf_15676054209245861743.plus.aac.p.m4a",
+"trackName": "Lost In Paradise (Jujutsu Kaisen)",
+"wrapperType": "track"
+},
+{
+"artistName": "ALI",
+"collectionName": "LOST IN PARADISE - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/4d/6d/2f4d6d8f-c24a-fe3c-f277-fa0bac92719b/mzaf_15050589323042605612.plus.aac.p.m4a",
+"trackName": "LOST IN PARADISE (Jujutsu Kaisen Ending Theme Song) [feat. AKLO]",
+"wrapperType": "track"
+},
+{
+"artistName": "Music Lah",
+"collectionName": "Jujutsu Kaisen Season 2: Op & Ed - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/88/07/2e/88072eaa-8181-c6ea-1887-6070cd8feb7e/mzaf_15164795835708388802.plus.aac.p.m4a",
+"trackName": "Where Our Blue Is (From Jujutsu Kaisen)",
+"wrapperType": "track"
+},
+{
+"artistName": "Music Lah",
+"collectionName": "Jujutsu Kaisen Season 2: Op & Ed - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a2/8b/c3/a28bc3b5-10f0-0d6f-6903-93a51a3acf6f/mzaf_8592356359401000465.plus.aac.p.m4a",
+"trackName": "Akari (From Jujutsu Kaisen)",
+"wrapperType": "track"
+},
+{
+"artistName": "ALI",
+"collectionName": "LOST IN PARADISE (feat. AKLO) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/50/5a/f3505a8e-6547-e3bb-33bd-95521ddfeec9/mzaf_7361094109626562212.plus.aac.p.m4a",
+"trackName": "LOST IN PARADISE (feat. AKLO)",
+"wrapperType": "track"
+},
+{
+"artistName": "Vmak Music",
+"collectionName": "Jujutsu Kaisen Opening Theme - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/1b/70/551b70c9-64e3-4dd1-a66c-7d3cdc9bd367/mzaf_13380695979305926651.plus.aac.p.m4a",
+"trackName": "Aizo (From \"Jujutsu Kaisen\") [Epic Orchestra]",
+"wrapperType": "track"
+},
+{
+"artistName": "jo0ji",
+"collectionName": "Yoake no uta - JUJUTSU KAISEN The Culling Game part1 Ending Theme Song - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/2b/eb/292beb39-1f05-ebcd-6f56-190e82162bf3/mzaf_13582691758914723392.plus.aac.p.m4a",
+"trackName": "Yoake no uta",
+"wrapperType": "track"
+},
+{
+"artistName": "HalcyonMusic",
+"collectionName": "Where Our Blue Is (From \"Jujutsu Kaisen\") [Piano Version] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ea/c3/80/eac3801d-69ef-6ee7-4af8-c981214f2c2e/mzaf_11929550261383800210.plus.aac.p.m4a",
+"trackName": "Where Our Blue Is (From \"Jujutsu Kaisen\") [Piano Version]",
+"wrapperType": "track"
+},
+{
+"artistName": "Shayne Orok",
+"collectionName": "Kaikai Kitan (From \"Jujutsu Kaisen\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/fb/10/d3fb10c1-073c-6f81-ff26-0eaaec8d5f67/mzaf_7675024289171523059.plus.aac.p.m4a",
+"trackName": "Kaikai Kitan (From \"Jujutsu Kaisen\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Noa no Karasu",
+"collectionName": "ANI-song Spirit No. 1 The BEST - Cover Music Selection - TV Anime Series Sorcery Fight OP Theme songs Collection - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/4d/7e/7b4d7e3d-08c6-5125-245a-d94f10387230/mzaf_6966050276747692139.plus.aac.p.m4a",
+"trackName": "Kaikai Kitan (1st OP)",
+"wrapperType": "track"
+},
+{
+"artistName": "Soushi Sakiyama",
+"collectionName": "Akari - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/12/b6/9612b695-297d-0297-144f-bee0ba802b9c/mzaf_12450084874172922637.plus.aac.p.m4a",
+"trackName": "Akari",
+"wrapperType": "track"
+},
+{
+"artistName": "Tatsuya Kitani",
+"collectionName": "Where Our Blue Is - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/be/8d/8cbe8db3-d84c-8308-3253-a03202ce49a0/mzaf_5586218102364426317.plus.aac.p.m4a",
+"trackName": "Where Our Blue Is",
+"wrapperType": "track"
+},
+{
+"artistName": "Rainych",
+"collectionName": "Kaikai Kitan (From \"Jujutsu Kaisen\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/7a/32/747a3266-9244-3c45-53b0-2bbbf1a02ba7/mzaf_16208081755148557286.plus.aac.p.m4a",
+"trackName": "Kaikai Kitan (From \"Jujutsu Kaisen\")",
 "wrapperType": "track"
 }
 ],
@@ -273198,14 +273628,14 @@
 "t": "Fairy Tail encerramento 1"
 },
 {
+"d": 90,
+"id": "8w9LYWLDwIY",
+"t": "Fairy Tail encerramento 3"
+},
+{
 "d": 106,
 "id": "tv3FN7I1AK4",
 "t": "Fairy Tail Ending 1 - Kanpeki Gu~no Ne (Synthesia)"
-},
-{
-"d": 101,
-"id": "Pw0E4OSJQTM",
-"t": "Fairy Tail (PT-BR) - Encerramento 1"
 }
 ],
 "yt:Fallout 3 main theme": [
@@ -277937,6 +278367,11 @@
 },
 {
 "d": 78,
+"id": "thVzGk4Jhjc",
+"t": "TVアニメ「HELLSING」 OP映像 (石井妥師／ロゴスなきワールド ）【NBCユニバーサルAnime✕Music30周年記念OP/ED毎日投稿企画】"
+},
+{
+"d": 78,
 "id": "e-uUWVGCYUQ",
 "t": "Hellsing Ultimate Fan-Made Opening (Creditless)"
 }
@@ -279151,6 +279586,28 @@
 "d": 179,
 "id": "fgRnHuXzrY0",
 "t": "Ice Age 2002 Sid intro scene"
+}
+],
+"yt:Ice Age 2002 soundtrack main theme John Powell": [
+{
+"d": 144,
+"id": "TlHMXQJMRpU",
+"t": "01. The Water Park / Titles (Ice Age: The Meltdown Complete Score)"
+},
+{
+"d": 119,
+"id": "YSoHbYFwfBM",
+"t": "Welcome To The Ice Age"
+},
+{
+"d": 145,
+"id": "mVXbFbCP6uE",
+"t": "The Waterpark"
+},
+{
+"d": 329,
+"id": "USCIPlc2sMI",
+"t": "End Credits Music from the movie Ice Age"
 }
 ],
 "yt:Ice Climber NES theme": [
@@ -280831,19 +281288,9 @@
 ],
 "yt:Jujutsu Kaisen season 2 ending Akari Soushi Sakiyama": [
 {
-"d": 240,
-"id": "lWvw4rSwxM0",
-"t": "Jujutsu Kaisen Season 2 - Ending FULL \"AKARI\" by Soushi Sakiyama (Lyrics)"
-},
-{
-"d": 235,
-"id": "9IDWnoDRfeE",
-"t": "Jujutsu Kaisen Season 2 Ending - Akari【AMV】「Soushi Sakiyama」"
-},
-{
-"d": 236,
-"id": "HSEMb-jG3ec",
-"t": "Akari 「燈」 By Soushi Sakiyama  「崎山蒼志」 - Jujutsu Kaisen ED S2 FULL VER. Lyrics (JPN/ROM/ENG)"
+"d": 91,
+"id": "ZSLmP-af8W0",
+"t": "TVアニメ『呪術廻戦』第2期「懐玉・玉折」ノンクレジットEDムービー／EDテーマ：崎山蒼志「燈」｜毎週木曜夜11時56分～MBS/TBS系列全国28局にて放送開始!!"
 }
 ],
 "yt:Jumanji: The Animated Series theme song intro": [
@@ -281232,14 +281679,14 @@
 "t": "Kaguya-sama: Love is War Ending 5 (4k 60FPS)┃Creditless"
 },
 {
-"d": 91,
-"id": "sVoz_fH59Ew",
-"t": "「かぐや様は告らせたい-ウルトラロマンティック-」エンディング映像 ♪鈴木愛理「ハートはお手上げ」"
-},
-{
 "d": 115,
 "id": "wdg7VWiBjVU",
 "t": "Kaguya sama: Love is War Ending 1 - Sentimental Crisis | Creditless | 4K | English/Romaji "
+},
+{
+"d": 91,
+"id": "sVoz_fH59Ew",
+"t": "「かぐや様は告らせたい-ウルトラロマンティック-」エンディング映像 ♪鈴木愛理「ハートはお手上げ」"
 }
 ],
 "yt:Kaguya-sama: Love Is War Ending 1 creditless": [
@@ -283170,6 +283617,28 @@
 "t": "Idina Menzel - Let It Go (from \"Frozen\") (Audio)"
 }
 ],
+"yt:Let It Go Idina Menzel Frozen official lyric video": [
+{
+"d": 224,
+"id": "QnN6glKaWdE",
+"t": "Disney Frozen - Let It Go Song with Lyrics"
+},
+{
+"d": 225,
+"id": "ImKzSpGXqOE",
+"t": "Let It Go - Frozen lyrics (FULL SONG)"
+},
+{
+"d": 223,
+"id": "L0MK7qz13bU",
+"t": "Idina Menzel - Let It Go (From Frozen/Sing-Along)"
+},
+{
+"d": 226,
+"id": "YVVTZgwYwVo",
+"t": "Idina Menzel - Let It Go (from Frozen) (Official Video)"
+}
+],
 "yt:Level Up Cartoon Network show intro 2012": [
 {
 "d": 31,
@@ -283983,14 +284452,14 @@
 ],
 "yt:Macross Delta opening Ikenai Borderline Walkure": [
 {
-"d": 1427,
-"id": "f1vlMM2FCt4",
-"t": "MACROSS DELTA Mission 01 “Battlefield Prologue”"
-},
-{
 "d": 288,
 "id": "rDvnWk3W-w8",
 "t": "[歌マクロス] マクロスΔ - いけないボーダーライン/ Ikenai Borderline (Walkure Ver.) [FullMV] [字幕付き] [Uta Macross"
+},
+{
+"d": 1427,
+"id": "f1vlMM2FCt4",
+"t": "MACROSS DELTA Mission 01 “Battlefield Prologue”"
 },
 {
 "d": 283,
@@ -298882,14 +299351,14 @@
 "t": "『SPY x FAMILY』Season 2 Opening Theme - Ado “Kura Kura” - Animation (Non-Credit)"
 },
 {
-"d": 103,
-"id": "Hlw8dTz_iq0",
-"t": "「Creditless」SPY x FAMILY OP / Opening 2「UHD 60FPS」"
-},
-{
 "d": 125,
 "id": "lcXtdRoJo6E",
 "t": "SPY x FAMILY Season 2 OP/Opening - Kura Kura"
+},
+{
+"d": 103,
+"id": "Hlw8dTz_iq0",
+"t": "「Creditless」SPY x FAMILY OP / Opening 2「UHD 60FPS」"
 }
 ],
 "yt:Spyro the Dragon - Dark Hollow OST": [
@@ -305359,14 +305828,14 @@
 "t": "Tokyo Ghoul Opening 2 (4k 60FPS)┃Creditless"
 },
 {
+"d": 90,
+"id": "30W67GuBhW8",
+"t": "[TYER] Tokyo Ghoul √A OP - Munou (English Cover) (feat. AmyAnn)"
+},
+{
 "d": 108,
 "id": "FYsqLPz0akQ",
 "t": "Tokyo Ghoul Opening 3 (4k 60FPS)┃Creditless"
-},
-{
-"d": 107,
-"id": "gjD_x4222Q8",
-"t": "Tokyo Ghoul Opening 1 (4k 60FPS)┃Creditless"
 }
 ],
 "yt:Tokyo Ghoul √A Opening 1 creditless": [
@@ -305706,14 +306175,14 @@
 "t": "Touch - Opening.mp4"
 },
 {
-"d": 90,
-"id": "vclLNdM4lwg",
-"t": "Touch | Yoshimi IWASAKI"
-},
-{
 "d": 93,
 "id": "okF3HIzfcHg",
 "t": "touch opening 2"
+},
+{
+"d": 90,
+"id": "vclLNdM4lwg",
+"t": "Touch | Yoshimi IWASAKI"
 }
 ],
 "yt:Touch Opening 1 creditless": [
