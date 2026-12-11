@@ -1,21 +1,21 @@
-BEST PART: 485 Apple previews, 0 most-replayed starts, 1581 from 0:00 (of 2066); 1398 songs still to check; 847 Apple calls this run
+BEST PART: 485 Apple previews, 0 most-replayed starts, 1582 from 0:00 (of 2067); 1399 songs still to check; 859 Apple calls this run
 
 CATEGORIES
-anime-everything: 556
+anime-everything: 557
 cartoons-every: 493
 games-all: 311
-animated-all: 149
+animated-all: 151
 movies-all: 246
-tv-all: 168
-everything: 1962
-anime-ops: 413
+tv-all: 167
+everything: 1965
+anime-ops: 414
 anime-ops-2000s: 93
-anime-ops-2010s: 180
+anime-ops-2010s: 181
 anime-ops-2020s: 86
 anime-ops-classic: 56
 anime-eds: 143
 anime-shonen: 147
-anime-mecha: 44
+anime-mecha: 45
 anime-isekai: 34
 anime-sports: 38
 anime-romcom: 62
@@ -38,15 +38,15 @@ dub: 60
 toonami: 32
 adult: 36
 pbs: 40
-vgthemes: 64
+vgthemes: 160
 finalboss: 60
 nintendo: 64
 pokebattle: 34
-disneysongs: 64
+disneysongs: 87
 villains: 24
 renaissance: 33
-movies: 64
-sitcom: 66
+movies: 140
+sitcom: 83
 jingles: 32
 xmas: 32
 gamesmore: 106
@@ -55,25 +55,30 @@ moviesongs: 89
 musicals: 110
 tvthemes: 119
 
-PROBLEMS (21)
+PROBLEMS (26)
 YT NO RESULTS: [musicals] Six - Ex-Wives
 VIDEO CLASH: a-attackontitanthefinalseason-op1 moved to drB42kZoCBs (「Creditless」Attack on Titan The Final Season OP / Opening「UHD 60FPS」)
 VIDEO CLASH: a-overlordii-op1 moved to v4OKxyQdTvg (Overlord II - Opening | Go Cry Go)
 VIDEO CLASH: dropped a-tokyoghoula-op1 (shared gjD_x4222Q8 with a-tokyoghoul-op1: Tokyo Ghoul Opening 1 (4k 60FPS)┃Creditless)
 VIDEO CLASH: dropped a-spyxfamilyseason2-op1 (shared Hlw8dTz_iq0 with a-spyxfamily-op2: 「Creditless」SPY x FAMILY OP / Opening 2「UHD 60FPS」)
+VIDEO CLASH: a-onepunchmanseason2-op1 moved to ERv-CGs4uuY (One Punch Man Season 2 OP / Opening 1 - Creditless | 4K | 24FPS)
 VIDEO CLASH: a-myheroacademiaseason2-op2 moved to Mb7bq167VdI (My Hero Academia Season 2 OP / Opening 2 - Creditless | 4K | 24FPS)
+VIDEO CLASH: a-overlordiii-op1 moved to vci9YwpFFcA (Overlord III Opening | VORACITY)
+VIDEO CLASH: a-magithekingdomofmagic-op1 moved to JhXuUdiYnMY (「Creditless」Magi: The Kingdom of Magic OP / Opening 1「UHD 60FPS」)
 VIDEO CLASH: a-naruto-op1 moved to ZEPXONSUGvA (Naruto | Opening 1 - R★O★C★K★S | 4K Creditless)
 VIDEO CLASH: a-hellsingultimate-op1 moved to e-uUWVGCYUQ (Hellsing Ultimate Fan-Made Opening (Creditless))
-VIDEO CLASH: dropped a-macrossdelta-op1 (shared I4aQQBLokNo with a-superdimensionfortressmacross-op1: Macross Opening Creditless)
+VIDEO CLASH: a-macrossdelta-op1 moved to fGXHd298Flc (Macross Delta Trailer HD 2015)
 VIDEO CLASH: a-macross7-op1 moved to HbA4MND-FkE (Macross 7 Opening -【SEVENTH MOON ~Live~】- SD)
 VIDEO CLASH: a-touch-op1 moved to yB2t5y7ujlg (The Promised Neverland OP/Opening Theme - Touch Off)
 VIDEO CLASH: a-violetevergarden-ed1 moved to 17kQIqzM5HY (Minori Chihara - Michishirube [Violet Evergarden Ending] Lyrics)
 VIDEO CLASH: dropped a-gintama-ed1 (shared OQYcEEkG_V0 with a-gintama-op1: Gintama - Opening 1 | Pray)
-VIDEO CLASH: a-flcl-ed1 moved to _wSsUi-PNrE (FLCL Ending 1 Creditless (4K AI Upscaled & Enhanced))
+VIDEO CLASH: a-flcl-ed1 moved to Ts_mynde9qo (FLCL Credits (HD))
 VIDEO CLASH: dropped a-jujutsukaisenseason2-ed1 (shared jYoK8xTybBA with a-jujutsukaisen-ed1: 「Creditless」Jujutsu Kaisen ED / Ending 1「UHD 60FPS」)
 VIDEO CLASH: dropped a-kaguyasamaloveiswarseason2-ed1 (shared wdg7VWiBjVU with a-kaguyasamaloveiswar-ed1: Kaguya sama: Love is War Ending 1 - Sentimental Crisis | Cre)
 VIDEO CLASH: dropped a-kaguyasamaloveiswarultraromantic-ed1 (shared wdg7VWiBjVU with a-kaguyasamaloveiswar-ed1: Kaguya sama: Love is War Ending 1 - Sentimental Crisis | Cre)
 VIDEO CLASH: a-aplacefurtherthantheuniverse-ed1 moved to 3eqL53o1rT4 (A Place Further Than the Universe / Sora yori mo Tooi Basho Ending (ED)
+VIDEO CLASH: a-fairytail-ed1 moved to CJx0dvp2kuQ (Fairy Tail OVA Ending 1)
+VIDEO CLASH: a-bananafish-ed1 moved to XET43yDc6-o (【手描き】BANANA FISH Ending 1 / Prayer X)
 VIDEO CLASH: a-naruto-op6 moved to RuAgB_uPrMs (Naruto - Opening 6 (v3) (HD - 60 fps))
 VIDEO CLASH: a-naruto-op8 moved to Lh2CfA2p4xw (Naruto Opening 8 (4K 60FPS Creditless))
 VIDEO CLASH: a-bleachthousandyearbloodwar-op3 moved to ECWciPlUt0s (Part 3 OPENING | Without any words by SIX LOUNGE | BLEACH: Thousand Ye)
