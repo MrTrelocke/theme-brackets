@@ -1,4 +1,4 @@
-BEST PART: 482 Apple previews, 0 most-replayed starts, 1576 from 0:00 (of 2058); 1404 songs still to check; 37 Apple calls this run
+BEST PART: Apple previews switched off (spec.APPLE_PREVIEWS = False)
 
 CATEGORIES
 anime-everything: 562
