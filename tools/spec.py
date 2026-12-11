@@ -1654,3 +1654,18 @@ ANIME_EDS = ANIME_EDS.rstrip() + "\n" + _anime_lines(_c2.ANIME_EDS_MORE) + "\n"
 YT.update(_c2.YT2)
 _big = [c for c in _c2.CATS2 if c[2] == "Big brackets"]
 CATEGORIES = _big + CATEGORIES + [c for c in _c2.CATS2 if c[2] != "Big brackets"]
+
+# fold relevant batch-2 songs into the older brackets
+_DISNEY_PIXAR = {"Toy Story", "Toy Story 2", "Toy Story 3", "Cars", "Monsters, Inc.", "Up", "Coco", "Ratatouille", "Inside Out",
+                 "The Incredibles", "Finding Nemo", "WALL-E", "Brave", "Luca", "Turning Red", "Elemental", "Encanto", "Moana", "Frozen II",
+                 "Tangled", "Zootopia", "Wish", "Big Hero 6", "Wreck-It Ralph", "Bolt", "Lilo & Stitch", "Treasure Planet",
+                 "Atlantis: The Lost Empire", "The Emperor's New Groove"}
+_TV_SITCOMS = {"Hannah Montana", "Big Time Rush", "Victorious", "Zoey 101", "Even Stevens", "Lizzie McGuire", "Sonny with a Chance",
+               "Phil of the Future", "The Suite Life on Deck", "Wizards of Waverly Place", "Good Luck Charlie", "iCarly", "Drake & Josh",
+               "Kenan & Kel", "Boy Meets World", "Sabrina the Teenage Witch", "Saved by the Bell", "Full House", "Family Matters",
+               "Step by Step", "Sister, Sister", "Smart Guy", "The Wonder Years", "Malcolm in the Middle", "Everybody Hates Chris",
+               "Unfabulous", "Ned's Declassified School Survival Guide", "The Amanda Show", "All That", "Gilligan's Island",
+               "The Addams Family", "The Munsters", "The Beverly Hillbillies", "Green Acres", "Gilmore Girls"}
+_PLUS = {"disneysongs": [("pixar", sorted(_DISNEY_PIXAR))], "vgthemes": [("gamesmore", None)],
+         "movies": [("moviesongs", None)], "sitcom": [("tvthemes", sorted(_TV_SITCOMS))]}
+CATEGORIES = [(c[0], c[1], c[2], c[3], {**c[4], "plus": _PLUS[c[0]]}) if c[0] in _PLUS else c for c in CATEGORIES]

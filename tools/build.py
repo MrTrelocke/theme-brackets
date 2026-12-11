@@ -396,8 +396,10 @@ def main():
                     if i["id"] not in seen:
                         seen.add(i["id"]); items.append(i)
         else:
-            items = yt_cats.get(cid, [])
+            items = list(yt_cats.get(cid, []))
             name = spec.YT[cid][0]
+            for other, only in p.get("plus", []):
+                items += [i for i in yt_cats.get(other, []) if only is None or i["media"] in only]
         # de-dupe by id
         seen, seenv, uniq = set(), set(), []
         for i in items:
