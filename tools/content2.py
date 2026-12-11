@@ -168,7 +168,7 @@ Valvrave the Liberator|OP1|m|2013
 SSSS.Gridman|OP1|m|2018
 Fafner in the Azure|OP1|m|2004
 Genesis of Aquarion|OP1|m|2005
-Macross Delta|OP1|m|2016|Macross Delta opening Ikenai Borderline Walkure
+Macross Delta|OP1|m|2016|Macross Delta OP Ikenai Borderline Walkure creditless
 Macross 7|OP1|m|1994
 Lupin the Third Part II|OP1||1977
 Galaxy Express 999|OP1||1978
@@ -237,7 +237,7 @@ Blue Lock|ED1|p|2022
 Megalobox|ED1|p|2018
 Assassination Classroom|ED1|s|2015
 Ouran High School Host Club|ED1|r|2006
-Fairy Tail|ED1|s|2009|Fairy Tail ending 1 Kanpeki Gu no Ne
+Fairy Tail|ED1|s|2009|Fairy Tail ED 1 Kanpeki Gu no Ne Watanabe Mayu
 Soul Eater|ED1|s|2008
 Blue Exorcist|ED1|s|2011
 D.Gray-man|ED1|s|2006
@@ -446,7 +446,6 @@ Bee Movie - Here Comes the Sun
 Despicable Me 2 - Happy
 Despicable Me - Prettiest Girl
 Minions - Banana Song
-Ice Age - Main Theme | Ice Age 2002 soundtrack main theme John Powell
 Rio - Real in Rio
 Happy Feet - Boogie Wonderland
 Anastasia - Journey to the Past
@@ -591,7 +590,7 @@ Dear Evan Hansen - You Will Be Found
 Hadestown - Wait for Me
 Hadestown - Way Down Hadestown
 Six - Six
-Six - Ex-Wives | Six the musical Ex-Wives
+Six - Ex-Wives | Six the musical original cast Ex-Wives
 Heathers - Candy Store
 Heathers - Seventeen
 Be More Chill - Michael in the Bathroom

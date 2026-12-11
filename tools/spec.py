@@ -301,7 +301,7 @@ Fruits Basket (2019)|Fruits Basket (2019)|ED1
 Beastars|Beastars|ED1
 Promised Neverland|Yakusoku no Neverland|ED1
 Psycho-Pass|Psycho-Pass|ED1
-Gintama|Gintama|ED1||Gintama ending 1 Fuwari Fuwari Snowkel
+Gintama|Gintama|ED1||Gintama ED 1 Fuwari Fuwari
 Made in Abyss|Made in Abyss|ED1
 """
 
