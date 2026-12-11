@@ -9,6 +9,12 @@
 "apple:anime|99.9 by Mob Choir|Mob Psycho 100 II": false,
 "apple:anime|AI Upscaled|Hellsing": false,
 "apple:anime|AI Upscaled|Hellsing Ultimate": false,
+"apple:anime|AKARI|Jujutsu Kaisen Season 2": {
+"a": "Soushi Sakiyama",
+"c": "Akari - EP",
+"t": "Akari",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/12/b6/9612b695-297d-0297-144f-bee0ba802b9c/mzaf_12450084874172922637.plus.aac.p.m4a"
+},
 "apple:anime|ALIVE|Lycoris Recoil": {
 "a": "ClariS",
 "c": "ALIVE - EP",
@@ -40,6 +46,7 @@
 "apple:anime|BITE|Megalobox": false,
 "apple:anime|Baku|Boruto: Naruto Next Generations": false,
 "apple:anime|Ballroom e Youkoso|Welcome to the Ballroom": false,
+"apple:anime|Battlefield Prologue|Macross Delta": false,
 "apple:anime|Believe|One Piece": {
 "a": "Folder 5",
 "c": "HYPER GROOVE 1",
@@ -188,6 +195,7 @@
 "apple:anime|L.L.L|Overlord": false,
 "apple:anime|Le zoo|Beastars": false,
 "apple:anime|Lets Step Stepmania|D.Gray-man": false,
+"apple:anime|Logos naki world By Yasushi Ishii|Hellsing": false,
 "apple:anime|Lonely Go!|Boruto: Naruto Next Generations": false,
 "apple:anime|Love Dramatic|Kaguya-sama: Love Is War": false,
 "apple:anime|Lyrics|Anohana": false,
@@ -219,6 +227,7 @@
 "apple:anime|Mobile Suit Gundam W|Mobile Suit Gundam Wing": false,
 "apple:anime|Monster without a name|Psycho-Pass": false,
 "apple:anime|Mune ga Doki Doki|Detective Conan": false,
+"apple:anime|Munou by österreich|Tokyo Ghoul √A": false,
 "apple:anime|Mushoku Tensei: Jobless Reincarnation|Mushoku Tensei Part 2": false,
 "apple:anime|My Ordinary Life|Nichijou": false,
 "apple:anime|Naoki Urasawa's|Monster": false,
@@ -340,6 +349,7 @@
 "apple:anime|The Girls Are Alright|A Place Further Than the Universe": false,
 "apple:anime|The Labyrinth of  c|Magi": false,
 "apple:anime|The Maxim|Parasyte": false,
+"apple:anime|The Pillows|FLCL": false,
 "apple:anime|The Promised Neverland|Touch": false,
 "apple:anime|Theme and Credits|Voltes V": false,
 "apple:anime|Theme|Cowboy Bebop": false,
@@ -396,6 +406,7 @@
 "apple:anime|[  FLA|Fullmetal Alchemist: Brotherhood": false,
 "apple:anime|best quality on YouTube|Dragon Ball GT": false,
 "apple:anime|chAngE by miwa|Bleach": false,
+"apple:anime|encerramento 1|Fairy Tail": false,
 "apple:anime|found&lost|Banana Fish": {
 "a": "Survive Said The Prophet",
 "c": "Found & Lost - Single",
@@ -403,6 +414,7 @@
 "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/d4/1e/e5d41edb-a280-faa6-92b7-8eadbf8f143a/mzaf_7486794528719706533.plus.aac.p.m4a"
 },
 "apple:anime|memories|One Piece": false,
+"apple:anime|mp4|Touch": false,
 "apple:anime|no Uta|Doraemon": false,
 "apple:anime|of   \" Kimiyo Kedakakuare|Mobile Suit Gundam: The Witch from Mercury": false,
 "apple:anime|slash|Mobile Suit Gundam: The Witch from Mercury": false,
@@ -1027,6 +1039,12 @@
 "c": "Descendants (Original TV Movie Soundtrack)",
 "t": "Evil Like Me",
 "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/a5/c3/6da5c365-24f5-bd99-535b-3e2503c951bf/mzaf_3336336886146357350.plus.aac.p.m4a"
+},
+"apple:song|Ex-Wives|Six": {
+"a": "SIX",
+"c": "SIX: LIVE ON OPENING NIGHT (Original Broadway Cast Recording)",
+"t": "Ex-Wives",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/db/7f/04db7f72-19f1-337d-0c42-4278b6306123/mzaf_6079370568852848882.plus.aac.p.m4a"
 },
 "apple:song|Eye of the Tiger|Rocky III": {
 "a": "Survivor",
@@ -7372,6 +7390,220 @@
 "applesr:AI Upscaled": [],
 "applesr:AI Upscaled Hellsing": [],
 "applesr:AI Upscaled Hellsing Ultimate": [],
+"applesr:AKARI": [
+{
+"artistName": "Soushi Sakiyama",
+"collectionName": "Akari - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/12/b6/9612b695-297d-0297-144f-bee0ba802b9c/mzaf_12450084874172922637.plus.aac.p.m4a",
+"trackName": "Akari",
+"wrapperType": "track"
+},
+{
+"artistName": "Binou SZ",
+"collectionName": "Akari (Jujutsu Kaisen Season 2 Ending ) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/96/cd/6b/96cd6b44-42f5-2f17-26d9-25742659f4f7/mzaf_4301288848297581221.plus.aac.p.m4a",
+"trackName": "Akari (Jujutsu Kaisen Season 2 Ending )",
+"wrapperType": "track"
+},
+{
+"artistName": "Soushi Sakiyama",
+"collectionName": "i FURERU SAD UFO",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/c5/cf/32c5cfcc-64af-71da-1924-cf747775d2b2/mzaf_18176355920962807543.plus.aac.p.m4a",
+"trackName": "Akari",
+"wrapperType": "track"
+},
+{
+"artistName": "Soushi Sakiyama",
+"collectionName": "Akari - From THE FIRST TAKE - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fa/e9/33/fae9331f-86f9-2836-1b6a-b6650cb42aff/mzaf_12679813531212273664.plus.aac.p.m4a",
+"trackName": "Akari - From THE FIRST TAKE",
+"wrapperType": "track"
+},
+{
+"artistName": "Kuraiinu",
+"collectionName": "Akari (From \"Jujutsu Kaisen) Tv - Size - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1c/d4/43/1cd44388-247a-2b25-9d17-94f87fa459d1/mzaf_14010094335616777282.plus.aac.p.m4a",
+"trackName": "Akari (From \"Jujutsu Kaisen) Tv - Size",
+"wrapperType": "track"
+},
+{
+"artistName": "Dima Lancaster",
+"collectionName": "Akari (From \"Jujutsu Kaisen\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c6/42/1b/c6421ba8-8799-3808-31c0-e965aee9acc8/mzaf_7073828003014995933.plus.aac.p.m4a",
+"trackName": "Akari (From \"Jujutsu Kaisen\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Summoning Beatz & j.dotx",
+"collectionName": "Akari (Jujutsu Kaisen Lofi) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/df/ad/4bdfad32-8fd6-12b6-334b-36c000704a8f/mzaf_3701138221233822569.plus.aac.p.m4a",
+"trackName": "Akari (Jujutsu Kaisen Lofi)",
+"wrapperType": "track"
+},
+{
+"artistName": "LMR City Pop, Adya Nadira & Mëi",
+"collectionName": "Akari - Jujutsu Kaisen (City Pop Version) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b7/41/7c/b7417c39-223e-4c99-d5a9-e26accb01f28/mzaf_16108096572793840914.plus.aac.p.m4a",
+"trackName": "Akari - Jujutsu Kaisen (City Pop Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "Music Lah",
+"collectionName": "Jujutsu Kaisen Season 2: Op & Ed - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a2/8b/c3/a28bc3b5-10f0-0d6f-6903-93a51a3acf6f/mzaf_8592356359401000465.plus.aac.p.m4a",
+"trackName": "Akari (From Jujutsu Kaisen)",
+"wrapperType": "track"
+},
+{
+"artistName": "MONKEY MAJIK",
+"collectionName": "Time",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/42/0b/09420b34-f99c-7494-be30-9810803b6876/mzaf_2169883571241912624.plus.aac.p.m4a",
+"trackName": "Akari",
+"wrapperType": "track"
+},
+{
+"artistName": "Nogymx, SENZO & KiRiKo",
+"collectionName": "Akari - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/10/b8/b8/10b8b8ad-ebe9-5b9d-22ef-f2c937ec368f/mzaf_8447950595534904541.plus.aac.p.m4a",
+"trackName": "Akari",
+"wrapperType": "track"
+},
+{
+"artistName": "Akané",
+"collectionName": "Akari - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a9/dd/d8/a9ddd88f-486e-41f0-e548-c2fb2f2b0655/mzaf_17652710331125544920.plus.aac.p.m4a",
+"trackName": "Akari",
+"wrapperType": "track"
+},
+{
+"artistName": "invention_ & Kyomi",
+"collectionName": "Akari - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2f/f9/11/2ff91100-5171-ade6-ecce-54859475d90c/mzaf_11295344584731826725.plus.aac.p.m4a",
+"trackName": "Akari",
+"wrapperType": "track"
+},
+{
+"artistName": "純白p",
+"collectionName": "Voez (Original Soundtrack), Vol.2",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/ed/22/8fed22d0-8747-8b26-9218-ebf5d971e71c/mzaf_10142842295217607235.plus.aac.p.m4a",
+"trackName": "Akari",
+"wrapperType": "track"
+},
+{
+"artistName": "AOKI,hayato & haruka nakamura",
+"collectionName": "Folklore",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1a/ad/44/1aad4489-1a71-83af-c32a-321752d4d0a3/mzaf_3687608122985443672.plus.aac.p.m4a",
+"trackName": "akari",
+"wrapperType": "track"
+}
+],
+"applesr:AKARI Jujutsu Kaisen Season 2": [
+{
+"artistName": "Binou SZ",
+"collectionName": "Akari (Jujutsu Kaisen Season 2 Ending ) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/96/cd/6b/96cd6b44-42f5-2f17-26d9-25742659f4f7/mzaf_4301288848297581221.plus.aac.p.m4a",
+"trackName": "Akari (Jujutsu Kaisen Season 2 Ending )",
+"wrapperType": "track"
+},
+{
+"artistName": "Music Lah",
+"collectionName": "Jujutsu Kaisen Season 2: Op & Ed - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a2/8b/c3/a28bc3b5-10f0-0d6f-6903-93a51a3acf6f/mzaf_8592356359401000465.plus.aac.p.m4a",
+"trackName": "Akari (From Jujutsu Kaisen)",
+"wrapperType": "track"
+},
+{
+"artistName": "Jonatan King",
+"collectionName": "Akari (Jujutsu Kaisen Season 2) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/a1/72/0fa17278-560f-4a88-6314-d576f0eb36fa/mzaf_4191609749920332616.plus.aac.p.m4a",
+"trackName": "Akari (Jujutsu Kaisen Season 2)",
+"wrapperType": "track"
+},
+{
+"artistName": "Music Lah",
+"collectionName": "Jujutsu Kaisen Season 2: Op & Ed - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e5/56/aa/e556aa27-5783-2741-c3fc-0c5095894817/mzaf_17760270756039028121.plus.aac.p.m4a",
+"trackName": "Akari (From Jujutsu Kaisen) [Piano Only]",
+"wrapperType": "track"
+},
+{
+"artistName": "Dimension Anime",
+"collectionName": "Jujutsu Kaisen Season 2 (Opening  Ao no sumika) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/f3/c5/a7f3c5ae-f044-7a14-cc84-3d479ac3a7d0/mzaf_15871817659203992377.plus.aac.p.m4a",
+"trackName": "Jujutsu Kaisen Season 2 (Opening  Ao no sumika)",
+"wrapperType": "track"
+},
+{
+"artistName": "Dimension Anime",
+"collectionName": "Jujutsu Kaisen Season 2 (Opening 2  SPECIALZ) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/05/9a/de/059ade61-a907-646c-373b-ba5470bf2023/mzaf_5248659196392386448.plus.aac.p.m4a",
+"trackName": "Jujutsu Kaisen Season 2 (Opening 2  SPECIALZ)",
+"wrapperType": "track"
+},
+{
+"artistName": "LMR City Pop, Adya Nadira & Mëi",
+"collectionName": "Akari - Jujutsu Kaisen (City Pop Version) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b7/41/7c/b7417c39-223e-4c99-d5a9-e26accb01f28/mzaf_16108096572793840914.plus.aac.p.m4a",
+"trackName": "Akari - Jujutsu Kaisen (City Pop Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "Summoning Beatz & j.dotx",
+"collectionName": "Akari (Jujutsu Kaisen Lofi) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/df/ad/4bdfad32-8fd6-12b6-334b-36c000704a8f/mzaf_3701138221233822569.plus.aac.p.m4a",
+"trackName": "Akari (Jujutsu Kaisen Lofi)",
+"wrapperType": "track"
+},
+{
+"artistName": "Musicality",
+"collectionName": "Jujutsu Kaisen - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/7f/27/7a7f271c-020f-314b-fc91-a784f83b7343/mzaf_17623059975700884965.plus.aac.p.m4a",
+"trackName": "Jujutsu Kaisen",
+"wrapperType": "track"
+},
+{
+"artistName": "Shibuya Nasu",
+"collectionName": "Jujutsu Kaisen - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/21/98/0d2198f3-b315-b4df-bf3d-af33aceb0796/mzaf_1500070858570212246.plus.aac.p.m4a",
+"trackName": "Jujutsu Kaisen",
+"wrapperType": "track"
+},
+{
+"artistName": "Hiroaki Tsutsumi & Arisa Okehazama",
+"collectionName": "Jujutsu Kaisen (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/98/43/35984320-86ec-4a75-065f-20ffe8e3f841/mzaf_10520542753326079480.plus.aac.p.m4a",
+"trackName": "Jujutsu Kaisen",
+"wrapperType": "track"
+},
+{
+"artistName": "Mask Music",
+"collectionName": "Jujutsu Kaisen Epic & Emotional Music - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/41/7e/20/417e2054-5bb1-e564-b586-dc6815f665f0/mzaf_9341146302740401985.plus.aac.p.m4a",
+"trackName": "Jujutsu Kaisen (Megumi Domain Expansion)",
+"wrapperType": "track"
+},
+{
+"artistName": "Igyman Desu",
+"collectionName": "Jujutsu Kaisen - Opening 4 - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/66/b8/cc/66b8cc11-29f1-f7bf-182c-b9a85741dfa1/mzaf_9764598921739137260.plus.aac.p.m4a",
+"trackName": "Jujutsu Kaisen - Opening 4",
+"wrapperType": "track"
+},
+{
+"artistName": "Dima Lancaster",
+"collectionName": "Akari (From \"Jujutsu Kaisen\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c6/42/1b/c6421ba8-8799-3808-31c0-e965aee9acc8/mzaf_7073828003014995933.plus.aac.p.m4a",
+"trackName": "Akari (From \"Jujutsu Kaisen\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Kuraiinu",
+"collectionName": "Akari (From \"Jujutsu Kaisen) Tv - Size - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1c/d4/43/1cd44388-247a-2b25-9d17-94f87fa459d1/mzaf_14010094335616777282.plus.aac.p.m4a",
+"trackName": "Akari (From \"Jujutsu Kaisen) Tv - Size",
+"wrapperType": "track"
+}
+],
 "applesr:ALF: The Animated Series theme": [
 {
 "artistName": "Ziv Zaifman, Hugh Jackman & Michelle Williams",
@@ -22077,6 +22309,114 @@
 "wrapperType": "track"
 }
 ],
+"applesr:Battlefield Prologue": [
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/c0/93/ebc0938e-d840-dcdd-d9f3-e2901dfc578d/mzaf_12296866115943845082.plus.aac.p.m4a",
+"trackName": "Battlefield One",
+"wrapperType": "track"
+},
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/96/03/569603dd-649c-19f8-721c-2b6a3f22e14e/mzaf_8272929987466032918.plus.aac.p.m4a",
+"trackName": "Dawn Of A New Time",
+"wrapperType": "track"
+},
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/d8/d2/72d8d28a-ac64-e69b-c2e7-8c02d61f34e3/mzaf_2380024733456432014.plus.aac.p.m4a",
+"trackName": "Prologue \"We Push..\"",
+"wrapperType": "track"
+},
+{
+"artistName": "Dan Forden",
+"collectionName": "Mortal Kombat II (Soundtrack from the Arcade Game) [2021 Remaster]",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/01/6b/25016b3c-3949-e706-999d-76cdab9d4025/mzaf_13047913488369836029.plus.aac.p.m4a",
+"trackName": "Prologue - The Battlefield (2021 Remaster)",
+"wrapperType": "track"
+},
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/b4/9a/a9b49a12-0079-d7b1-f3ed-f9c3ce9f465b/mzaf_17981560577836670533.plus.aac.p.m4a",
+"trackName": "Hunted",
+"wrapperType": "track"
+},
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/df/89/24df8958-365a-09b5-1e98-563a495e9da4/mzaf_18116882460935902411.plus.aac.p.m4a",
+"trackName": "Libera Me",
+"wrapperType": "track"
+},
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/06/ce/4606ce08-d0b7-5dfc-8fb2-73c152163e03/mzaf_6952953443165432765.plus.aac.p.m4a",
+"trackName": "Nothing Is Written",
+"wrapperType": "track"
+},
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/30/c1/ad30c16c-61ac-6605-f728-80e9449dd709/mzaf_3964452492840588064.plus.aac.p.m4a",
+"trackName": "Metal Frenzy",
+"wrapperType": "track"
+},
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/a4/31/a5a431ac-d0e5-b218-6d8c-19283646a628/mzaf_11730736162248132154.plus.aac.p.m4a",
+"trackName": "The Ambush",
+"wrapperType": "track"
+},
+{
+"artistName": "Johan Söderqvist & Patrik Andrén",
+"collectionName": "Battlefield 1 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/fd/d3/44fdd3f3-dac2-987e-2b04-9bef45c55cca/mzaf_778120192697115823.plus.aac.p.m4a",
+"trackName": "Steel On Steel",
+"wrapperType": "track"
+},
+{
+"artistName": "Frederic Talgorn",
+"collectionName": "Robotjox (Original Motion Picture Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/6d/ee/21/6dee21b1-612f-2817-61ee-b3e5dc7340c1/mzaf_3364570298626459924.plus.aac.p.m4a",
+"trackName": "Prologue the Battlefield (From the Original Score to \"Robotjox\") [feat. Paris Philharmonic Orchestra]",
+"wrapperType": "track"
+},
+{
+"artistName": "Dean Cook",
+"collectionName": "Let That Be Your Last Battlefield",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/db/7f/cf/db7fcf6b-12c3-6064-556e-83370f7a038d/mzaf_6154752207233494793.plus.aac.p.m4a",
+"trackName": "Prologue",
+"wrapperType": "track"
+},
+{
+"artistName": "Jestamang",
+"collectionName": "Babylon's Final Hours (J.R. Mason)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/22/15/fa/2215fa33-fd00-9351-21dc-7bbad5b3ca88/mzaf_17452726331013991038.plus.aac.p.m4a",
+"trackName": "Prologue",
+"wrapperType": "track"
+},
+{
+"artistName": "Last Days of Empire",
+"collectionName": "The Veronica Project",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/58/e1/d258e184-e846-9131-d790-7f00b71c301a/mzaf_17443267033015741910.plus.aac.p.m4a",
+"trackName": "Prologue",
+"wrapperType": "track"
+},
+{
+"artistName": "They Who Mourn",
+"collectionName": "Purge the Fallen",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/5b/29/e85b2965-bbdb-bfb7-001c-7d7e62cbf35d/mzaf_15885992305872484209.plus.aac.p.m4a",
+"trackName": "Prologue - The Fall of the Seven\"",
+"wrapperType": "track"
+}
+],
+"applesr:Battlefield Prologue Macross Delta": [],
 "applesr:Battlestar Galactica (2004) theme": [
 {
 "artistName": "Stu Phillips & Royal Scottish National Orchestra",
@@ -64467,6 +64807,113 @@
 "collectionName": "By Request",
 "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/a0/16/c8a016ce-e354-880f-5ed5-8dba54524699/mzaf_14157029042653410945.plus.aac.p.m4a",
 "trackName": "Return of The Jedi: Luke & Leia Theme",
+"wrapperType": "track"
+}
+],
+"applesr:Ex-Wives Six": [
+{
+"artistName": "SIX",
+"collectionName": "Six: The Musical (Studio Cast Recording)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/b6/56/b5b6564c-c264-78e4-3b42-ce78bfbe370d/mzaf_13202216380097299523.plus.aac.p.m4a",
+"trackName": "Ex-Wives",
+"wrapperType": "track"
+},
+{
+"artistName": "SIX",
+"collectionName": "SIX: LIVE ON OPENING NIGHT (Original Broadway Cast Recording)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/db/7f/04db7f72-19f1-337d-0c42-4278b6306123/mzaf_6079370568852848882.plus.aac.p.m4a",
+"trackName": "Ex-Wives",
+"wrapperType": "track"
+},
+{
+"artistName": "SIX",
+"collectionName": "SIX: LIVE ON OPENING NIGHT (Original Broadway Cast Recording)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/ad/51/0dad510f-5fe8-721b-af5f-f4c12807cd2c/mzaf_17939901867323868223.plus.aac.p.m4a",
+"trackName": "Ex-Wives (Reprise)",
+"wrapperType": "track"
+},
+{
+"artistName": "SIX",
+"collectionName": "Six: The Musical (Sing-A-Long Edition)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/8e/17/e28e1724-8a9a-9177-0490-79b4251a4592/mzaf_16597055015488074456.plus.aac.p.m4a",
+"trackName": "Ex-Wives (Sing-A-Long)",
+"wrapperType": "track"
+},
+{
+"artistName": "SIX",
+"collectionName": "SIX: The Musical (Korean Original Cast Studio Recording)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/98/54/70985408-a221-0d11-d2fa-09dc8e79d499/mzaf_13478692308931961000.plus.aac.p.m4a",
+"trackName": "Ex-Wives (Korean Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "SIX",
+"collectionName": "Ex-Wives / SIX (feat. Clara Lanzani, Udara Zubillaga, Beatriz Santana, Liz Tatis, Arianna Galletti & Alba Egilo) [Versión en Español] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/6b/66/dd6b6680-6eaa-438f-f49d-355719cb6549/mzaf_16098560806034131586.plus.aac.p.m4a",
+"trackName": "Ex-Wives / SIX (feat. Clara Lanzani, Udara Zubillaga, Beatriz Santana, Liz Tatis, Arianna Galletti & Alba Egilo) [Versión en Español]",
+"wrapperType": "track"
+},
+{
+"artistName": "Sierra Nelson",
+"collectionName": "Ex-Wives (from \"Six\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/42/3a/45/423a4572-5f2d-14ad-2f89-04042d85c798/mzaf_16159287650702952197.plus.aac.p.m4a",
+"trackName": "Ex-Wives (from \"Six\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Ex Wives",
+"collectionName": "Ex Wives - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/a7/87/e1/a787e15a-64a6-a163-cd43-88ff54c6c055/mzaf_7645167657240062020.plus.aac.p.m4a",
+"trackName": "Burn",
+"wrapperType": "track"
+},
+{
+"artistName": "emo from 2006",
+"collectionName": "Nothing Dies",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/77/f3/7a/77f37adc-6b67-7848-b3da-f8e8059124a0/mzaf_2314390779172836890.plus.aac.p.m4a",
+"trackName": "I Am My Boyfriend and All 6 of His Ex-Wives",
+"wrapperType": "track"
+},
+{
+"artistName": "The Local Artists Project",
+"collectionName": "Ex-Wives - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/6f/a2/f56fa219-46dc-e9be-4f21-6fa8ff1480d8/mzaf_1428583757491593479.plus.aac.p.m4a",
+"trackName": "Ex-Wives",
+"wrapperType": "track"
+},
+{
+"artistName": "Helions",
+"collectionName": "Ex-Wives (Cover) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/e6/db/0de6db4a-52eb-8686-15e0-136ca60c506f/mzaf_10213454143712439872.plus.aac.p.m4a",
+"trackName": "Ex-Wives (Cover)",
+"wrapperType": "track"
+},
+{
+"artistName": "ChilledLab",
+"collectionName": "Ex-Wives (Melody Version) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/7c/cf/f37ccf3b-564b-d75a-c43f-e6b4caad2c71/mzaf_12474259497838691803.plus.aac.p.m4a",
+"trackName": "Ex-Wives (Melody Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "G Martell Elenco",
+"collectionName": "Seis (Elenco 2026)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/e8/81/5ce88162-ce38-8651-a60d-561b30357823/mzaf_11310574637098205903.plus.aac.p.m4a",
+"trackName": "Ex Wives",
+"wrapperType": "track"
+},
+{
+"artistName": "Sloppy Scales",
+"collectionName": "This Machine Mocks Fascists: The Sloppy Scales Songbook (feat. Guilherme Shakespeare)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/7c/19/617c19f7-0248-c073-0ba3-6e9dd9966465/mzaf_3088533952696341227.plus.aac.p.m4a",
+"trackName": "That's My Ex-Wife's New Sex Life (feat. Guilherme Shakespeare)",
+"wrapperType": "track"
+},
+{
+"artistName": "Cheap Girls",
+"collectionName": "God's Ex​-​Wife (Selective Rarities 2007​-​2014)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/19/a4/7f19a47c-896a-3f20-13ad-6b3a647522b1/mzaf_9420389383344443754.plus.aac.p.m4a",
+"trackName": "Gone All Summer (Acoustic)",
 "wrapperType": "track"
 }
 ],
@@ -121396,6 +121843,24 @@
 "wrapperType": "track"
 }
 ],
+"applesr:Logos naki world By Yasushi Ishii": [
+{
+"artistName": "Yasushi Ishii",
+"collectionName": "Hellsing Logos Naki World (ft. Lzzy Hale) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/ba/6a/22ba6ad5-bff4-5313-540f-789df56195de/mzaf_9479575472355560343.plus.aac.p.m4a",
+"trackName": "Hellsing Logos Naki World (ft. Lzzy Hale)",
+"wrapperType": "track"
+}
+],
+"applesr:Logos naki world By Yasushi Ishii Hellsing": [
+{
+"artistName": "Yasushi Ishii",
+"collectionName": "Hellsing Logos Naki World (ft. Lzzy Hale) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/ba/6a/22ba6ad5-bff4-5313-540f-789df56195de/mzaf_9479575472355560343.plus.aac.p.m4a",
+"trackName": "Hellsing Logos Naki World (ft. Lzzy Hale)",
+"wrapperType": "track"
+}
+],
 "applesr:Lonely Go!": [
 {
 "artistName": "Brian the Sun",
@@ -139625,6 +140090,23 @@
 "collectionName": "Tanoshii Undokai / Shikiten Odori no Ongaku",
 "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a6/bb/0f/a6bb0f9e-2240-960a-95e8-2a271f0f16b3/mzaf_4996900720446969728.plus.aac.p.m4a",
 "trackName": "Mune ga Doki Doki Meitantei Conan Yori",
+"wrapperType": "track"
+}
+],
+"applesr:Munou by österreich": [],
+"applesr:Munou by österreich Tokyo Ghoul √A": [
+{
+"artistName": "Mattxaj",
+"collectionName": "Munou (From \"Tokyo Ghoul √a\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/55/2f/ac552fc5-aafa-d325-f69a-a9f596f36691/mzaf_62717626996748343.plus.aac.p.m4a",
+"trackName": "Munou (From \"Tokyo Ghoul √a\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Fernando Ruz",
+"collectionName": "Anime Guitar Songs",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/da/cc/93/dacc9342-696f-00da-2bf7-fdafb5a1b76c/mzaf_3395581682056570631.plus.aac.p.m4a",
+"trackName": "Munou (From \"Tokyo Ghoul √a\")",
 "wrapperType": "track"
 }
 ],
@@ -218163,6 +218645,220 @@
 "wrapperType": "track"
 }
 ],
+"applesr:The Pillows": [
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/e3/0c/cae30c6b-7fd0-8c73-e639-26b42b4e98fe/mzaf_2549763283553386998.plus.aac.p.m4a",
+"trackName": "LAST DINOSAUR",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/e4/d8/f1e4d8d9-e765-213f-8617-977be3667b77/mzaf_15799087742758354640.plus.aac.p.m4a",
+"trackName": "Thank you, my twilight",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/57/ea/d257ea64-c6a4-eadf-a571-417575ec3f6e/mzaf_13086613575312159534.plus.aac.p.m4a",
+"trackName": "Ride On Shooting Star",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/8d/0b/c58d0b6c-f5d8-0450-a4a1-8c1e65855f8b/mzaf_11211826582592603922.plus.aac.p.m4a",
+"trackName": "Bran-New Love Song",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/cd/b1/eecdb1e0-641f-8d61-1536-fe330db2e8d5/mzaf_9229016299678723447.plus.aac.p.m4a",
+"trackName": "LITTLE BUSTERS",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 3 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/94/66/06946684-fd1a-2921-4d6a-45e843c5f861/mzaf_12712671594826157071.plus.aac.p.m4a",
+"trackName": "I THINK I CAN",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/13/a5/6213a58b-5e26-7d97-9f34-019b633f655d/mzaf_8223997950861755994.plus.aac.p.m4a",
+"trackName": "I think I can",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 3 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/f7/ca/e3f7caa1-a854-8420-3c40-3a71290d3f1a/mzaf_12558062583744710174.plus.aac.p.m4a",
+"trackName": "RIDE ON SHOOTING STAR",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/51/90/c15190c6-b39e-1e26-b841-5ab76d9c0d2d/mzaf_1243825925153810360.plus.aac.p.m4a",
+"trackName": "Beautiful Morning With You",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/0b/e2/4c0be244-4eab-b811-512e-df66faccbec3/mzaf_7582407553985886775.plus.aac.p.m4a",
+"trackName": "One Life",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/f5/d4/4df5d46c-2ae8-421c-30ed-1bc5c4e9f799/mzaf_14933286109712107902.plus.aac.p.m4a",
+"trackName": "Carnival",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/ec/f5/04ecf50b-2c2c-eeaa-1de5-b02fd48a8861/mzaf_6170960271311479936.plus.aac.p.m4a",
+"trackName": "Star overhead",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/80/72/058072dd-92f6-57c5-cfa7-a9b6602e3a2f/mzaf_11778498745691797773.plus.aac.p.m4a",
+"trackName": "Spiky Seeds",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/80/0d/ab800d3c-bc32-bf94-67b4-dd362455c7ab/mzaf_14335400429342063305.plus.aac.p.m4a",
+"trackName": "サード アイ",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/92/1e/0c921e76-08df-25b9-6601-dfb90a066333/mzaf_7030691089119165236.plus.aac.p.m4a",
+"trackName": "白い夏と緑の自転車 赤い髪と黒いギター",
+"wrapperType": "track"
+}
+],
+"applesr:The Pillows FLCL": [
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/e3/0c/cae30c6b-7fd0-8c73-e639-26b42b4e98fe/mzaf_2549763283553386998.plus.aac.p.m4a",
+"trackName": "LAST DINOSAUR",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/e4/d8/f1e4d8d9-e765-213f-8617-977be3667b77/mzaf_15799087742758354640.plus.aac.p.m4a",
+"trackName": "Thank you, my twilight",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/8d/0b/c58d0b6c-f5d8-0450-a4a1-8c1e65855f8b/mzaf_11211826582592603922.plus.aac.p.m4a",
+"trackName": "Bran-New Love Song",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/57/ea/d257ea64-c6a4-eadf-a571-417575ec3f6e/mzaf_13086613575312159534.plus.aac.p.m4a",
+"trackName": "Ride On Shooting Star",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/cd/b1/eecdb1e0-641f-8d61-1536-fe330db2e8d5/mzaf_9229016299678723447.plus.aac.p.m4a",
+"trackName": "LITTLE BUSTERS",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Progressive / Alternative (Music from the Series)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/49/0f/b5490f06-afcd-2d82-7348-f0193ba306f4/mzaf_17777648122347850358.plus.aac.p.m4a",
+"trackName": "Thank You, My Twilight (Fool on Cool Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 3 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/94/66/06946684-fd1a-2921-4d6a-45e843c5f861/mzaf_12712671594826157071.plus.aac.p.m4a",
+"trackName": "I THINK I CAN",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FooL on CooL generation (劇場版「フリクリ オルタナ/プログレ」)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/13/a5/6213a58b-5e26-7d97-9f34-019b633f655d/mzaf_8223997950861755994.plus.aac.p.m4a",
+"trackName": "I think I can",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Progressive / Alternative (Music from the Series)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/4f/24/664f2407-9275-5587-3420-40d42af042bd/mzaf_6384762969707059073.plus.aac.p.m4a",
+"trackName": "Star Overhead",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/0b/e2/4c0be244-4eab-b811-512e-df66faccbec3/mzaf_7582407553985886775.plus.aac.p.m4a",
+"trackName": "One Life",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Progressive / Alternative (Music from the Series)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/3c/89/ad3c894d-eca1-a1d3-b5e6-6c0f25ef2f3a/mzaf_9850234611107586287.plus.aac.p.m4a",
+"trackName": "White Summer and Green Bicycle, Red Hair with Black Guitar (Fool on Cool Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 3 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/e2/6b/f8e26bb7-71d9-00c2-7861-c7da7037d986/mzaf_12756889894180523936.plus.aac.p.m4a",
+"trackName": "LITTLE BUSTERS",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 3 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/f7/ca/e3f7caa1-a854-8420-3c40-3a71290d3f1a/mzaf_12558062583744710174.plus.aac.p.m4a",
+"trackName": "RIDE ON SHOOTING STAR",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/f5/d4/4df5d46c-2ae8-421c-30ed-1bc5c4e9f799/mzaf_14933286109712107902.plus.aac.p.m4a",
+"trackName": "Carnival",
+"wrapperType": "track"
+},
+{
+"artistName": "the pillows",
+"collectionName": "FLCL Season 1 Vol. 1 (Original Television Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/51/90/c15190c6-b39e-1e26-b841-5ab76d9c0d2d/mzaf_1243825925153810360.plus.aac.p.m4a",
+"trackName": "Beautiful Morning With You",
+"wrapperType": "track"
+}
+],
 "applesr:The Pink Panther": [
 {
 "artistName": "Henry Mancini",
@@ -255483,6 +256179,114 @@
 "wrapperType": "track"
 }
 ],
+"applesr:encerramento 1": [
+{
+"artistName": "OpenEye Dash",
+"collectionName": "Quest Paralela, Vol. 1 (Trilha Sonora Original)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5e/48/325e4865-58ee-7123-adf5-4b5f7545a9b6/mzaf_14676727951276609171.plus.aac.p.m4a",
+"trackName": "Quest Paralela Encerramento 1",
+"wrapperType": "track"
+},
+{
+"artistName": "A Turma do Cocoricó",
+"collectionName": "Có - Có - Coral, Vol. 1 (feat. Hélio Ziskind)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/3d/66/dd3d6693-abb1-894a-7747-985da5279966/mzaf_3597321181532963223.plus.aac.p.m4a",
+"trackName": "Encerramento (feat. Hélio Ziskind)",
+"wrapperType": "track"
+},
+{
+"artistName": "Vale Do Amanhecer",
+"collectionName": "Hinos Mântricos, Vol. 1 (feat. Tia Neiva *)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/1c/1d/571c1d93-b88e-3bd9-5809-900c3115c050/mzaf_4164438287205043353.plus.aac.p.m4a",
+"trackName": "Hino do Encerramento (feat. Tia Neiva)",
+"wrapperType": "track"
+},
+{
+"artistName": "Charlotte Liddell",
+"collectionName": "You and Idol precure Ending 1 Dublada em português I Encerramento - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/c6/43/05c643ff-1b0f-52ff-9ed7-c3014f9e4b5a/mzaf_869443317812383515.plus.aac.p.m4a",
+"trackName": "You and Idol precure Ending 1 Dublada em português I Encerramento",
+"wrapperType": "track"
+},
+{
+"artistName": "Os Mateadores",
+"collectionName": "Ao Vivo, Vol. 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/8f/bb/498fbb8c-09fa-6df2-f25e-92b05ffdf4a0/mzaf_7140998701703286692.plus.aac.p.m4a",
+"trackName": "Encerramento (Ao Vivo)",
+"wrapperType": "track"
+},
+{
+"artistName": "Forró na Pegada",
+"collectionName": "F.N.P 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f9/1d/ec/f91dec38-cd5e-ff0d-0522-b1a1a750a480/mzaf_8833472708427136027.plus.aac.p.m4a",
+"trackName": "Encerramento (Ao Vivo)",
+"wrapperType": "track"
+},
+{
+"artistName": "GRUPO IMPACTO CINCO",
+"collectionName": "AO VIVO NA COHABINAL - 1996 - PARTE 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/a2/5b/f9a25b53-4ea6-b6f3-f221-0ae4f01f15ea/mzaf_99567958935761601.plus.aac.p.m4a",
+"trackName": "Encerramento - GRUPO IMPACTO CINCO",
+"wrapperType": "track"
+},
+{
+"artistName": "Pastor Hernane Santos",
+"collectionName": "Escola da Graça - Aula 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b9/3b/49/b93b497e-26b8-429e-96ae-cdb31a51ccde/mzaf_13929023692201427607.plus.aac.p.m4a",
+"trackName": "Encerramento",
+"wrapperType": "track"
+},
+{
+"artistName": "Forró na Pegada",
+"collectionName": "F.N.P 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/27/f4/4e/27f44ec4-0f9d-4a8a-aa20-f613b9c66cd0/mzaf_2589184742727194688.plus.aac.p.m4a",
+"trackName": "Encerramento",
+"wrapperType": "track"
+},
+{
+"artistName": "Henrique Xapanã",
+"collectionName": "Cruzeiro das Almas Vol. 1 - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/9d/f5/0a9df5a4-874a-a522-ceea-d5d176582938/mzaf_13503528130276680870.plus.aac.p.m4a",
+"trackName": "Encerramento",
+"wrapperType": "track"
+},
+{
+"artistName": "Turma Ouça e Aprenda",
+"collectionName": "Ouça e Aprenda, Vol. 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/de/13/16de139b-b920-0e66-88ad-27b49e12ea41/mzaf_11192902502627438990.plus.aac.p.m4a",
+"trackName": "Encerramento (Tema de \"Ouça e Aprenda\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Pastora Helena Raquel",
+"collectionName": "O Gadareno 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/9e/75/609e7552-2b3a-3581-ddca-cb8febb5b609/mzaf_3720838098261008445.plus.aac.p.m4a",
+"trackName": "Encerramento",
+"wrapperType": "track"
+},
+{
+"artistName": "Pastora Helena Raquel",
+"collectionName": "O Senhor é o Meu Pastor 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/87/65/0c/87650cd5-405c-b8a9-677e-34a9c8b69f90/mzaf_3221357401181047402.plus.aac.p.m4a",
+"trackName": "Encerramento",
+"wrapperType": "track"
+},
+{
+"artistName": "Pastora Helena Raquel",
+"collectionName": "Você Vai Chegar do Outro Lado 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c5/c1/2f/c5c12f00-9f7f-b28a-f4b6-adf36a406cec/mzaf_18055100825976887329.plus.aac.p.m4a",
+"trackName": "Encerramento",
+"wrapperType": "track"
+},
+{
+"artistName": "Charlotte Liddell",
+"collectionName": "Hirogaru Sky precure Ending 1 Dublado em português I Encerramento - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/01/23/6101231a-7f87-81ea-831a-c83b01e41496/mzaf_4060695037291122688.plus.aac.p.m4a",
+"trackName": "Hirogaru Sky precure Ending 1 Dublado em português I Encerramento",
+"wrapperType": "track"
+}
+],
+"applesr:encerramento 1 Fairy Tail": [],
 "applesr:found&lost Banana Fish": [
 {
 "artistName": "Lullaby Lemon",
@@ -256015,6 +256819,220 @@
 "collectionName": "One Piece - Epic Battle Theme - Fierce Attack - Single",
 "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ed/17/94/ed179495-5340-68cb-9f5a-cc56abf1dc0f/mzaf_5198312979819011139.plus.aac.p.m4a",
 "trackName": "One Piece - Epic Battle Theme - Fierce Attack",
+"wrapperType": "track"
+}
+],
+"applesr:mp4": [
+{
+"artistName": "MP4",
+"collectionName": "Best Of Ultra Mix 2001",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5d/1e/18/5d1e184d-4c52-3dd7-e9bc-b7732c95a778/mzaf_5935929274713977201.plus.aac.p.m4a",
+"trackName": "Lao Dou Mi Suo Qie  (Fookhead Kay Mix) (Papa No K! (Fookhead Kay Mix))",
+"wrapperType": "track"
+},
+{
+"artistName": "DJ MP4",
+"collectionName": "New Beat",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/06/6f/a9066f8c-90d0-7cfe-081d-4fb3b1e41485/mzaf_8536358885697431871.plus.aac.p.m4a",
+"trackName": "Mp4",
+"wrapperType": "track"
+},
+{
+"artistName": "DJ MP4",
+"collectionName": "Dj Mp4 New Beat",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/2c/b0/22/2cb022e6-92a6-ca92-f838-4c60175cb882/mzaf_2836717865740762015.plus.aac.p.m4a",
+"trackName": "Mp4",
+"wrapperType": "track"
+},
+{
+"artistName": "DJ MP4",
+"collectionName": "Mp4 Dj's",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/0f/1f/900f1feb-9240-28bd-c30a-eb8107bcc3d8/mzaf_8420429198861076117.plus.aac.p.m4a",
+"trackName": "Mp 4",
+"wrapperType": "track"
+},
+{
+"artistName": "MP4",
+"collectionName": "Best Of Ultra Mix 2002",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/e8/20/6de820c4-ea4c-1088-efeb-ab3e86263e1d/mzaf_6600746563134397436.plus.aac.p.m4a",
+"trackName": "Da Gong Zai Xin Sheng (Worker'S Voice)",
+"wrapperType": "track"
+},
+{
+"artistName": "MP4",
+"collectionName": "Best Of Ultra Mix 2002",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/55/c8/4055c87d-ea29-c8eb-1121-f4db17bf4965/mzaf_11229719359681843216.plus.aac.p.m4a",
+"trackName": "Yu Le Ling Ling Gou  (Liquid Moonstone Disco Remix) (Entertainment 009 (Liquid Moonstone Disco Remix))",
+"wrapperType": "track"
+},
+{
+"artistName": "DJ MP4",
+"collectionName": "MP4 DJ's",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/a3/6e/e7a36e58-4518-c290-9972-b6f6e219a8bc/mzaf_14683901251249923414.plus.aac.p.m4a",
+"trackName": "MP4",
+"wrapperType": "track"
+},
+{
+"artistName": "POOLS",
+"collectionName": "Mp4 - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/52/f6/3c52f603-6999-2c6e-f2a0-6771acad2768/mzaf_41624153305964230.plus.aac.p.m4a",
+"trackName": "Mp4",
+"wrapperType": "track"
+},
+{
+"artistName": "Ecchi.mp4 & dj gummy bear",
+"collectionName": "Jamie (Do you still love me?) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/b7/1d/ceb71dce-d8a7-a84f-4492-37db367c41e3/mzaf_14549363547388107696.plus.aac.p.m4a",
+"trackName": "Jamie (Do you still love me?)",
+"wrapperType": "track"
+},
+{
+"artistName": "Ecchi.mp4",
+"collectionName": "Rather Be In Oakland (feat. Karri) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/01/c2/cf01c2cf-079d-3a28-b9d4-3ada9c3aac04/mzaf_15028775020179165689.plus.aac.p.m4a",
+"trackName": "Rather Be In Oakland (feat. Karri)",
+"wrapperType": "track"
+},
+{
+"artistName": "113",
+"collectionName": "MP4 - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/44/43/fb44430c-b47a-c165-22de-1eca3f0c0f4c/mzaf_6107718937009613111.plus.aac.p.m4a",
+"trackName": "MP4",
+"wrapperType": "track"
+},
+{
+"artistName": "Wim Mertens",
+"collectionName": "Inescapable",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/5d/01/015d0123-737c-19bb-c85d-4fd8741d45dc/mzaf_17402229951363528230.plus.aac.p.m4a",
+"trackName": "MP4",
+"wrapperType": "track"
+},
+{
+"artistName": "prod tsuki",
+"collectionName": "Dark Magic",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f7/db/15/f7db15b8-adcf-e012-0cdd-c77f0dccdd33/mzaf_10159525848187837245.plus.aac.p.m4a",
+"trackName": "Mp4",
+"wrapperType": "track"
+},
+{
+"artistName": "Rouby",
+"collectionName": "Feral",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/6c/94/b4/6c94b4e1-131c-b90c-9785-5ca1b7c1f05f/mzaf_6879991934116411811.plus.aac.p.m4a",
+"trackName": ".Mp4",
+"wrapperType": "track"
+},
+{
+"artistName": "IKIRU",
+"collectionName": "CLICK to be saved!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/c0/fc/19c0fc7c-4330-5a6a-20dc-a5e0b63b01be/mzaf_10195484664690031866.plus.aac.p.m4a",
+"trackName": "MP4",
+"wrapperType": "track"
+}
+],
+"applesr:mp4 Touch": [
+{
+"artistName": "Justin Bieber",
+"collectionName": "Purpose (Deluxe)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/d6/9e/e3d69e76-97bf-b45f-5ce2-707c979eca2b/mzaf_714571714431373137.plus.aac.p.m4a",
+"trackName": "No Pressure (feat. Big Sean)",
+"wrapperType": "track"
+},
+{
+"artistName": "Bad English",
+"collectionName": "Bad English",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/43/e5/cc43e5fc-1fc5-5db3-e408-8fdf173a1bd6/mzaf_10262190806076314742.plus.aac.p.m4a",
+"trackName": "When I See You Smile",
+"wrapperType": "track"
+},
+{
+"artistName": "Summer Walker",
+"collectionName": "Over It",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/0a/5f/470a5f05-80bf-aae8-f7cd-107ff879447b/mzaf_9063960650847276316.plus.aac.p.m4a",
+"trackName": "Tonight",
+"wrapperType": "track"
+},
+{
+"artistName": "Daniel Lanois",
+"collectionName": "The Music of Red Dead Redemption 2 (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/4f/52/2c4f5212-309a-318a-ad21-1bce5e5e7876/mzaf_10505805150380984454.plus.aac.p.m4a",
+"trackName": "That's the Way It Is",
+"wrapperType": "track"
+},
+{
+"artistName": "NB Ridaz",
+"collectionName": "NB Ridaz.com",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/fc/5c/5afc5c64-994a-2bfe-5cdc-4b1db4d2dae7/mzaf_8444002553690816471.plus.aac.p.m4a",
+"trackName": "So Fly",
+"wrapperType": "track"
+},
+{
+"artistName": "Santana",
+"collectionName": "Ultimate Santana",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/ff/ce/9effce77-ee46-24ea-41d9-90367df0ca04/mzaf_13850875698873063941.plus.aac.p.m4a",
+"trackName": "Into the Night (feat. Chad Kroeger)",
+"wrapperType": "track"
+},
+{
+"artistName": "Super Simple Songs",
+"collectionName": "Twinkle Twinkle Little Star & More Kids Songs",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/5c/54/5a5c54e0-ea9a-6db8-bd96-81b0138272f6/mzaf_9277079181945577063.plus.aac.p.m4a",
+"trackName": "Twinkle Twinkle Little Star",
+"wrapperType": "track"
+},
+{
+"artistName": "Fall Out Boy",
+"collectionName": "American Beauty / American Psycho",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/30/59/e830595c-728e-062e-4fa2-6f949d179ae1/mzaf_15674859187827806913.plus.aac.p.m4a",
+"trackName": "Centuries",
+"wrapperType": "track"
+},
+{
+"artistName": "Fall Out Boy",
+"collectionName": "American Beauty / American Psycho",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/d8/c6/5bd8c6eb-ddba-0d54-84fe-56e9d0aa6de2/mzaf_14819490246870519798.plus.aac.p.m4a",
+"trackName": "Immortals",
+"wrapperType": "track"
+},
+{
+"artistName": "DJ Snake, Sean Paul & Anitta",
+"collectionName": "Carte Blanche",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/db/af/5bdbaf16-d98d-056f-5d9d-72921ab9756f/mzaf_693538530168367432.plus.aac.p.m4a",
+"trackName": "Fuego (feat. Tainy)",
+"wrapperType": "track"
+},
+{
+"artistName": "Fall Out Boy",
+"collectionName": "Big Hero 6 (Original Motion Picture Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/d4/f2/ccd4f2e7-043a-afc1-705b-6f662575bf23/mzaf_3158763562070326261.plus.aac.p.m4a",
+"trackName": "Immortals",
+"wrapperType": "track"
+},
+{
+"artistName": "Super Simple Songs",
+"collectionName": "Twinkle Twinkle Little Star & More Kids Songs",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/74/42/b074420f-be33-1951-98c0-af6b1971d493/mzaf_4808223490248927455.plus.aac.p.m4a",
+"trackName": "Twinkle Twinkle Little Star (Sing-Along) [Instrumental]",
+"wrapperType": "track"
+},
+{
+"artistName": "Wyatt Flores",
+"collectionName": "Drive All Night - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/a4/4c/20a44c44-80ee-4d0b-2903-da101a167938/mzaf_8180022262301510237.plus.aac.p.m4a",
+"trackName": "Drive All Night",
+"wrapperType": "track"
+},
+{
+"artistName": "Fall Out Boy",
+"collectionName": "From Under the Cork Tree",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/37/be/4337be11-1013-d9ac-c9d0-d2c0bdbfb2e9/mzaf_6612085569817974027.plus.aac.p.m4a",
+"trackName": "Sugar, We're Goin Down",
+"wrapperType": "track"
+},
+{
+"artistName": "Fall Out Boy",
+"collectionName": "Save Rock And Roll",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/24/b5/a924b5b7-62cb-58de-8a67-840e350ee36b/mzaf_16782497682409176243.plus.aac.p.m4a",
+"trackName": "My Songs Know What You Did In The Dark (Light Em Up)",
 "wrapperType": "track"
 }
 ],
@@ -272063,6 +273081,28 @@
 "t": "FLCL ED _ Ride on shooting star (가사)"
 }
 ],
+"yt:FLCL ending Ride on Shooting Star the pillows": [
+{
+"d": 142,
+"id": "h9COHyaFMU8",
+"t": "The Pillows - Ride On Shooting Star"
+},
+{
+"d": 142,
+"id": "tdjNcgdnRyk",
+"t": "FLCL ED - Ride on Shooting Star by The Pillows"
+},
+{
+"d": 150,
+"id": "K4_Qzx-E2LQ",
+"t": "Ride on shooting star／the pillows"
+},
+{
+"d": 144,
+"id": "sYYdzKe2YRA",
+"t": "[FLCL] The Pillows - Ride On Shooting Star"
+}
+],
 "yt:Fafner in the Azure Opening 1 creditless": [
 {
 "d": 89,
@@ -272149,6 +273189,23 @@
 "d": 90,
 "id": "dRWQ6ODOZ-g",
 "t": "【MAD/AMV】 Pokémon Journeys / 2019 × Fairy Tail Opening 15「Masayume Chasing」"
+}
+],
+"yt:Fairy Tail ending 1 Kanpeki Gu no Ne": [
+{
+"d": 89,
+"id": "4APiyhwzWoM",
+"t": "Fairy Tail encerramento 1"
+},
+{
+"d": 106,
+"id": "tv3FN7I1AK4",
+"t": "Fairy Tail Ending 1 - Kanpeki Gu~no Ne (Synthesia)"
+},
+{
+"d": 101,
+"id": "Pw0E4OSJQTM",
+"t": "Fairy Tail (PT-BR) - Encerramento 1"
 }
 ],
 "yt:Fallout 3 main theme": [
@@ -274693,6 +275750,7 @@
 "t": "Jujutsu Kaisen | Opening 5 - AIZO | 4K Creditless"
 }
 ],
+"yt:Gintama ending 1 Fuwari Fuwari Snowkel": [],
 "yt:Gintama° Opening 1 creditless": [
 {
 "d": 100,
@@ -276869,6 +277927,18 @@
 "d": 324,
 "id": "wYleCKxV_WA",
 "t": "Heaven's Light/Hellfire"
+}
+],
+"yt:Hellsing 2001 anime opening Logos Naki World": [
+{
+"d": 81,
+"id": "ScTYzjFOqN4",
+"t": "Hellsing - Opening - Logos naki world By Yasushi Ishii HD"
+},
+{
+"d": 78,
+"id": "e-uUWVGCYUQ",
+"t": "Hellsing Ultimate Fan-Made Opening (Creditless)"
 }
 ],
 "yt:Hellsing Ending 1 creditless": [
@@ -279759,6 +280829,23 @@
 "t": "「Creditless」Jujutsu Kaisen Season 2 OP / Opening 1「UHD 60FPS」"
 }
 ],
+"yt:Jujutsu Kaisen season 2 ending Akari Soushi Sakiyama": [
+{
+"d": 240,
+"id": "lWvw4rSwxM0",
+"t": "Jujutsu Kaisen Season 2 - Ending FULL \"AKARI\" by Soushi Sakiyama (Lyrics)"
+},
+{
+"d": 235,
+"id": "9IDWnoDRfeE",
+"t": "Jujutsu Kaisen Season 2 Ending - Akari【AMV】「Soushi Sakiyama」"
+},
+{
+"d": 236,
+"id": "HSEMb-jG3ec",
+"t": "Akari 「燈」 By Soushi Sakiyama  「崎山蒼志」 - Jujutsu Kaisen ED S2 FULL VER. Lyrics (JPN/ROM/ENG)"
+}
+],
 "yt:Jumanji: The Animated Series theme song intro": [
 {
 "d": 63,
@@ -280109,6 +281196,50 @@
 "d": 77,
 "id": "7gBvuI7e6x4",
 "t": "KaBlam! intro (season 2) [60fps]"
+}
+],
+"yt:Kaguya-sama Ultra Romantic ending creditless": [
+{
+"d": 108,
+"id": "WuMyyVe9gZE",
+"t": "Kaguya-sama: Love is War Ending 5 (4k 60FPS)┃Creditless"
+},
+{
+"d": 115,
+"id": "wdg7VWiBjVU",
+"t": "Kaguya sama: Love is War Ending 1 - Sentimental Crisis | Creditless | 4K | English/Romaji "
+},
+{
+"d": 91,
+"id": "sVoz_fH59Ew",
+"t": "「かぐや様は告らせたい-ウルトラロマンティック-」エンディング映像 ♪鈴木愛理「ハートはお手上げ」"
+},
+{
+"d": 123,
+"id": "E-aLXrR8yxs",
+"t": "Kaguya-sama: Love is War Ending 5  - Non Fiction | Creditless | English / Romaji Subtitles"
+}
+],
+"yt:Kaguya-sama wa Kokurasetai season 2 ending creditless": [
+{
+"d": 134,
+"id": "eqjFmsZGBSc",
+"t": "Kaguya-sama: Love is War Ending 2 (4k 60FPS)┃Creditless"
+},
+{
+"d": 108,
+"id": "WuMyyVe9gZE",
+"t": "Kaguya-sama: Love is War Ending 5 (4k 60FPS)┃Creditless"
+},
+{
+"d": 91,
+"id": "sVoz_fH59Ew",
+"t": "「かぐや様は告らせたい-ウルトラロマンティック-」エンディング映像 ♪鈴木愛理「ハートはお手上げ」"
+},
+{
+"d": 115,
+"id": "wdg7VWiBjVU",
+"t": "Kaguya sama: Love is War Ending 1 - Sentimental Crisis | Creditless | 4K | English/Romaji "
 }
 ],
 "yt:Kaguya-sama: Love Is War Ending 1 creditless": [
@@ -282848,6 +283979,23 @@
 "d": 102,
 "id": "fGXHd298Flc",
 "t": "Macross Delta Trailer HD 2015"
+}
+],
+"yt:Macross Delta opening Ikenai Borderline Walkure": [
+{
+"d": 1427,
+"id": "f1vlMM2FCt4",
+"t": "MACROSS DELTA Mission 01 “Battlefield Prologue”"
+},
+{
+"d": 288,
+"id": "rDvnWk3W-w8",
+"t": "[歌マクロス] マクロスΔ - いけないボーダーライン/ Ikenai Borderline (Walkure Ver.) [FullMV] [字幕付き] [Uta Macross"
+},
+{
+"d": 283,
+"id": "6HYHdkEYdQE",
+"t": "いけないボーダーライン"
 }
 ],
 "yt:Macross Frontier Opening 1 creditless": [
@@ -296109,6 +297257,28 @@
 "t": "Six Sex - U&ME (Prod. Dauner & Luca Eck)"
 }
 ],
+"yt:Six the musical Ex-Wives": [
+{
+"d": 221,
+"id": "egqqtAo8WSI",
+"t": "SIX The Musical | Tony Awards Performance"
+},
+{
+"d": 352,
+"id": "AgEJK6Vk8Ro",
+"t": "SIX the Musical - Ex Wives (from the Studio Cast Recording)"
+},
+{
+"d": 349,
+"id": "Ah7UsnII6po",
+"t": "Six: The musical Ex-wives (Color Coded Lyrics)"
+},
+{
+"d": 351,
+"id": "QtkTrBs2RlQ",
+"t": "Ex Wives lyric video- Six the musical"
+}
+],
 "yt:Skip and Loafer Opening 1 creditless": [
 {
 "d": 117,
@@ -297698,6 +298868,28 @@
 "d": 103,
 "id": "dkgOtUWicOs",
 "t": "SPY x FAMILY - Opening 2 | 4K | 60FPS | Creditless | Lyrics |"
+}
+],
+"yt:Spy x Family season 2 opening Kura Kura Ado creditless": [
+{
+"d": 117,
+"id": "JqUsUe6B43g",
+"t": "「Creditless」SPY x FAMILY OP / Opening 3「UHD 60FPS」"
+},
+{
+"d": 91,
+"id": "gz--GkzpAf8",
+"t": "『SPY x FAMILY』Season 2 Opening Theme - Ado “Kura Kura” - Animation (Non-Credit)"
+},
+{
+"d": 103,
+"id": "Hlw8dTz_iq0",
+"t": "「Creditless」SPY x FAMILY OP / Opening 2「UHD 60FPS」"
+},
+{
+"d": 125,
+"id": "lcXtdRoJo6E",
+"t": "SPY x FAMILY Season 2 OP/Opening - Kura Kura"
 }
 ],
 "yt:Spyro the Dragon - Dark Hollow OST": [
@@ -304155,6 +305347,28 @@
 "t": "Tokyo Ghoul Opening | \"Unravel\" by TK from Ling Toshite Sigure"
 }
 ],
+"yt:Tokyo Ghoul Root A opening Munou creditless": [
+{
+"d": 90,
+"id": "qM8wxM_mcRw",
+"t": "Tokyo Ghoul √A Opening 2 | Munou by österreich"
+},
+{
+"d": 108,
+"id": "iPJz4IeEpmA",
+"t": "Tokyo Ghoul Opening 2 (4k 60FPS)┃Creditless"
+},
+{
+"d": 108,
+"id": "FYsqLPz0akQ",
+"t": "Tokyo Ghoul Opening 3 (4k 60FPS)┃Creditless"
+},
+{
+"d": 107,
+"id": "gjD_x4222Q8",
+"t": "Tokyo Ghoul Opening 1 (4k 60FPS)┃Creditless"
+}
+],
 "yt:Tokyo Ghoul √A Opening 1 creditless": [
 {
 "d": 107,
@@ -304483,6 +305697,23 @@
 "d": 158,
 "id": "bq4P-mpljnU",
 "t": "Totally Spies! - Run This Town (Official Music Video)"
+}
+],
+"yt:Touch 1985 anime opening Yoshimi Iwasaki": [
+{
+"d": 89,
+"id": "Bm1n0zF0yEk",
+"t": "Touch - Opening.mp4"
+},
+{
+"d": 90,
+"id": "vclLNdM4lwg",
+"t": "Touch | Yoshimi IWASAKI"
+},
+{
+"d": 93,
+"id": "okF3HIzfcHg",
+"t": "touch opening 2"
 }
 ],
 "yt:Touch Opening 1 creditless": [
