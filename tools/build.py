@@ -225,7 +225,10 @@ def yt_items(cid, suffix, block):
         media, title = label, ""
         if " - " in label:
             media, title = [p.strip() for p in label.split(" - ", 1)]
-        if cid in ("disneysongs", "villains", "renaissance"):
+        if cid in ("disneysongs", "villains", "renaissance") and " - " in label:
+            if "|" not in line:
+                query = f"{title} {media} song"
+        elif cid in ("disneysongs", "villains", "renaissance"):
             movie = DISNEY.get(label)
             media, title = (movie or "Disney"), label
             if "|" not in line:
@@ -400,13 +403,23 @@ def main():
             name = spec.YT[cid][0]
             for other, only in p.get("plus", []):
                 items += [i for i in yt_cats.get(other, []) if only is None or i["media"] in only]
-        # de-dupe by id
-        seen, seenv, uniq = set(), set(), []
+        # de-dupe by id, by video, and by show + song name; optional per-movie cap
+        seen, seenv, uniq, per = set(), set(), [], {}
         for i in items:
             v = (i.get("yt") or [None])[0]
-            if i["id"] in seen or (v and v in seenv):
+            sk = None
+            if i["id"].startswith("yt-"):
+                sk = "k:" + norm(i["media"]) + "|" + norm(re.sub(r"\s*\(.*?\)", "", i.get("title") or ""))
+            if i["id"] in seen or (v and v in seenv) or (sk and sk in seen):
                 continue
+            if p.get("cap") and i["id"].startswith("yt-"):
+                m = norm(i["media"])
+                if per.get(m, 0) >= p["cap"]:
+                    continue
+                per[m] = per.get(m, 0) + 1
             seen.add(i["id"]); uniq.append(i)
+            if sk:
+                seen.add(sk)
             if v:
                 seenv.add(v)
         if len(uniq) < 4:

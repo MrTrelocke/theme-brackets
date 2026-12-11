@@ -393,8 +393,8 @@ Octopath Traveler - Main Theme
 
 YT2["pixar"] = ("Pixar, DreamWorks and animated movie songs", "song", """
 Toy Story - You've Got a Friend in Me
+Toy Story - Strange Things
 Toy Story 2 - When She Loved Me
-Toy Story 3 - We Belong Together
 Cars - Life Is a Highway
 Cars - Real Gone
 Monsters, Inc. - If I Didn't Have You
@@ -402,74 +402,45 @@ Up - Married Life
 Coco - Remember Me
 Coco - Un Poco Loco
 Ratatouille - Le Festin
-Inside Out - Bundle of Joy
 The Incredibles - The Incredits
-Finding Nemo - Nemo Egg (Main Title)
-WALL-E - Define Dancing
 Brave - Touch the Sky
-Luca - Luca (Main Theme)
 Turning Red - Nobody Like U
-Elemental - Steal the Show
-Encanto - We Don't Talk About Bruno
-Encanto - Surface Pressure
-Moana - How Far I'll Go
-Moana - You're Welcome
-Moana - Shiny
-Frozen II - Into the Unknown
-Frozen II - Show Yourself
-Tangled - I See the Light
-Zootopia - Try Everything
-Wish - This Wish
-Big Hero 6 - Immortals
 Wreck-It Ralph - When Can I See You Again
-Bolt - I Thought I Lost You
-Lilo & Stitch - Hawaiian Roller Coaster Ride
+Big Hero 6 - Immortals
 Treasure Planet - I'm Still Here
-Atlantis: The Lost Empire - Where the Dream Takes You
+The Nightmare Before Christmas - This Is Halloween
+The Nightmare Before Christmas - What's This?
 Shrek - All Star
 Shrek - Hallelujah
 Shrek - I'm a Believer
 Shrek 2 - Accidentally in Love
 Shrek 2 - Holding Out for a Hero
-Shrek the Third - Live and Let Die
 Madagascar - I Like to Move It
 Kung Fu Panda - Kung Fu Fighting
 How to Train Your Dragon - Test Drive
 How to Train Your Dragon 2 - For the Dancing and the Dreaming
-Spirit: Stallion of the Cimarron - Here I Am
 The Prince of Egypt - When You Believe
 The Prince of Egypt - Deliver Us
-The Road to El Dorado - Someday Out of the Blue
+The Road to El Dorado - It's Tough to Be a God
 Trolls - Can't Stop the Feeling!
 Sing - I'm Still Standing
-Bee Movie - Here Comes the Sun
 Despicable Me 2 - Happy
-Despicable Me - Prettiest Girl
-Minions - Banana Song
-Rio - Real in Rio
-Happy Feet - Boogie Wonderland
 Anastasia - Journey to the Past
 Anastasia - Once Upon a December
-Quest for Camelot - Looking Through Your Eyes
-The Swan Princess - Far Longer Than Forever
-Thumbelina - Let Me Be Your Wings
 An American Tail - Somewhere Out There
 The Land Before Time - If We Hold On Together
-All Dogs Go to Heaven - Love Survives
 Space Jam - I Believe I Can Fly
 Space Jam - Space Jam
-The Iron Giant - Main Theme
 Spider-Man: Into the Spider-Verse - Sunflower
 Spider-Man: Into the Spider-Verse - What's Up Danger
+Spider-Man: Across the Spider-Verse - Am I Dreaming
 KPop Demon Hunters - Golden
 KPop Demon Hunters - Soda Pop
 KPop Demon Hunters - Your Idol
+KPop Demon Hunters - How It's Done
 The Super Mario Bros. Movie - Peaches
-Over the Hedge - Still
-Hotel Transylvania - Zing
-Megamind - Highway to Hell
+The Lego Movie - Everything Is Awesome
 The SpongeBob SquarePants Movie - Goofy Goober Rock
-The Emperor's New Groove - Perfect World
 """)
 
 YT2["moviesongs"] = ("Movie soundtrack hits", "", """
@@ -873,7 +844,7 @@ CATS2 = [
     ("anime-everything", "Anime openings and endings: everything", "Big brackets", "anime", {"pool": "all"}),
     ("cartoons-every", "Every cartoon intro", "Big brackets", "union", {"of": ["cartoon80s", "cartoon90s", "cartoon00s", "nick", "cn", "disney", "saturday", "superhero", "dub", "toonami", "adult", "pbs"]}),
     ("games-all", "Video game music: everything", "Big brackets", "union", {"of": ["vgthemes", "gamesmore", "finalboss", "nintendo", "pokebattle"]}),
-    ("animated-all", "Disney and animated movie songs: everything", "Big brackets", "union", {"of": ["disneysongs", "villains", "renaissance", "pixar"]}),
+    ("animated-all", "Disney and animated movie songs: everything", "Big brackets", "union", {"of": ["disneysongs", "villains", "renaissance", "pixar"], "cap": 4}),
     ("movies-all", "Movie music: everything", "Big brackets", "union", {"of": ["movies", "moviesongs", "musicals"]}),
     ("tv-all", "TV themes: everything", "Big brackets", "union", {"of": ["sitcom", "tvthemes"]}),
     ("everything", "Everything", "Big brackets", "union", {"anime": ["ops", "eds"], "of": "*"}),

@@ -147,3 +147,7 @@ for line in RAW.strip().splitlines():
 import content2 as _c2
 for _k, _v in _c2.years2().items():
     YEARS.setdefault(_k, _v)
+
+for _k, _v in {"Alice in Wonderland": 1951, "Lady and the Tramp": 1955, "Moana 2": 2024, "Oliver & Company": 1988, "Peter Pan": 1953,
+               "Robin Hood": 1973, "Spider-Man: Across the Spider-Verse": 2023, "The Aristocats": 1970, "The Lego Movie": 2014}.items():
+    YEARS.setdefault(_k, _v)

@@ -1205,69 +1205,94 @@ Black/White - Gym Leader (Final Pokémon) | Pokemon Black White gym leader last 
 
 YT["disneysongs"] = ("Disney songs", "Disney", """
 Let It Go
+Do You Want to Build a Snowman?
+Frozen - Love Is an Open Door
+For the First Time in Forever
+Into the Unknown
+Show Yourself
+Frozen II - Lost in the Woods
 Circle of Life
 Hakuna Matata
+Can You Feel the Love Tonight
+Be Prepared
+I Just Can't Wait to Be King
+The Lion King II - He Lives in You
 Under the Sea
 Part of Your World
+Kiss the Girl
+Poor Unfortunate Souls
 A Whole New World
 Friend Like Me
 Prince Ali
+Arabian Nights
 Be Our Guest
 Beauty and the Beast
+Gaston
+Belle
 Colors of the Wind
-Reflection
-I'll Make a Man Out of You
+Pocahontas - Just Around the Riverbend
+Hellfire
+Out There
+The Hunchback of Notre Dame - The Bells of Notre Dame
+The Hunchback of Notre Dame - God Help the Outcasts
 Go the Distance
 Zero to Hero
+I Won't Say (I'm in Love)
+Hercules - The Gospel Truth
+I'll Make a Man Out of You
+Reflection
+A Girl Worth Fighting For
+Honor to Us All
 You'll Be in My Heart
 Two Worlds
-Can You Feel the Love Tonight
-I Just Can't Wait to Be King
-Be Prepared
-You've Got a Friend in Me
-When Will My Life Begin
+Strangers Like Me
+Son of Man
 I See the Light
+When Will My Life Begin
+I've Got a Dream
+Mother Knows Best
 How Far I'll Go
 You're Welcome
 Shiny
+Moana - We Know the Way
+Moana 2 - Beyond
 We Don't Talk About Bruno
 Surface Pressure
-Into the Unknown
-Show Yourself
-Do You Want to Build a Snowman?
-For the First Time in Forever
+Encanto - What Else Can I Do?
+Encanto - The Family Madrigal
 Remember Me (Coco)
 Un Poco Loco
 Try Everything
 Almost There
-Dig a Little Deeper
 Friends on the Other Side
+Dig a Little Deeper
+The Princess and the Frog - Down in New Orleans
+Hawaiian Roller Coaster Ride
+Lilo & Stitch - He Mele No Lilo
+This Wish
 The Bare Necessities
 I Wan'na Be Like You
-Chim Chim Cher-ee
+The Jungle Book - Trust in Me
 Supercalifragilisticexpialidocious
 A Spoonful of Sugar
+Chim Chim Cher-ee
+Mary Poppins - Let's Go Fly a Kite
 Bibbidi-Bobbidi-Boo
+Cinderella - A Dream Is a Wish Your Heart Makes
 When You Wish Upon a Star
+Pinocchio - I've Got No Strings
 Heigh-Ho
+Snow White and the Seven Dwarfs - Whistle While You Work
+Snow White and the Seven Dwarfs - Someday My Prince Will Come
 Once Upon a Dream
-Kiss the Girl
-Poor Unfortunate Souls
-Gaston
-Belle
-Mother Knows Best
-I've Got a Dream
-Hellfire
-Out There
-Arabian Nights
-Strangers Like Me
-Son of Man
-A Girl Worth Fighting For
-Honor to Us All
-I Won't Say (I'm in Love)
-Hawaiian Roller Coaster Ride
-This Wish
-Waiting on a Miracle
+Peter Pan - You Can Fly!
+Lady and the Tramp - Bella Notte
+The Aristocats - Ev'rybody Wants to Be a Cat
+Robin Hood - Oo-De-Lally
+Alice in Wonderland - The Unbirthday Song
+Oliver & Company - Why Should I Worry?
+101 Dalmatians - Cruella De Vil
+You've Got a Friend in Me
 """)
 
 YT["villains"] = ("Disney villain songs", "Disney", """
@@ -1277,24 +1302,15 @@ Hellfire
 Mother Knows Best
 Friends on the Other Side
 Gaston
-Mine, Mine, Mine
-Savages
 Shiny
-Prince Ali (Reprise)
 Cruella De Vil
 Trust in Me
-The Mob Song
 Oogie Boogie's Song
-My Lullaby (The Lion King II)
+The Mob Song
+Mine, Mine, Mine
+Savages
 You're Only Second Rate
-Rotten to the Core
-What's My Name (Descendants 2)
-Evil Like Me
-This Is the Thanks I Get?!
-Gaston (Reprise)
-Mother Knows Best (Reprise)
-Perfect World (Emperor's New Groove)
-Heffalumps and Woozles
+Anastasia - In the Dark of the Night
 """)
 
 YT["renaissance"] = ("Disney Renaissance", "Disney", """
@@ -1575,9 +1591,9 @@ CATEGORIES = [
   ("finalboss", None, "Games", "yt", {}),
   ("nintendo", None, "Games", "yt", {}),
   ("pokebattle", None, "Games", "yt", {}),
-  ("disneysongs", None, "Disney and movies", "yt", {}),
+  ("disneysongs", None, "Disney and movies", "yt", {"cap": 4}),
   ("villains", None, "Disney and movies", "yt", {}),
-  ("renaissance", None, "Disney and movies", "yt", {}),
+  ("renaissance", None, "Disney and movies", "yt", {"cap": 4}),
   ("movies", None, "Disney and movies", "yt", {}),
   ("sitcom", None, "TV and more", "yt", {}),
   ("jingles", None, "TV and more", "yt", {}),
@@ -1658,10 +1674,8 @@ _big = [c for c in _c2.CATS2 if c[2] == "Big brackets"]
 CATEGORIES = _big + CATEGORIES + [c for c in _c2.CATS2 if c[2] != "Big brackets"]
 
 # fold relevant batch-2 songs into the older brackets
-_DISNEY_PIXAR = {"Toy Story", "Toy Story 2", "Toy Story 3", "Cars", "Monsters, Inc.", "Up", "Coco", "Ratatouille", "Inside Out",
-                 "The Incredibles", "Finding Nemo", "WALL-E", "Brave", "Luca", "Turning Red", "Elemental", "Encanto", "Moana", "Frozen II",
-                 "Tangled", "Zootopia", "Wish", "Big Hero 6", "Wreck-It Ralph", "Bolt", "Lilo & Stitch", "Treasure Planet",
-                 "Atlantis: The Lost Empire", "The Emperor's New Groove"}
+_DISNEY_PIXAR = {"Toy Story", "Toy Story 2", "Cars", "Monsters, Inc.", "Up", "Coco", "Ratatouille", "The Incredibles", "Brave",
+                 "Turning Red", "Wreck-It Ralph", "Big Hero 6", "Treasure Planet", "The Nightmare Before Christmas"}
 _TV_SITCOMS = {"Hannah Montana", "Big Time Rush", "Victorious", "Zoey 101", "Even Stevens", "Lizzie McGuire", "Sonny with a Chance",
                "Phil of the Future", "The Suite Life on Deck", "Wizards of Waverly Place", "Good Luck Charlie", "iCarly", "Drake & Josh",
                "Kenan & Kel", "Boy Meets World", "Sabrina the Teenage Witch", "Saved by the Bell", "Full House", "Family Matters",
