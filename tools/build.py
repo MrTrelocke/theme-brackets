@@ -233,7 +233,11 @@ def yt_items(cid, suffix, block):
             media, title = (movie or "Disney"), label
             if "|" not in line:
                 query = f"{label} {movie or 'Disney'} song"
-        if cid in ("cartoon80s", "cartoon90s", "cartoon00s", "nick", "cn", "disney", "saturday", "superhero", "pbs", "adult", "sitcom", "toonami", "tvthemes"):
+        if cid == "wrestling":
+            title = title or "Entrance theme"
+        if cid == "sports":
+            title = title or "Theme"
+        if cid in ("cartoon80s", "cartoon90s", "cartoon00s", "cartoon10s", "nick", "cn", "disney", "saturday", "superhero", "pbs", "adult", "sitcom", "toonami", "tvthemes"):
             title = title or "Theme song"
         if cid == "dub":
             title = title or "English opening"

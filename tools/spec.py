@@ -1687,3 +1687,10 @@ _TV_SITCOMS = {"Hannah Montana", "Big Time Rush", "Victorious", "Zoey 101", "Eve
 _PLUS = {"disneysongs": [("pixar", sorted(_DISNEY_PIXAR))], "vgthemes": [("gamesmore", None)],
          "movies": [("moviesongs", None)], "sitcom": [("tvthemes", sorted(_TV_SITCOMS))]}
 CATEGORIES = [(c[0], c[1], c[2], c[3], {**c[4], "plus": _PLUS[c[0]]}) if c[0] in _PLUS else c for c in CATEGORIES]
+
+# ---------- content batch 3: audit + new categories ----------
+import content3 as _c3
+import years_yt as _yy
+ANIME_OPS = ANIME_OPS.rstrip() + "\n" + _anime_lines(_c3.ANIME_OPS3) + "\n"
+ANIME_EDS = ANIME_EDS.rstrip() + "\n" + _anime_lines(_c3.ANIME_EDS3) + "\n"
+CATEGORIES = _c3.apply(YT, CATEGORIES, _yy.YEARS)

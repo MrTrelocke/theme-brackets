@@ -97,7 +97,6 @@ Monster|OP1||2004
 Berserk (1997)|OP1||1997
 Yu-Gi-Oh! Duel Monsters|OP1|s|2000
 Shaman King (2001)|OP1|s|2001
-Hellsing|OP1||2001
 Eden of the East|OP1||2009
 A Certain Scientific Railgun|OP1||2009
 A Certain Magical Index|OP1||2008
