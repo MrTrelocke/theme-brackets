@@ -1,61 +1,66 @@
 BEST PART: Apple previews switched off (spec.APPLE_PREVIEWS = False)
 
 CATEGORIES
-anime-everything: 562
-cartoons-every: 493
-games-all: 310
+anime-everything: 590
+cartoons-every: 504
+games-all: 322
 animated-all: 139
-movies-all: 247
-tv-all: 167
-everything: 1956
-anime-ops: 415
-anime-ops-2000s: 92
-anime-ops-2010s: 182
-anime-ops-2020s: 87
+movies-all: 250
+tv-all: 291
+everything: 2153
+anime-ops: 441
+anime-ops-2000s: 99
+anime-ops-2010s: 192
+anime-ops-2020s: 96
 anime-ops-classic: 56
-anime-eds: 147
-anime-shonen: 147
+anime-eds: 149
+anime-shonen: 151
 anime-mecha: 45
-anime-isekai: 34
-anime-sports: 38
-anime-romcom: 63
+anime-isekai: 35
+anime-sports: 39
+anime-romcom: 73
 anime-longrunners: 107
 series-naruto: 42
 series-onepiece: 26
 series-bleach: 18
 series-dragonball: 9
 series-mha: 12
-cartoons-all: 279
-cartoon80s: 63
-cartoon90s: 64
-cartoon00s: 66
-nick: 64
-cn: 64
-disney: 62
+cartoons-all: 243
+cartoon80s: 44
+cartoon90s: 63
+cartoon00s: 55
+nick: 53
+cn: 51
+disney: 58
 saturday: 31
-superhero: 32
-dub: 60
+superhero: 36
+dub: 55
 toonami: 32
-adult: 36
-pbs: 40
-vgthemes: 160
-finalboss: 60
-nintendo: 64
+adult: 40
+pbs: 41
+cartoon10s: 63
+cartoonsongs: 44
+vgthemes: 162
+finalboss: 59
+nintendo: 67
 pokebattle: 34
 disneysongs: 103
 villains: 15
 renaissance: 31
-movies: 140
-sitcom: 83
-jingles: 32
-xmas: 32
-gamesmore: 106
+movies: 144
+sitcom: 87
+jingles: 43
+xmas: 35
+gamesmore: 91
 pixar: 49
 moviesongs: 89
-musicals: 111
-tvthemes: 119
+musicals: 106
+tvthemes: 125
+dcsongs: 30
+wrestling: 58
+sports: 24
 
-PROBLEMS (14)
+PROBLEMS (16)
 VIDEO CLASH: a-attackontitanthefinalseason-op1 moved to drB42kZoCBs (「Creditless」Attack on Titan The Final Season OP / Opening「UHD 60FPS」)
 VIDEO CLASH: a-overlordii-op1 moved to v4OKxyQdTvg (Overlord II - Opening | Go Cry Go)
 VIDEO CLASH: a-onepunchmanseason2-op1 moved to ERv-CGs4uuY (One Punch Man Season 2 OP / Opening 1 - Creditless | 4K | 24FPS)
@@ -64,9 +69,11 @@ VIDEO CLASH: a-overlordiii-op1 moved to vci9YwpFFcA (Overlord III Opening | VORA
 VIDEO CLASH: a-magithekingdomofmagic-op1 moved to JhXuUdiYnMY (「Creditless」Magi: The Kingdom of Magic OP / Opening 1「UHD 60FPS」)
 VIDEO CLASH: a-naruto-op1 moved to ZEPXONSUGvA (Naruto | Opening 1 - R★O★C★K★S | 4K Creditless)
 VIDEO CLASH: a-macross7-op1 moved to HbA4MND-FkE (Macross 7 Opening -【SEVENTH MOON ~Live~】- SD)
+VIDEO CLASH: a-slayers-op1 moved to 26yVrGqlqIM (Slayers Opening Remastered - Get Along [4K | Creditless])
 VIDEO CLASH: a-violetevergarden-ed1 moved to 17kQIqzM5HY (Minori Chihara - Michishirube [Violet Evergarden Ending] Lyrics)
 VIDEO CLASH: a-aplacefurtherthantheuniverse-ed1 moved to 3eqL53o1rT4 (A Place Further Than the Universe / Sora yori mo Tooi Basho Ending (ED)
 VIDEO CLASH: a-bananafish-ed1 moved to XET43yDc6-o (【手描き】BANANA FISH Ending 1 / Prayer X)
 VIDEO CLASH: a-naruto-op6 moved to RuAgB_uPrMs (Naruto - Opening 6 (v3) (HD - 60 fps))
 VIDEO CLASH: a-naruto-op8 moved to Lh2CfA2p4xw (Naruto Opening 8 (4K 60FPS Creditless))
 VIDEO CLASH: a-bleachthousandyearbloodwar-op3 moved to ECWciPlUt0s (Part 3 OPENING | Without any words by SIX LOUNGE | BLEACH: Thousand Ye)
+VIDEO CLASH: yt-insidethenbatheme moved to 0R5ob91Nd6E (25/ 2026 present NBA on ESPN theme ( inside the NBA ) only )
