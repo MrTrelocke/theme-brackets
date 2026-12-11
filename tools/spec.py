@@ -105,7 +105,7 @@ Mobile Suit Gundam SEED Destiny|Kidou Senshi Gundam SEED Destiny|OP1|m
 Mobile Suit Zeta Gundam|Kidou Senshi Z Gundam|OP1|m
 Mobile Suit Gundam (1979)|Kidou Senshi Gundam|OP1|m
 Mobile Fighter G Gundam|Kidou Butouden G Gundam|OP1|m
-Macross Frontier|Macross Frontier|OP1|m
+Macross Frontier|Macross Frontier|OP1|m|Macross Frontier opening Triangler creditless
 Super Dimension Fortress Macross|Choujikuu Yousai Macross|OP1|m
 Darling in the Franxx|Darling in the FranXX|OP1|m
 Eureka Seven|Koukyoushihen Eureka Seven|OP1|m
@@ -380,7 +380,6 @@ Kissyfur
 Galtar and the Golden Lance
 Defenders of the Earth
 Rambo: The Force of Freedom
-Jim Henson's Muppet Babies
 """)
 
 YT["cartoon90s"] = ("90s cartoon intros", "theme song intro", """
@@ -506,7 +505,6 @@ The Mighty B!
 The Penguins of Madagascar
 Mucha Lucha!
 Duck Dodgers
-Kids Next Door
 Making Fiends
 Juniper Lee
 Yin Yang Yo!
@@ -719,7 +717,6 @@ Milo Murphy's Law
 Kick Buttowski: Suburban Daredevil
 Motorcity
 Randy Cunningham: 9th Grade Ninja
-Ducktales (1987) Woo-oo
 """)
 
 YT["saturday"] = ("Saturday morning classics", "theme song intro", """
@@ -849,7 +846,6 @@ Mobile Suit Gundam Wing (Toonami) | Gundam Wing Toonami English intro
 Dinozaurs | Dinozaurs opening
 Mon Colle Knights | Mon Colle Knights opening
 Yu-Gi-Oh! Zexal | Yu-Gi-Oh Zexal English opening
-Tokyo Mew Mew | Mew Mew Power theme song
 B-Daman | B-Daman Crossfire opening
 Funky Cops | Funky Cops opening
 Pokémon Chronicles | Pokemon Chronicles opening

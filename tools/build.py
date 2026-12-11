@@ -148,7 +148,7 @@ def anime_item(display, query, slug, tags="", strict=False):
         return None
     year = spec.YEARS.get(f"{display}|{slug}") or spec.YEARS.get(display)
     return {"id": "a-" + norm(display)[:40] + "-" + slug.lower(), "src": "yt", "yt": [c["id"] for c in cands],
-            "ytTitle": cands[0]["t"], "media": display, "title": "",
+            "ytTitle": cands[0]["t"], "_c": [[c["id"], c["t"]] for c in cands], "media": display, "title": "",
             "artist": "", "tag": f"{word} {num}", "year": year, "tags": tags}
 
 
@@ -243,7 +243,7 @@ def yt_items(cid, suffix, block):
             report.append(f"YT NO RESULTS: [{cid}] {label}")
             continue
         items.append({"id": "yt-" + norm(label)[:40], "src": "yt", "yt": [c["id"] for c in cands],
-                      "ytTitle": cands[0]["t"], "media": media, "title": title or "Theme", "artist": ""})
+                      "ytTitle": cands[0]["t"], "_c": [[c["id"], c["t"]] for c in cands], "media": media, "title": title or "Theme", "artist": ""})
     return items
 
 
@@ -280,6 +280,59 @@ DISNEY = {
 }
 
 
+def resolve_collisions(lists):
+    """Two different songs must not share a video. The one whose name fits the video title keeps it;
+    the other moves to its next candidate whose title names it, or is dropped."""
+    by_id = {}
+    for lst in lists:
+        for it in lst:
+            by_id.setdefault(it["id"], []).append(it)
+    def fit(it, title):
+        t, m = norm(title), norm(it["media"])
+        sc = len(m) if m and m in t else 0
+        num = re.search(r"\d+", it.get("tag") or "")
+        if num and re.search(r"(?i)\b(op|opening|ed|ending)\s*0*" + num.group() + r"\b", title):
+            sc += 5
+        return sc
+    medias = {norm(o[0]["media"]) for o in by_id.values()}
+    def ok_cand(it, title):
+        m, t = norm(it["media"]), norm(title)
+        if not m or m not in t or any(x in t for x in medias if x != m and m in x):
+            return False
+        num = re.search(r"\d+", it.get("tag") or "")
+        other = re.search(r"(?i)\b(?:op|opening|ed|ending)\s*0*(\d+)\b", title)
+        return not (num and other and other.group(1) != num.group())
+    dropped = set()
+    for _ in range(6):
+        owner, changed = {}, False
+        for iid, objs in by_id.items():
+            if iid in dropped or not objs[0].get("yt"):
+                continue
+            v = objs[0]["yt"][0]
+            if v in owner:
+                a, b = by_id[owner[v]][0], objs[0]
+                title = a["ytTitle"]
+                loser = b if fit(a, title) >= fit(b, title) else a
+                if loser is a:
+                    owner[v] = iid
+                lid = loser["id"]
+                rest = [c for c in loser.get("_c", []) if c[0] != v and ok_cand(loser, c[1])]
+                if rest:
+                    for o in by_id[lid]:
+                        o["yt"] = [c[0] for c in rest]; o["ytTitle"] = rest[0][1]; o["_c"] = rest
+                    report.append(f"VIDEO CLASH: {lid} moved to {rest[0][0]} ({rest[0][1][:70]})")
+                else:
+                    dropped.add(lid)
+                    report.append(f"VIDEO CLASH: dropped {lid} (shared {v} with {owner[v]}: {title[:60]})")
+                changed = True
+            else:
+                owner[v] = iid
+        if not changed:
+            break
+    for lst in lists:
+        lst[:] = [i for i in lst if i["id"] not in dropped]
+
+
 def main():
     # anime pools
     pools = {"ops": [], "eds": []}
@@ -304,6 +357,10 @@ def main():
     for cid, (name, suffix, block) in spec.YT.items():
         yt_cats[cid] = yt_items(cid, suffix, block)
         save_cache()
+
+    resolve_collisions([pools["ops"], pools["eds"], *series_items.values()])
+    for lst in yt_cats.values():
+        resolve_collisions([lst])
 
     # best part for Quick listen (Apple previews, then YouTube most-replayed)
     import bestpart
@@ -345,6 +402,7 @@ def main():
         if len(uniq) < 4:
             report.append(f"CATEGORY TOO SMALL, skipped: {cid} ({len(uniq)})")
             continue
+        uniq = [{k: v for k, v in i.items() if k != "_c"} for i in uniq]
         json.dump({"id": cid, "name": name, "group": group, "items": uniq},
                   open(os.path.join(OUT, cid + ".json"), "w"), ensure_ascii=False)
         index.append({"id": cid, "name": name, "group": group, "count": len(uniq),
