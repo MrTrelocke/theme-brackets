@@ -163,6 +163,12 @@
 "apple:anime|I'm a Believer|Haikyu!! Season 2": false,
 "apple:anime|ICHIRIN NO HANA by HIGH and MIGHTY COLOR|Bleach": false,
 "apple:anime|ICHIRIN NO HANA by HIGH and MIGHTY COLOR|Bleach: Thousand-Year Blood War": false,
+"apple:anime|Ichido Dake no Koi nara|Macross Delta": {
+"a": "ワルキューレ(美雲△JUNNA/フレイア△鈴木みのり/カナメ△安野希世乃/レイナ△東山奈央/マキナ△西田望見)",
+"c": "TV Animation \"MACROSS DELTA\" ORIGINAL SOUNDTRACK1",
+"t": "Ichido dakeno Koi nara - TV size -",
+"u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/58/79/ff/5879ff39-02d7-87df-b0c4-7b7fcda35426/mzaf_14056438977066690248.plus.aac.p.m4a"
+},
 "apple:anime|Ikiru wo Suru|Dragon Quest: The Adventure of Dai": false,
 "apple:anime|Imagination|Haikyu!!": false,
 "apple:anime|Into the Sky|Mobile Suit Gundam Unicorn RE:0096": false,
@@ -231,6 +237,7 @@
 "apple:anime|Mushoku Tensei: Jobless Reincarnation|Mushoku Tensei Part 2": false,
 "apple:anime|My Ordinary Life|Nichijou": false,
 "apple:anime|Naoki Urasawa's|Monster": false,
+"apple:anime|Naruto Shippuden|Gintama": false,
 "apple:anime|Newsong by tacica|Naruto Shippuden": false,
 "apple:anime|No.7|Toilet-Bound Hanako-kun": false,
 "apple:anime|OVA|Fairy Tail": false,
@@ -378,6 +385,7 @@
 "apple:anime|Voice|Yu-Gi-Oh! Duel Monsters": false,
 "apple:anime|WE GO|One Piece": false,
 "apple:anime|Wake We Up|Days": false,
+"apple:anime|Watarirouka Hashiritai|Fairy Tail": false,
 "apple:anime|We Are!|One Piece": false,
 "apple:anime|We Go!|One Piece": false,
 "apple:anime|Welcome to Chaos|Dorohedoro": false,
@@ -101986,6 +101994,94 @@
 "wrapperType": "track"
 }
 ],
+"applesr:Ichido Dake no Koi nara": [
+{
+"artistName": "MIDORI ORGEL",
+"collectionName": "Orgel Anime Songs, Vol. 49 - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d7/c6/be/d7c6beaf-761c-b814-818d-301a473698ac/mzaf_9759270479890660413.plus.aac.p.m4a",
+"trackName": "Ichido Dake No Koi Nara (Originally Performed by Valkyrie from MACROSS DELTA) [Orgel]",
+"wrapperType": "track"
+},
+{
+"artistName": "TRUE",
+"collectionName": "Miho no Uta",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/0e/26/cc0e2635-35f9-4ae5-c3c2-4d28ea589f2b/mzaf_8469569732687417422.plus.aac.p.m4a",
+"trackName": "Ichido Dake no Koi Nara",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ/(美雲ΔJUNNA/フレイアΔ鈴木みのり/カナメΔ安野希世乃/レイナΔ東山奈央/マキナΔ西田望見)",
+"collectionName": "TV Animation  \"MACROSS DELTA\"  VOCAL SONGS COLLECTION \"Walkure Attack!\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/83/80/2383806a-2b71-25cc-c032-722e43992c5d/mzaf_1765131278701788549.plus.aac.p.m4a",
+"trackName": "Ichido dakeno Koi nara",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ",
+"collectionName": "Ichido dakeno Koi nara / Rune ga Pikatto Hikattara - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/51/07/e15107ff-1a73-ae1b-fb0d-efe93319c615/mzaf_13863172250254677320.plus.aac.p.m4a",
+"trackName": "Ichido dakeno Koi nara",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "\"Macross Delta\" Live Best Album \"Absolute LIVE!!!!!\", Vol. 1 LIVE from Walkure Attack!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/05/b5/df05b582-e3a0-a5ae-685e-4aa31b839c02/mzaf_3660393386912272041.plus.aac.p.m4a",
+"trackName": "Ichido dakeno Koi nara (Live Ver.)",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ",
+"collectionName": "Ichido dakeno Koi nara / Rune ga Pikatto Hikattara - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/f3/59/72f35914-8e74-92c9-259f-7fa1c2608763/mzaf_7276195456292329474.plus.aac.p.m4a",
+"trackName": "Ikenai Borderline",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ",
+"collectionName": "Ichido dakeno Koi nara / Rune ga Pikatto Hikattara - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/f4/6a/5ef46a53-a732-f5e3-e4a5-f73c2f0e9fca/mzaf_11714487114694492911.plus.aac.p.m4a",
+"trackName": "Rune ga Pikatto Hikattara",
+"wrapperType": "track"
+},
+{
+"artistName": "ワルキューレ(美雲△JUNNA/フレイア△鈴木みのり/カナメ△安野希世乃/レイナ△東山奈央/マキナ△西田望見)",
+"collectionName": "TV Animation \"MACROSS DELTA\" ORIGINAL SOUNDTRACK1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/58/79/ff/5879ff39-02d7-87df-b0c4-7b7fcda35426/mzaf_14056438977066690248.plus.aac.p.m4a",
+"trackName": "Ichido dakeno Koi nara - TV size -",
+"wrapperType": "track"
+},
+{
+"artistName": "Ayasa",
+"collectionName": "Anisong Cover Night Vol.2",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/22/28/16222836-31ae-4b46-76e7-9ebc22c68ff0/mzaf_14509328763276218940.plus.aac.p.m4a",
+"trackName": "Ichidodakeno Koinara",
+"wrapperType": "track"
+},
+{
+"artistName": "Walkure",
+"collectionName": "Macross Delta Live Album \"W encore\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/dc/2b/eddc2b94-022d-8b0d-c6d6-c8e87c09cc67/mzaf_1329954173100974030.plus.aac.p.m4a",
+"trackName": "Ichidodake no Koinara (Last Mission Live Ver.)",
+"wrapperType": "track"
+},
+{
+"artistName": "Kiyumi Okabe",
+"collectionName": "Once More Dance With You (Mō Ichido Kimi to Odoritai)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/c7/72/c3c77289-7a09-3594-cf6d-17c672feb308/mzaf_6966897495500828688.plus.aac.p.m4a",
+"trackName": "Our Time Together Begins (Futari no Jikan ga Hajimaru)",
+"wrapperType": "track"
+}
+],
+"applesr:Ichido Dake no Koi nara Macross Delta": [
+{
+"artistName": "MIDORI ORGEL",
+"collectionName": "Orgel Anime Songs, Vol. 49 - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d7/c6/be/d7c6beaf-761c-b814-818d-301a473698ac/mzaf_9759270479890660413.plus.aac.p.m4a",
+"trackName": "Ichido Dake No Koi Nara (Originally Performed by Valkyrie from MACROSS DELTA) [Orgel]",
+"wrapperType": "track"
+}
+],
 "applesr:If I Didn't Have You Monsters, Inc.": [
 {
 "artistName": "Makiko Hirohashi",
@@ -142845,6 +142941,220 @@
 "collectionName": "Narcos Theme - Single",
 "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/71/59/3a715940-08a2-96e7-2927-26a15ec90a4c/mzaf_137842325913052314.plus.aac.p.m4a",
 "trackName": "Narcos Theme",
+"wrapperType": "track"
+}
+],
+"applesr:Naruto Shippuden": [
+{
+"artistName": "Miura Jam",
+"collectionName": "Blue Bird (From \"Naruto Shippuden\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/5b/05/fe5b0568-080c-0b33-9117-6a28b145e7d6/mzaf_500796407065650732.plus.aac.p.m4a",
+"trackName": "Blue Bird (From \"Naruto Shippuden\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Amy B",
+"collectionName": "Naruto Shippuden - Opening 16  Silhouette - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/39/9a/aa399ada-37b3-22c5-d118-b595454a752d/mzaf_10383695742492988785.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden - Opening 16  Silhouette",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "Naruto Shippuden - Main Theme - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/1d/53/171d5323-5dbf-878d-9836-a7730becb44c/mzaf_5531738548437496740.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden - Main Theme",
+"wrapperType": "track"
+},
+{
+"artistName": "Dimension Anime",
+"collectionName": "Classic Legends / Openings",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/c7/12/6ec71226-172b-7a37-5be3-4e7a1a539bb4/mzaf_1898303105856661816.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden (Opening 3  Blue Bird)",
+"wrapperType": "track"
+},
+{
+"artistName": "Atakan75",
+"collectionName": "Naruto Shippuden - Despair - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/30/1d/bc/301dbce9-3501-e32c-6951-add0ed3fcfc3/mzaf_15020630750366050852.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden - Despair",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "The Anime Collection Volume Two",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/e5/0c/cce50c2c-82de-7928-bb29-b82e2cf570f9/mzaf_6865758895088493772.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden (2007) - Girei (Pain's Theme)",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "The Anime Collection Volume One",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/e9/bb/d6e9bbeb-e932-e89a-0dbd-3f53802b837f/mzaf_5652113079035557887.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden (2007) - Shippuden",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "The Anime Collection Volume One",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/5f/d1/c45fd1ef-5dea-0709-496e-b3e5ff36a232/mzaf_17668919492486693167.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden (2007) - My Name (Uchiha Itachi)",
+"wrapperType": "track"
+},
+{
+"artistName": "Yasuharu Takanashi",
+"collectionName": "NARUTO SHIPPUDEN ORIGINAL SOUNDTRACK",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/5a/2f/775a2f7d-3d12-414d-c7e2-1b6ceab990c7/mzaf_5002427982845473177.plus.aac.p.m4a",
+"trackName": "Shippuden",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "Naruto Shippuden - Akatsuki - Main Theme - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/38/e0/0838e040-c19a-742f-1b03-cec4535518b8/mzaf_444241952051649234.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden - Akatsuki - Main Theme",
+"wrapperType": "track"
+},
+{
+"artistName": "Rifti Beats, Trap Music Now & Dance Music Now",
+"collectionName": "ANIME GYM MUSIC",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/25/dd/f625dd5d-30cd-e0bd-4ce2-a164322cfc20/mzaf_17424692267274024500.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden - Hyouhaku (Sasuke's Theme)",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "Naruto Shippuden - My Name - Uchiha Itachi - Main Theme - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/f6/2c/e7f62ca3-698b-7850-b8f5-e9dd338009ab/mzaf_3666574490609706333.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden - My Name - Uchiha Itachi - Main Theme",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "The Anime Collection Volume Two",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/33/9d/7c339d41-941b-98f0-50a1-223afefbb868/mzaf_4281086184529701975.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden (2007) - Akatsuki",
+"wrapperType": "track"
+},
+{
+"artistName": "PianoDeuss",
+"collectionName": "Naruto Shippuden (Original Soundtrack Medley) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/24/a8/3d/24a83de8-fd03-b60c-b8fc-1a4aba16ee0c/mzaf_2905406680910482712.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden (Original Soundtrack Medley)",
+"wrapperType": "track"
+},
+{
+"artistName": "Vincent Moretto",
+"collectionName": "Naruto Shippuden - Reverse Situation (Metal Remix)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ba/10/b6/ba10b6b9-51f7-8cee-6a8a-940f431a9df2/mzaf_16576623512025301097.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden - Reverse Situation (Metal Remix)",
+"wrapperType": "track"
+}
+],
+"applesr:Naruto Shippuden Gintama": [
+{
+"artistName": "RMaster",
+"collectionName": "Anime Character Theme Songs",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/b5/ce/dfb5ce7e-70ea-55a9-e234-8613e2fc148d/mzaf_5936372221187382287.plus.aac.p.m4a",
+"trackName": "Girei: Pain's Theme Song (From \"Naruto Shippuden\") [Deep Mix]",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "Girei (Pains Theme) [From Naruto Shippuden]",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/ee/1e/9eee1e30-c10b-36e6-b385-abbaf8f3c9c8/mzaf_11260951704763321868.plus.aac.p.m4a",
+"trackName": "Girei (Pains Theme) [From Naruto Shippuden]",
+"wrapperType": "track"
+},
+{
+"artistName": "Geek Music",
+"collectionName": "The Anime Collection Volume Two",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/e5/0c/cce50c2c-82de-7928-bb29-b82e2cf570f9/mzaf_6865758895088493772.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden (2007) - Girei (Pain's Theme)",
+"wrapperType": "track"
+},
+{
+"artistName": "Miura Jam",
+"collectionName": "Blue Bird (From \"Naruto Shippuden\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/5b/05/fe5b0568-080c-0b33-9117-6a28b145e7d6/mzaf_500796407065650732.plus.aac.p.m4a",
+"trackName": "Blue Bird (From \"Naruto Shippuden\")",
+"wrapperType": "track"
+},
+{
+"artistName": "TrigerPro",
+"collectionName": "Girei - Pain's Theme (From \"Naruto Shippuden\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/90/6c/4c906ce1-5868-e360-dbcf-06cb5b6af827/mzaf_1980976756313221777.plus.aac.p.m4a",
+"trackName": "Girei - Pain's Theme (From \"Naruto Shippuden\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Lullaby Baby Geek",
+"collectionName": "Girei (Pain's Theme) From [\"Naruto Shippuden\"] [Lullaby Version] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/c6/56/e1c65691-660e-9b6b-45bd-30952bd965ce/mzaf_16966032838063594146.plus.aac.p.m4a",
+"trackName": "Girei (Pain's Theme) From [\"Naruto Shippuden\"] [Lullaby Version]",
+"wrapperType": "track"
+},
+{
+"artistName": "Feora",
+"collectionName": "Girei (Pain's Theme) - Naruto Shippuden (Trap) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/53/b5/8553b500-4a8a-ccb8-618d-4a5a60859bb1/mzaf_12951220693425980114.plus.aac.p.m4a",
+"trackName": "Girei (Pain's Theme) - Naruto Shippuden (Trap)",
+"wrapperType": "track"
+},
+{
+"artistName": "Guitarrista de Atena",
+"collectionName": "Girei - Pain's Theme (From \"Naruto Shippuden) [Metal Version] [feat. Jayhan] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/69/92/05/69920572-6127-750f-24fd-8736dd374a43/mzaf_8263600515014792116.plus.aac.p.m4a",
+"trackName": "Girei - Pain's Theme (From \"Naruto Shippuden) [Metal Version] [feat. Jayhan]",
+"wrapperType": "track"
+},
+{
+"artistName": "Trap Geek",
+"collectionName": "Girei Pains Theme (From \"Naruto Shippuden\") [Trap Remix] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/86/a6/cd86a6d7-f797-1711-dd1d-0f9a6d882897/mzaf_4405860182078784443.plus.aac.p.m4a",
+"trackName": "Girei Pains Theme (From \"Naruto Shippuden\") [Trap Remix]",
+"wrapperType": "track"
+},
+{
+"artistName": "The Harmonicist",
+"collectionName": "Girei (From \"Naruto Shippuden\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/da/67/c6/da67c606-7c39-0606-337f-a33d753d85e4/mzaf_16498344201853017706.plus.aac.p.m4a",
+"trackName": "Girei (From \"Naruto Shippuden\")",
+"wrapperType": "track"
+},
+{
+"artistName": "The Tavern",
+"collectionName": "Girei (From \"Naruto Shippuden\") [Instrumental] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ed/15/26/ed152617-9b54-6879-cec1-60150c1c1c79/mzaf_12906694862779826748.plus.aac.p.m4a",
+"trackName": "Girei (From \"Naruto Shippuden\") [Instrumental]",
+"wrapperType": "track"
+},
+{
+"artistName": "Minijau",
+"collectionName": "Girei (From \"Naruto Shippuden\") [Instrumental] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/9e/9d/089e9d18-824d-5b64-1a83-3450a88a1659/mzaf_5292061863938708756.plus.aac.p.m4a",
+"trackName": "Girei (From \"Naruto Shippuden\") [Instrumental]",
+"wrapperType": "track"
+},
+{
+"artistName": "Emily Friend Cai",
+"collectionName": "Girei (Pain's Theme) [Naruto: Shippuden] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/f2/c6/71f2c686-c519-0ed0-fec8-297317a4ffff/mzaf_12999751860684796048.plus.aac.p.m4a",
+"trackName": "Girei (Pain's Theme) [Naruto: Shippuden]",
+"wrapperType": "track"
+},
+{
+"artistName": "Yasuharu Takanashi",
+"collectionName": "NARUTO SHIPPUDEN ORIGINAL SOUNDTRACK",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/5a/2f/775a2f7d-3d12-414d-c7e2-1b6ceab990c7/mzaf_5002427982845473177.plus.aac.p.m4a",
+"trackName": "Shippuden",
+"wrapperType": "track"
+},
+{
+"artistName": "Amy B",
+"collectionName": "Naruto Shippuden - Opening 16  Silhouette - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/39/9a/aa399ada-37b3-22c5-d118-b595454a752d/mzaf_10383695742492988785.plus.aac.p.m4a",
+"trackName": "Naruto Shippuden - Opening 16  Silhouette",
 "wrapperType": "track"
 }
 ],
@@ -240803,6 +241113,122 @@
 "wrapperType": "track"
 }
 ],
+"applesr:Watarirouka Hashiritai": [
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Kanpeki Guu No Ne",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/45/89/de45890a-367a-84f6-d170-b28c68cfa834/mzaf_7071605275405350128.plus.aac.p.m4a",
+"trackName": "完璧ぐ~のね",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Hatsukoi Dash - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/ca/ff/bdcafffd-e7f4-0535-e8d1-8b692e489fce/mzaf_4233129171507999963.plus.aac.p.m4a",
+"trackName": "Aoi Mirai",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Yaruki Hanabi",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/fd/fd/a3fdfd63-baf9-88e8-d1cc-6357d73cf957/mzaf_2859414181699720237.plus.aac.p.m4a",
+"trackName": "Yaruki Hanabi",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Rouka wa Hashiruna!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6d/fc/bf/6dfcbfec-f196-7347-dd32-fe75e68d4056/mzaf_3492821985763476212.plus.aac.p.m4a",
+"trackName": "Nekodamashi",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Seisyun no Flag - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/89/b4/6c89b405-6d3f-cf8e-7f2a-2194ab2cab57/mzaf_4493231730723394010.plus.aac.p.m4a",
+"trackName": "Seisyun no Flag",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Rouka wa Hashiruna!",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/52/fc/e8/52fce890-d90c-e092-05b8-66c7b22201b7/mzaf_14922310774739305710.plus.aac.p.m4a",
+"trackName": "完璧ぐ~のね",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Seisyun no Flag - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/c6/3e/56c63e3b-6fbd-69ef-4639-feea36178c6d/mzaf_17748748068671614346.plus.aac.p.m4a",
+"trackName": "Nantai Renai Kuragekko",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Kanpeki Guu No Ne",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/9a/86/3b9a8603-b8a6-5499-7cbf-4a45f4ade015/mzaf_15591377218907575441.plus.aac.p.m4a",
+"trackName": "Bouken Etc.",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Gyu",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/7d/54/a77d5447-0197-44bd-7223-1473ea66da20/mzaf_15311138129212367790.plus.aac.p.m4a",
+"trackName": "Gyu",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Yaruki Hanabi",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/45/68/d1456803-3636-c3fb-113c-a143a81bc253/mzaf_8626621972741036305.plus.aac.p.m4a",
+"trackName": "Shiroi Tulip",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Akkanbee Bashi (First Edition A)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/b3/b1/3eb3b1ff-daae-4009-05b3-71955a749909/mzaf_2945230025685565983.plus.aac.p.m4a",
+"trackName": "Yasashiku Sasete/Uta: Mayu Watanabe",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Hatsukoi Dash - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2f/88/bd/2f88bdac-12cc-a1e4-9b38-4b92145e949e/mzaf_8267955123126918107.plus.aac.p.m4a",
+"trackName": "Hatsukoi Dash",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Kanpeki Guu No Ne",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/0e/c2/770ec294-b3eb-0c24-b4d3-82f1e7cca81d/mzaf_18286027696389806192.plus.aac.p.m4a",
+"trackName": "完璧ぐ~のね (Instrumental)",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Kanpeki Guu No Ne",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/1e/77/b81e7701-1f03-2803-3b4d-387ef780c33f/mzaf_13914188323052532026.plus.aac.p.m4a",
+"trackName": "Kaze no Violin",
+"wrapperType": "track"
+},
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Tv Anime \"Fairy Tail\" Op & Ed Theme Songs Vol. 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/d1/94/04d1949e-314d-5f26-f4d5-264c1c3b6958/mzaf_7249836334532790620.plus.aac.p.m4a",
+"trackName": "Kanpeki Gu~No Ne",
+"wrapperType": "track"
+}
+],
+"applesr:Watarirouka Hashiritai Fairy Tail": [
+{
+"artistName": "Watarirouka Hashiritai",
+"collectionName": "Tv Anime \"Fairy Tail\" Op & Ed Theme Songs Vol. 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/d1/94/04d1949e-314d-5f26-f4d5-264c1c3b6958/mzaf_7249836334532790620.plus.aac.p.m4a",
+"trackName": "Kanpeki Gu~No Ne",
+"wrapperType": "track"
+}
+],
 "applesr:Waving Through a Window Dear Evan Hansen": [
 {
 "artistName": "Ben Platt & Original Broadway Cast of Dear Evan Hansen",
@@ -273555,6 +273981,18 @@
 "t": "蒼穹のファフナーEXODUS　OP風ＭＡＤ"
 }
 ],
+"yt:Fairy Tail ED 1 Kanpeki Gu no Ne Watanabe Mayu": [
+{
+"d": 111,
+"id": "S90lw_6s5uI",
+"t": "Watarirouka Hashiritai - Kanpeki Gu~no ne (TV Size) +HD FC"
+},
+{
+"d": 105,
+"id": "BWCDkOYfLeM",
+"t": "Star⭐Cluster  Watarirouka Hashiritai 7  Kanpeki Gu No Ne"
+}
+],
 "yt:Fairy Tail Ending 1 creditless": [
 {
 "d": 93,
@@ -276090,6 +276528,23 @@
 "d": 178,
 "id": "_bIUY-t4CoA",
 "t": "Classic TV Theme: Gilmore Girls (Full Stereo)"
+}
+],
+"yt:Gintama ED 1 Fuwari Fuwari": [
+{
+"d": 100,
+"id": "zCjW8qc1aGo",
+"t": "Naruto Shippuden - Ending 12 | For You"
+},
+{
+"d": 90,
+"id": "TmvrbvDAZ7o",
+"t": "Yumeiro Patissiere Opening Season 1~ with lyrics : )"
+},
+{
+"d": 142,
+"id": "H2TzrTKI8lQ",
+"t": "Aggretsuko OTMGirls - Fuwa Fuwa (English)"
 }
 ],
 "yt:Gintama Ending 1 creditless": [
@@ -284426,6 +284881,13 @@
 "d": 93,
 "id": "BPWj_4RtKr0",
 "t": "Macross Opening Video • Original & Blu-ray Edition Comparison"
+}
+],
+"yt:Macross Delta OP Ikenai Borderline Walkure creditless": [
+{
+"d": 91,
+"id": "gb9RVUop9Mc",
+"t": "Macross Delta (AMV)「Ichido Dake no Koi nara」"
 }
 ],
 "yt:Macross Delta Opening 1 creditless": [
@@ -297746,6 +298208,28 @@
 "d": 351,
 "id": "QtkTrBs2RlQ",
 "t": "Ex Wives lyric video- Six the musical"
+}
+],
+"yt:Six the musical original cast Ex-Wives": [
+{
+"d": 221,
+"id": "egqqtAo8WSI",
+"t": "SIX The Musical | Tony Awards Performance"
+},
+{
+"d": 352,
+"id": "AgEJK6Vk8Ro",
+"t": "SIX the Musical - Ex Wives (from the Studio Cast Recording)"
+},
+{
+"d": 251,
+"id": "lPK_buSIBMw",
+"t": "Cast of Six Perform Ex-Wives and Six Broadway Musical Live Concert Performance September 2"
+},
+{
+"d": 349,
+"id": "Ah7UsnII6po",
+"t": "Six: The musical Ex-wives (Color Coded Lyrics)"
 }
 ],
 "yt:Skip and Loafer Opening 1 creditless": [
