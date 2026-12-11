@@ -484,7 +484,7 @@ const FMT = {
     standings: st => placesFrom(leagueOrder([...st.rec.keys()], st.rec, st.h2h), i => ({rec: `${st.rec[i].w}-${st.rec[i].l}`})),
   },
   groups: {
-    sizes: n => [8, 16, 32, 64, 128].filter(x => x <= n),
+    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x <= n),
     est: n => n / 4 * 6 + n / 2 - 1,
     init(n) {
       const G = n / 4, groups = Array.from({length: G}, (_, g) => [4 * g, 4 * g + 1, 4 * g + 2, 4 * g + 3]);
@@ -531,7 +531,7 @@ const FMT = {
     },
   },
   swiss: {
-    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x < n).concat(n >= 4 ? [n] : []),
+    sizes: n => [8, 16, 32, 64, 128, 256, 512, 1024].filter(x => x < n).concat(n >= 4 ? [n] : []),
     est: n => Math.ceil(Math.log2(n)) * Math.floor(n / 2),
     init(n) { const st = {R: Math.ceil(Math.log2(n)), round: 0, pos: 0, cur: [], rec: recOf(n), opp: Array.from({length: n}, () => []), bye: [], rnd: Array.from({length: n}, () => Math.random())}; FMT.swiss.make(st); return st; },
     buch: (st, i) => st.opp[i].reduce((a, o) => a + st.rec[o].w, 0),
@@ -560,7 +560,7 @@ const FMT = {
     },
   },
   double: {
-    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x < n).concat(n >= 4 ? [n] : []),
+    sizes: n => [8, 16, 32, 64, 128, 256, 512, 1024].filter(x => x < n).concat(n >= 4 ? [n] : []),
     est: n => 2 * n - 2,
     init(n) { const st = {W: [...Array(n).keys()], L: [], newL: [], out: [], wr: 0, lr: 0, last: "", batch: null, reset: false, champ: null, losses: Array(n).fill(0)}; FMT.double.build(st); return st; },
     build(st) {
@@ -605,7 +605,7 @@ const FMT = {
     },
   },
   koth: {
-    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x < n).concat(n >= 4 ? [n] : []),
+    sizes: n => [8, 16, 32, 64, 128, 256, 512, 1024].filter(x => x < n).concat(n >= 4 ? [n] : []),
     est: n => n - 1,
     init: n => ({champ: 0, queue: [...Array(n).keys()].slice(1), wins: Array(n).fill(0), out: [], best: 0, bestBy: null}),
     next: st => st.queue.length ? [st.champ, st.queue[0]] : null,
@@ -624,7 +624,7 @@ const FMT = {
     sideTag: (st, k) => k === 0 ? `Champ · ${st.wins[st.champ]} win${st.wins[st.champ] === 1 ? "" : "s"}` : "Challenger",
   },
   four: {
-    sizes: n => [8, 16, 32, 64, 128, 256].filter(x => x < n).concat(n >= 4 ? [n] : []),
+    sizes: n => [8, 16, 32, 64, 128, 256, 512, 1024].filter(x => x < n).concat(n >= 4 ? [n] : []),
     est: n => { let t = 0, len = n; while (len > 1) { const h = Math.ceil(len / 4); t += h; len = h; } return t; },
     init(n) { return {round: 0, heats: heatsOf([...Array(n).keys()]), pos: 0, win: [], out: [], n}; },
     next: st => st.pos < st.heats.length ? st.heats[st.pos] : null,
@@ -818,7 +818,7 @@ async function viewSetup(id) {
   const sizesFor = n => {
     if (FMT[mode]) return FMT[mode].sizes(n);
     const cap = mode === "rank" ? 64 : Infinity;
-    const s = [8, 16, 32, 64, 128, 256].filter(x => x < n && x <= cap);
+    const s = [8, 16, 32, 64, 128, 256, 512, 1024].filter(x => x < n && x <= cap);
     if (n <= cap && n >= 2) s.push(n);
     return s;
   };
