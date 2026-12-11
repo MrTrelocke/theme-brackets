@@ -232,7 +232,7 @@ Skip and Loafer|Skip to Loafer|OP1|r
 Azumanga Daioh|Azumanga Daioh|OP1|r
 Monogatari: Bakemonogatari|Bakemonogatari|OP4|r
 Gintama°|Gintama°|OP1|s
-Hellsing Ultimate|Hellsing|OP1|
+Hellsing|Hellsing|OP1||Hellsing 2001 anime opening Logos Naki World
 Space Dandy|Space☆Dandy|OP1|
 Kekkai Sensen|Kekkai Sensen|OP1|
 Death Parade|Death Parade|OP1|
@@ -301,7 +301,7 @@ Fruits Basket (2019)|Fruits Basket (2019)|ED1
 Beastars|Beastars|ED1
 Promised Neverland|Yakusoku no Neverland|ED1
 Psycho-Pass|Psycho-Pass|ED1
-Gintama|Gintama|ED1
+Gintama|Gintama|ED1||Gintama ending 1 Fuwari Fuwari Snowkel
 Made in Abyss|Made in Abyss|ED1
 """
 
@@ -1623,7 +1623,7 @@ YEARS = {
  "Komi Can't Communicate":2021,"Teasing Master Takagi-san":2018,"My Dress-Up Darling":2022,"Rascal Does Not Dream of Bunny Girl Senpai":2018,
  "Nisekoi":2014,"The Quintessential Quintuplets":2019,"Lovely Complex":2007,"Kimi ni Todoke":2009,"Non Non Biyori":2013,"Laid-Back Camp":2018,
  "Hyouka":2012,"Barakamon":2014,"Monthly Girls' Nozaki-kun":2014,"Wotakoi":2018,"Skip and Loafer":2023,"Azumanga Daioh":2002,
- "Monogatari: Bakemonogatari":2009,"Gintama°":2015,"Hellsing Ultimate":2001,"Space Dandy":2014,"Kekkai Sensen":2015,"Death Parade":2015,
+ "Monogatari: Bakemonogatari":2009,"Gintama°":2015,"Hellsing":2001,"Space Dandy":2014,"Kekkai Sensen":2015,"Death Parade":2015,
  "Naruto|OP1":2002,"Naruto|OP4":2004,"Naruto Shippuden|OP3":2008,"Naruto Shippuden|OP6":2009,"Naruto Shippuden|OP16":2014,
  "One Piece|OP1":1999,"One Piece|OP3":2001,"One Piece|OP11":2009,"One Piece|OP15":2011,"One Piece|OP24":2019,"Bleach|OP13":2010,
  "Black Clover|OP3":2018,"Black Clover|OP10":2020,
@@ -1644,8 +1644,10 @@ import content2 as _c2
 def _anime_lines(block):
     out = []
     for line in block.strip().splitlines():
-        d, slug, tags, year = [x.strip() for x in line.split("|")]
-        out.append(f"{d}|{d}|{slug}|{tags}")
+        parts = [x.strip() for x in line.split("|")]
+        d, slug, tags, year = parts[:4]
+        q = parts[4] if len(parts) > 4 else ""
+        out.append(f"{d}|{d}|{slug}|{tags}|{q}")
         if d not in YEARS:
             YEARS[d] = int(year)
     return "\n".join(out)

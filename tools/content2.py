@@ -6,11 +6,11 @@ YT lines:    Media - Title | optional search query
 ANIME_OPS_MORE = """
 Attack on Titan|OP2|s|2013
 Attack on Titan Season 3|OP1|s|2018
-Tokyo Ghoul √A|OP1||2015
+Tokyo Ghoul √A|OP1||2015|Tokyo Ghoul Root A opening Munou creditless
 Tokyo Ghoul:re|OP1||2018
 Demon Slayer: Swordsmith Village Arc|OP1|s|2023
 Demon Slayer: Hashira Training Arc|OP1|s|2024
-Spy x Family Season 2|OP1|r|2023
+Spy x Family Season 2|OP1|r|2023|Spy x Family season 2 opening Kura Kura Ado creditless
 Mob Psycho 100 III|OP1|s|2022
 One Punch Man Season 2|OP1|s|2019
 Steins;Gate 0|OP1||2018
@@ -168,7 +168,7 @@ Valvrave the Liberator|OP1|m|2013
 SSSS.Gridman|OP1|m|2018
 Fafner in the Azure|OP1|m|2004
 Genesis of Aquarion|OP1|m|2005
-Macross Delta|OP1|m|2016
+Macross Delta|OP1|m|2016|Macross Delta opening Ikenai Borderline Walkure
 Macross 7|OP1|m|1994
 Lupin the Third Part II|OP1||1977
 Galaxy Express 999|OP1||1978
@@ -177,7 +177,7 @@ City Hunter|OP1||1987
 Fist of the North Star|OP1|s|1984
 Saint Seiya|OP1|s|1986
 Dr. Slump|OP1||1981
-Touch|OP1|p|1985
+Touch|OP1|p|1985|Touch 1985 anime opening Yoshimi Iwasaki
 Kimagure Orange Road|OP1|r|1987
 Ranma ½|OP1|r|1989
 Urusei Yatsura|OP1|r|1981
@@ -193,15 +193,15 @@ Fushigi Yuugi|OP1||1995
 """
 
 ANIME_EDS_MORE = """
-FLCL|ED1||2000
+FLCL|ED1||2000|FLCL ending Ride on Shooting Star the pillows
 Ergo Proxy|ED1||2006
 Death Note|ED2|s|2006
 Jujutsu Kaisen|ED2|s|2020
-Jujutsu Kaisen Season 2|ED1|s|2023
+Jujutsu Kaisen Season 2|ED1|s|2023|Jujutsu Kaisen season 2 ending Akari Soushi Sakiyama
 Demon Slayer: Entertainment District Arc|ED1|s|2021
 Spy x Family|ED2|r|2022
-Kaguya-sama: Love Is War Season 2|ED1|r|2020
-Kaguya-sama: Love Is War Ultra Romantic|ED1|r|2022
+Kaguya-sama: Love Is War Season 2|ED1|r|2020|Kaguya-sama wa Kokurasetai season 2 ending creditless
+Kaguya-sama: Love Is War Ultra Romantic|ED1|r|2022|Kaguya-sama Ultra Romantic ending creditless
 Clannad After Story|ED1|r|2008
 Dragon Ball GT|ED1|s|1996
 Rurouni Kenshin|ED1|s|1996
@@ -237,7 +237,7 @@ Blue Lock|ED1|p|2022
 Megalobox|ED1|p|2018
 Assassination Classroom|ED1|s|2015
 Ouran High School Host Club|ED1|r|2006
-Fairy Tail|ED1|s|2009
+Fairy Tail|ED1|s|2009|Fairy Tail ending 1 Kanpeki Gu no Ne
 Soul Eater|ED1|s|2008
 Blue Exorcist|ED1|s|2011
 D.Gray-man|ED1|s|2006
@@ -591,7 +591,7 @@ Dear Evan Hansen - You Will Be Found
 Hadestown - Wait for Me
 Hadestown - Way Down Hadestown
 Six - Six
-Six - Ex-Wives
+Six - Ex-Wives | Six the musical Ex-Wives
 Heathers - Candy Store
 Heathers - Seventeen
 Be More Chill - Michael in the Bathroom
