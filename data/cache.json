@@ -73,6 +73,7 @@
 "apple:anime|GTO|Great Teacher Onizuka": false,
 "apple:anime|Gamushara|Boruto: Naruto Next Generations": false,
 "apple:anime|Giri Giri|Kaguya-sama: Love Is War Ultra Romantic": false,
+"apple:anime|Go Cry Go|Overlord II": false,
 "apple:anime|Go EXCEED!!|Ace of Diamond": {
 "a": "Tom-H@ck",
 "c": "TV Anime \"Ace of Diamond\" (O×T Complete Songs)",
@@ -114,6 +115,7 @@
 "apple:anime|Lyrics|Code Geass": false,
 "apple:anime|Lyrics|Darling in the Franxx": false,
 "apple:anime|MASHLE: MAGIC AND MUSCLES|Mashle Season 2": false,
+"apple:anime|Macross Triangle Frontier      ★Lets Play ＰＳＰ|Macross Frontier": false,
 "apple:anime|Makafushigi Adventure|Dragon Ball": false,
 "apple:anime|Masshiro|Ascendance of a Bookworm": false,
 "apple:anime|Melissa|Fullmetal Alchemist (2003)": {
@@ -122,6 +124,7 @@
 "t": "Melissa",
 "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/50/f8/7950f886-591b-ad9f-2a24-d8c4461b2cae/mzaf_18244403483303639723.plus.aac.p.m4a"
 },
+"apple:anime|Minori Chihara|Violet Evergarden": false,
 "apple:anime|Mobile Suit Gundam W|Mobile Suit Gundam Wing": false,
 "apple:anime|Monster without a name|Psycho-Pass": false,
 "apple:anime|Mune ga Doki Doki|Detective Conan": false,
@@ -136,6 +139,7 @@
 "apple:anime|PAINT|One Piece": false,
 "apple:anime|Paradisus|Re:Zero": false,
 "apple:anime|Part 1|Bleach: Thousand-Year Blood War": false,
+"apple:anime|Part 3|Bleach: Thousand-Year Blood War": false,
 "apple:anime|Passionate Spectrum|The Seven Deadly Sins": false,
 "apple:anime|Phoenix|Haikyu!! To the Top": false,
 "apple:anime|Pray|Gintama": false,
@@ -157,6 +161,7 @@
 "apple:anime|Ren'ai Circulation|Monogatari: Bakemonogatari": false,
 "apple:anime|Resonance|Soul Eater": false,
 "apple:anime|Rolling Star by YUI|Bleach": false,
+"apple:anime|R★O★C★K★S|Naruto": false,
 "apple:anime|S1   Better Colors|Sword Art Online": false,
 "apple:anime|SHINE! GIRLS|K-On!": false,
 "apple:anime|SHINY DAYS|Laid-Back Camp": {
@@ -59275,6 +59280,199 @@
 "wrapperType": "track"
 }
 ],
+"applesr:Go Cry Go": [
+{
+"artistName": "OxT",
+"collectionName": "Hello New World",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/f2/2d/68f22dde-c16e-3019-2c3d-72d1c01f1ffc/mzaf_7828264891034984529.plus.aac.p.m4a",
+"trackName": "GO CRY GO",
+"wrapperType": "track"
+},
+{
+"artistName": "PelleK",
+"collectionName": "All Overlord Openings - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5e/9a/56/5e9a5687-297c-2f89-4809-309ab02002ae/mzaf_14372124257216095697.plus.aac.p.m4a",
+"trackName": "Go Cry Go (From \"Overlord\")",
+"wrapperType": "track"
+},
+{
+"artistName": "NateWantsToBattle",
+"collectionName": "Go Cry Go - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/95/22/c7/9522c7ce-139d-8fec-7398-43ff97b0bc21/mzaf_17710397047092604616.plus.aac.p.m4a",
+"trackName": "Go Cry Go",
+"wrapperType": "track"
+},
+{
+"artistName": "Masaki",
+"collectionName": "Netsuretsu! Anison Spirits the BEST - Cover Music Selection - TV Anime Series Overlord II - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/e3/24/a9e32446-9e16-5cd2-e79e-9d18f13b0919/mzaf_5310435614338586843.plus.aac.p.m4a",
+"trackName": "GO CRY GO (OP)",
+"wrapperType": "track"
+},
+{
+"artistName": "Mattyyym",
+"collectionName": "Go Cry Go (Overlord) [feat. Romi] - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/8c/02/838c02f4-b81e-b891-5935-dc72e395a4a0/mzaf_13474284169674378008.plus.aac.p.m4a",
+"trackName": "Go Cry Go (Overlord) [feat. Romi]",
+"wrapperType": "track"
+},
+{
+"artistName": "PelleK",
+"collectionName": "Evolution of Anime Openings",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/75/9a/9b759a7d-f0e3-8a34-7903-b879c49c027c/mzaf_13174114969399537185.plus.aac.p.m4a",
+"trackName": "Go Cry Go (From \"Overlord\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Shayne Orok",
+"collectionName": "GO CRY GO (Overlord II) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/db/0d/d7db0d05-ce22-8bfb-20cf-9b47b9dea6fe/mzaf_8911988430722948443.plus.aac.p.m4a",
+"trackName": "GO CRY GO (Overlord II)",
+"wrapperType": "track"
+},
+{
+"artistName": "Miura Jam",
+"collectionName": "Go Cry Go - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/e1/84/bbe1847b-9956-3793-1852-4ccaad56593e/mzaf_7235897520243053726.plus.aac.p.m4a",
+"trackName": "Go Cry Go",
+"wrapperType": "track"
+},
+{
+"artistName": "OxT",
+"collectionName": "TVアニメ「オーバーロードII」オープニングテーマ「GO CRY GO」 - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/15/8c/af/158cafba-b284-9014-a68b-b59a44cdc65a/mzaf_4429068157746787964.plus.aac.p.m4a",
+"trackName": "GO CRY GO",
+"wrapperType": "track"
+},
+{
+"artistName": "Fonzi M",
+"collectionName": "Anime Piano Music Collection in Winter, Vol. 2 - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/ef/ef/beefef1d-7b78-f6aa-1e26-b008d00f844a/mzaf_11643043450157988861.plus.aac.p.m4a",
+"trackName": "GO CRY GO (From \"Overlord Season 2\") [Opening]",
+"wrapperType": "track"
+},
+{
+"artistName": "Cole Staggs",
+"collectionName": "Go Cry Go - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/46/78/7f4678a5-2a69-0dc1-8010-f3080abf69fc/mzaf_10167320146162474464.plus.aac.p.m4a",
+"trackName": "Go Cry Go",
+"wrapperType": "track"
+},
+{
+"artistName": "Miura Jam",
+"collectionName": "Go Cry Go (Overlord II) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/ba/b9/abbab993-ce98-bc3b-13fb-cc3c7d97b157/mzaf_391673390596929333.plus.aac.p.m4a",
+"trackName": "Go Cry Go (Overlord II)",
+"wrapperType": "track"
+},
+{
+"artistName": "Jackie-O",
+"collectionName": "Go Cry Go (Из т/с \"Overlord\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/d4/7b/70d47b05-eed1-2e98-0b35-84f0f3138cff/mzaf_13105575825902733703.plus.aac.p.m4a",
+"trackName": "Go Cry Go (Из т/с \"Overlord\")",
+"wrapperType": "track"
+},
+{
+"artistName": "PelleK",
+"collectionName": "Covers, Vol. 30",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/ca/15/c8ca15c1-e9fe-9e18-4ca2-1111a390114b/mzaf_16308990096821454125.plus.aac.p.m4a",
+"trackName": "Go Cry Go",
+"wrapperType": "track"
+},
+{
+"artistName": "OxT",
+"collectionName": "「Overlord」10th Anniversary Ultimate Sound Album",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/6f/77/366f7767-b287-76d9-8283-0ea1efd61ec5/mzaf_6021070324212123605.plus.aac.p.m4a",
+"trackName": "Go Cry Go",
+"wrapperType": "track"
+}
+],
+"applesr:Go Cry Go Overlord II": [
+{
+"artistName": "Romix",
+"collectionName": "Aniromix, Vol. 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/cf/57/09/cf57098d-38b8-4d57-fde8-9011c8ed3503/mzaf_15620680501649807260.plus.aac.p.m4a",
+"trackName": "Go Cry Go \"Overlord II\"",
+"wrapperType": "track"
+},
+{
+"artistName": "HelloROMIX",
+"collectionName": "Aniromix Vol.1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a1/5c/bb/a15cbbf2-1395-0cb0-cd9d-e290d6e060a7/mzaf_17350189896779080138.plus.aac.p.m4a",
+"trackName": "Go Cry Go \"Overlord II\"",
+"wrapperType": "track"
+},
+{
+"artistName": "Shayne Orok",
+"collectionName": "GO CRY GO (Overlord II) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/db/0d/d7db0d05-ce22-8bfb-20cf-9b47b9dea6fe/mzaf_8911988430722948443.plus.aac.p.m4a",
+"trackName": "GO CRY GO (Overlord II)",
+"wrapperType": "track"
+},
+{
+"artistName": "Miura Jam",
+"collectionName": "Go Cry Go (Overlord II) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/ba/b9/abbab993-ce98-bc3b-13fb-cc3c7d97b157/mzaf_391673390596929333.plus.aac.p.m4a",
+"trackName": "Go Cry Go (Overlord II)",
+"wrapperType": "track"
+},
+{
+"artistName": "Masaki",
+"collectionName": "Netsuretsu! Anison Spirits the BEST - Cover Music Selection - TV Anime Series Overlord II - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/e3/24/a9e32446-9e16-5cd2-e79e-9d18f13b0919/mzaf_5310435614338586843.plus.aac.p.m4a",
+"trackName": "GO CRY GO (OP)",
+"wrapperType": "track"
+},
+{
+"artistName": "HelloROMIX",
+"collectionName": "Go Cry Go \"Overlord II\" - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/54/d6/2d/54d62d6f-4e6f-f96c-3c85-0b8497960d7f/mzaf_13964123731721969786.plus.aac.p.m4a",
+"trackName": "Go Cry Go \"Overlord II\"",
+"wrapperType": "track"
+},
+{
+"artistName": "Amy B",
+"collectionName": "Overlord II Opening Go Cry Go - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/a5/36/cfa536a2-263f-b70d-e66e-74d19730b6f8/mzaf_11973570330993285025.plus.aac.p.m4a",
+"trackName": "Overlord II Opening Go Cry Go",
+"wrapperType": "track"
+},
+{
+"artistName": "Masaki",
+"collectionName": "Netsuretsu! Anison Spirits ULTIMATE Cover Series 2019 Japan Animesong Collection vol.57",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cb/b9/8d/cbb98d99-8fc3-cc04-709f-24350d74f45c/mzaf_2766084158215450472.plus.aac.p.m4a",
+"trackName": "GO CRY GO (Overlord II)",
+"wrapperType": "track"
+},
+{
+"artistName": "Masaki",
+"collectionName": "Netsuretsu! Anison Spirits ULTIMATE Cover Series 2019 Japan Animesong Collection mini, Vol. 12 - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/29/90/75/299075eb-2a68-0132-84cc-eea7c0b33319/mzaf_4058366452769389200.plus.aac.p.m4a",
+"trackName": "GO CRY GO (Overlord II)",
+"wrapperType": "track"
+},
+{
+"artistName": "Fonzi M",
+"collectionName": "Anime Piano Music Collection in Winter, Vol. 2 - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/ef/ef/beefef1d-7b78-f6aa-1e26-b008d00f844a/mzaf_11643043450157988861.plus.aac.p.m4a",
+"trackName": "GO CRY GO (From \"Overlord Season 2\") [Opening]",
+"wrapperType": "track"
+},
+{
+"artistName": "Shayne Orok",
+"collectionName": "GO CRY GO (Overlord II) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/ba/05/90ba0513-935d-b113-7648-78d9d76cb0a9/mzaf_11783742327757013185.plus.aac.p.m4a",
+"trackName": "GO CRY GO (Overlord II)",
+"wrapperType": "track"
+},
+{
+"artistName": "Rolelush",
+"collectionName": "Anime and Game on Piano",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/80/70/118070bc-bf2c-2937-bc08-f6dc04979f82/mzaf_13329412628918585352.plus.aac.p.m4a",
+"trackName": "Go Cry Go (Opening from the Anime \"Overlord\" Season 2)",
+"wrapperType": "track"
+}
+],
 "applesr:Go EXCEED!! Ace of Diamond": [
 {
 "artistName": "Tom-H@ck",
@@ -86268,6 +86466,8 @@
 "wrapperType": "track"
 }
 ],
+"applesr:Macross Triangle Frontier      ★Lets Play ＰＳＰ": [],
+"applesr:Macross Triangle Frontier      ★Lets Play ＰＳＰ Macross Frontier": [],
 "applesr:Magical DoReMi theme": [
 {
 "artistName": "Micah Blue",
@@ -94653,6 +94853,150 @@
 "collectionName": "Soli Film Hits",
 "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dd/83/11/dd83111e-9749-bb33-f537-3b1057c0ade6/mzaf_9900450866570004222.plus.aac.p.m4a",
 "trackName": "Pocahontas - Selection",
+"wrapperType": "track"
+}
+],
+"applesr:Minori Chihara": [
+{
+"artistName": "Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN: Automemories",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/5a/f3/0c5af3a5-5b7e-05fd-5556-d917e413d97c/mzaf_1120643525186381968.plus.aac.p.m4a",
+"trackName": "Michishirube (Short Size)",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN: Echo Through Eternity",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/d6/e0/7ed6e03f-b17f-17fd-fe1b-6b4c11e03c6f/mzaf_16473894173615832656.plus.aac.p.m4a",
+"trackName": "Michishirube (Movie Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN VOCAL ALBUM Song letters",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/9e/8f/669e8f52-7025-25c1-1e4e-61beb5148c31/mzaf_8768018655713528002.plus.aac.p.m4a",
+"trackName": "Michishirube",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "Yasashii Bokyaku - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/0d/e9/130de92e-a2d5-fd21-ccd6-1fcdf1337acd/mzaf_4620433001218477249.plus.aac.p.m4a",
+"trackName": "Yasashii Bokyaku",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "Michishirube - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/39/76/04397635-0faa-4acb-7b08-7d97de75ee82/mzaf_4273148357696746278.plus.aac.p.m4a",
+"trackName": "Michishirube",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "Amy - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/2a/5c/be2a5c8b-fd33-5764-284a-a64d25e9ac9f/mzaf_16245422101830121600.plus.aac.p.m4a",
+"trackName": "Amy",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "Arigatou, Daisuki - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/39/3f/ee393fd6-a2c8-9f10-7b62-0ff077a5b33d/mzaf_18152239058111459043.plus.aac.p.m4a",
+"trackName": "Arigatou, Daisuki",
+"wrapperType": "track"
+},
+{
+"artistName": "Hirano Aya, Minori Chihara & Yuuko Gotou",
+"collectionName": "Hare Hare Yukai - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/c7/c8/06c7c863-6afc-4b98-f1da-cfec8da70529/mzaf_8345727392932827203.plus.aac.p.m4a",
+"trackName": "Hare Hare Yukai",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "Michishirube - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/c0/39/46c0391f-d3b3-87da-ffa4-2821f82d33a0/mzaf_9379767504952168818.plus.aac.p.m4a",
+"trackName": "Akogare wa Ryusei no you ni",
+"wrapperType": "track"
+},
+{
+"artistName": "TRUE & Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN VOCAL ALBUM Song letters",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/03/7f/d2037f72-e048-abd4-5a2f-0cb2a58f9066/mzaf_809490245997647629.plus.aac.p.m4a",
+"trackName": "Lost child",
+"wrapperType": "track"
+},
+{
+"artistName": "Hirano Aya, Minori Chihara & Yuuko Gotou",
+"collectionName": "Suzumiya Haruhi no Kanso: Complete Soundtrack",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/3e/3c/373e3cc5-e98f-2676-7365-9e897b0ea09c/mzaf_15011263150961960222.plus.aac.p.m4a",
+"trackName": "Hare Hare Yukai",
+"wrapperType": "track"
+},
+{
+"artistName": "Hirano Aya, Minori Chihara & Yuuko Gotou",
+"collectionName": "The Memory of Haruhi Suzumiya",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/93/76/dd93769d-1457-ed64-0807-216f69c381a2/mzaf_7269936358323896015.plus.aac.p.m4a",
+"trackName": "Hare Hare Yukai",
+"wrapperType": "track"
+},
+{
+"artistName": "i☆Ris, Azumi Inoue, Wake Up, Girls!, Maaya Uchida, Akira Kushida, GRANRODEO, Isao Sasaki, Hiro Shimono, JAM Project, Konomi Suzuki, Kenichi Suzumura, Ayana Taketatsu, Minori Chihara, TRUE, Toshiyuki Toyonaga, Shoko Nakagawa, Wataru Hatano, Mitsuko Horie, Minami, Ichiro Mizuki, Suzuko Mimori, May'n & Chihiro Yonekura",
+"collectionName": "Tsubasa Wo Motsumono - Not an Angel Just a Dreamer - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/f2/f2/e5f2f2b2-5bf6-63e8-715f-f08e797b94a4/mzaf_15287113213474558427.plus.aac.p.m4a",
+"trackName": "Tsubasa Wo Motsumono - Not an Angel Just a Dreamer",
+"wrapperType": "track"
+},
+{
+"artistName": "i☆Ris, Azumi Inoue, Wake Up, Girls!, Maaya Uchida, Akira Kushida, GRANRODEO, Isao Sasaki, Hiro Shimono, JAM Project, Konomi Suzuki, Kenichi Suzumura, Ayana Taketatsu, Minori Chihara, TRUE, Toshiyuki Toyonaga, Shoko Nakagawa, Wataru Hatano, Mitsuko Horie, Minami, Ichiro Mizuki, Suzuko Mimori, May'n & Chihiro Yonekura",
+"collectionName": "Tsubasa Wo Motsumono - Not an Angel Just a Dreamer - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7e/c0/35/7ec03524-75d5-8706-1ecf-9d0f44e8a181/mzaf_7755295239510020268.plus.aac.p.m4a",
+"trackName": "Tsubasa Wo Motsumono - Not an Angel Just a Dreamer (Instrumental)",
+"wrapperType": "track"
+},
+{
+"artistName": "ASCA / 伊東健人 / 上杉真央・阿部寿世 (fripSide) / 内田真礼 / 大橋彩香 / 梶原岳人・島﨑信長・武内駿輔 (フラガリアメモリーズ) / 楠木ともり / She is Legend (XAI・鈴木このみ) / 芹澤優 / 茅原実里 / 早見沙織 / Who-ya (Who-ya Extended) / 羊宮妃那 (MyGO!!!!!)",
+"collectionName": "Stargazer - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/3c/33/cb3c338e-13c2-e29d-8176-01a838923a30/mzaf_1823042247923633552.plus.aac.p.m4a",
+"trackName": "Stargazer",
+"wrapperType": "track"
+}
+],
+"applesr:Minori Chihara Violet Evergarden": [
+{
+"artistName": "Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN: Echo Through Eternity",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/d6/e0/7ed6e03f-b17f-17fd-fe1b-6b4c11e03c6f/mzaf_16473894173615832656.plus.aac.p.m4a",
+"trackName": "Michishirube (Movie Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN VOCAL ALBUM Song letters",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/9e/8f/669e8f52-7025-25c1-1e4e-61beb5148c31/mzaf_8768018655713528002.plus.aac.p.m4a",
+"trackName": "Michishirube",
+"wrapperType": "track"
+},
+{
+"artistName": "TRUE & Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN VOCAL ALBUM Song letters",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/03/7f/d2037f72-e048-abd4-5a2f-0cb2a58f9066/mzaf_809490245997647629.plus.aac.p.m4a",
+"trackName": "Lost child",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN: Automemories",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/5a/f3/0c5af3a5-5b7e-05fd-5556-d917e413d97c/mzaf_1120643525186381968.plus.aac.p.m4a",
+"trackName": "Michishirube (Short Size)",
+"wrapperType": "track"
+},
+{
+"artistName": "Minori Chihara",
+"collectionName": "VIOLET EVERGARDEN VOCAL ALBUM Song letters",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/33/53/973353cf-99b2-b1c5-130b-fdf3baea1253/mzaf_2863242327305018612.plus.aac.p.m4a",
+"trackName": "Megami no Inori -Requiem-",
 "wrapperType": "track"
 }
 ],
@@ -106511,6 +106855,206 @@
 "wrapperType": "track"
 }
 ],
+"applesr:Part 3": [
+{
+"artistName": "Karuna Satori ASMR",
+"collectionName": "Karuna's Dream Center: Deep Tissue and Reiki Massage",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/3a/51/353a5129-dcd0-c5c2-b500-7ece3c22b2b7/mzaf_14727539417388467238.plus.aac.p.m4a",
+"trackName": "Part 3",
+"wrapperType": "track"
+},
+{
+"artistName": "Glenn Harrold",
+"collectionName": "Sleep Story - The Stars In the Night Sky",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/2f/f1/422ff1b9-eff8-9fb1-990c-8b453da32050/mzaf_10550303970627072402.plus.aac.p.m4a",
+"trackName": "Part 3 - Sleep Story - The Stars In the Night Sky",
+"wrapperType": "track"
+},
+{
+"artistName": "XXXTENTACION",
+"collectionName": "?",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/a8/11/74a81134-59c8-1e4d-5748-a1201374e891/mzaf_1519314684272844759.plus.aac.p.m4a",
+"trackName": "ALONE, PART 3",
+"wrapperType": "track"
+},
+{
+"artistName": "Volen Sentir",
+"collectionName": "Part 3 - Vdol Po Rechenke - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/aa/f7/89aaf7a4-bb6a-adb3-ccca-0a32a4972962/mzaf_3758197951759873720.plus.aac.p.m4a",
+"trackName": "Part 3 - Vdol Po Rechenke",
+"wrapperType": "track"
+},
+{
+"artistName": "Constance Demby",
+"collectionName": "Faces of the Christ",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/64/f6/87/64f68721-7141-94a5-b2b0-b4b6688ea190/mzaf_8496878971287972700.plus.aac.p.m4a",
+"trackName": "Part 3 - Faces of the Christ",
+"wrapperType": "track"
+},
+{
+"artistName": "Douglas Holmquist",
+"collectionName": "Smash Hit (Original Soundtrack)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/4e/43/154e4371-e90d-77c5-b57b-d85a07eabc17/mzaf_11581517554851438488.plus.aac.p.m4a",
+"trackName": "Part 3",
+"wrapperType": "track"
+},
+{
+"artistName": "Ezra Collective",
+"collectionName": "Here Because of Hope",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/3d/6b/fb3d6b51-59ef-8cb9-6e8a-f7aaee7f9846/mzaf_4769543607825192811.plus.aac.p.m4a",
+"trackName": "Part 3",
+"wrapperType": "track"
+},
+{
+"artistName": "The Dead Milkmen",
+"collectionName": "Metaphysical Graffiti",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/89/07/46890766-0964-a39c-4542-85e4d5b1da26/mzaf_2157560751296524245.plus.aac.p.m4a",
+"trackName": "Part 3",
+"wrapperType": "track"
+},
+{
+"artistName": "James Horner, Joshua Bell & Orchestra",
+"collectionName": "Iris (Music from the Motion Picture)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/d4/63/e4d463d4-7a7f-348d-c68c-f7bab8471105/mzaf_16481934351546629848.plus.aac.p.m4a",
+"trackName": "Part 3 (Instrumental)",
+"wrapperType": "track"
+},
+{
+"artistName": "Lustre",
+"collectionName": "The Ashes of Light",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ef/a6/b0/efa6b0c5-4dde-aa62-b486-01c693ffc869/mzaf_16986870516211713541.plus.aac.p.m4a",
+"trackName": "Part 3 (Like Music in the Night)",
+"wrapperType": "track"
+},
+{
+"artistName": "Karuna Satori ASMR",
+"collectionName": "Karuna's Dream Center: Building Your Dream",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/f2/b6/bef2b6e8-6a1e-61df-05b5-c4c7a1b7bd64/mzaf_4706382932696821806.plus.aac.p.m4a",
+"trackName": "Part 3",
+"wrapperType": "track"
+},
+{
+"artistName": "Theo Haber",
+"collectionName": "The Man From There",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/f7/18/0bf7180a-91b3-0c27-5e68-c8b0764a8a86/mzaf_2323478227210018796.plus.aac.p.m4a",
+"trackName": "Part 3",
+"wrapperType": "track"
+},
+{
+"artistName": "I Kill Giants",
+"collectionName": "I Kill Giants",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/81/7b/67817b23-403b-60bc-8162-9e018005e4c5/mzaf_1104049240506445637.plus.aac.p.m4a",
+"trackName": "Part 3",
+"wrapperType": "track"
+}
+],
+"applesr:Part 3 Bleach: Thousand-Year Blood War": [
+{
+"artistName": "Romix",
+"collectionName": "Scar \"Bleach: Thousand - Year Blood War\" - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/85/94/9a/85949a16-8e99-72ae-966f-7f2b2c372cc7/mzaf_2438995942248729056.plus.aac.p.m4a",
+"trackName": "Scar \"Bleach: Thousand - Year Blood War\"",
+"wrapperType": "track"
+},
+{
+"artistName": "HelloROMIX",
+"collectionName": "Scar \"Bleach: Thousand - Year Blood War\" - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f6/23/96/f62396c0-d5c6-6ab7-387d-b75c78c8cc24/mzaf_9218488498919463012.plus.aac.p.m4a",
+"trackName": "Scar \"Bleach: Thousand - Year Blood War\"",
+"wrapperType": "track"
+},
+{
+"artistName": "Miura Jam",
+"collectionName": "Scar (Bleach: Thousand-Year Blood War) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/74/fd/ff/74fdffe7-fbd3-4d5f-e9c7-6ddbd8cb4bab/mzaf_13235890934455247851.plus.aac.p.m4a",
+"trackName": "Scar (Bleach: Thousand-Year Blood War)",
+"wrapperType": "track"
+},
+{
+"artistName": "Save 'n Retry",
+"collectionName": "Bleach Thousand - Year Blood War  Stars (Tv Size) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8c/af/ea/8cafead4-764b-efa1-dff8-f995936a5273/mzaf_8609918990436173048.plus.aac.p.m4a",
+"trackName": "Bleach Thousand - Year Blood War  Stars (Tv Size)",
+"wrapperType": "track"
+},
+{
+"artistName": "Ron Rocker",
+"collectionName": "Bleach: Thousand Year Blood War - Scar - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6a/57/78/6a57780e-7e3b-732d-53bc-4779466eb280/mzaf_14774343402352004073.plus.aac.p.m4a",
+"trackName": "Bleach: Thousand Year Blood War - Scar",
+"wrapperType": "track"
+},
+{
+"artistName": "Alala",
+"collectionName": "Bleach: Thousand-Year Blood War - Eien「永遠」 (Epic Version)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/69/8f/e8/698fe8e4-9217-8677-96b4-19668e5d9360/mzaf_4006309256131436647.plus.aac.p.m4a",
+"trackName": "Bleach: Thousand-Year Blood War - Eien「永遠」 (Epic Version)",
+"wrapperType": "track"
+},
+{
+"artistName": "Kayou. Beats",
+"collectionName": "Scar (Bleach: Thousand - Year Blood War) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/9f/ac/17/9fac17c3-1238-0341-b73e-709b1e4160e9/mzaf_7188569221296624803.plus.aac.p.m4a",
+"trackName": "Scar (Bleach: Thousand - Year Blood War)",
+"wrapperType": "track"
+},
+{
+"artistName": "Dude's Cover",
+"collectionName": "Scar - Bleach: Thousand Year Blood War Opening Theme Cover (Tv Size) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/38/bf/4e/38bf4e32-6eac-7ad7-3d55-5526a6acdab2/mzaf_3252610062440081458.plus.aac.p.m4a",
+"trackName": "Scar - Bleach: Thousand Year Blood War Opening Theme Cover (Tv Size)",
+"wrapperType": "track"
+},
+{
+"artistName": "PianoPrinceOfAnime",
+"collectionName": "Bleach: Thousand - Year Blood War Collection",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e6/32/07/e6320720-452d-8294-bc0e-61aaaea3bcf6/mzaf_11268032184144890796.plus.aac.p.m4a",
+"trackName": "Scar (From \"Bleach: Thousand - Year Blood War\") [Opening Song]",
+"wrapperType": "track"
+},
+{
+"artistName": "Dima Lancaster",
+"collectionName": "Scar (From \"Bleach: Thousand - Year Blood War\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/08/98/33/08983301-efcd-4095-847d-915f9ccd4c94/mzaf_6864992621085643019.plus.aac.p.m4a",
+"trackName": "Scar (From \"Bleach: Thousand - Year Blood War\")",
+"wrapperType": "track"
+},
+{
+"artistName": "Save 'n Retry",
+"collectionName": "Scar (Bleach Thousand-Year Blood War Opening) (feat. F. Fournier) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c3/e3/57/c3e35730-d3d3-15a4-c466-09a5d0a4989d/mzaf_15978353999399526951.plus.aac.p.m4a",
+"trackName": "Scar (Bleach Thousand-Year Blood War Opening) (feat. F. Fournier)",
+"wrapperType": "track"
+},
+{
+"artistName": "Kayou. Beats",
+"collectionName": "Scar (Bleach: Thousand - Year Blood War - Slowed + Reverb) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6e/ae/1f/6eae1f1d-099e-6356-7435-072231f054c2/mzaf_5136950021679730474.plus.aac.p.m4a",
+"trackName": "Scar (Bleach: Thousand - Year Blood War - Slowed + Reverb)",
+"wrapperType": "track"
+},
+{
+"artistName": "Mark De Groot & Arnold02",
+"collectionName": "Scar (From \"Bleach: Thousand - Year Blood War\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b6/99/a8/b699a8db-41b2-7c6c-65c1-82d6ee800bcc/mzaf_7057316404574662423.plus.aac.p.m4a",
+"trackName": "Scar (From \"Bleach: Thousand - Year Blood War\")",
+"wrapperType": "track"
+},
+{
+"artistName": "jo0ji",
+"collectionName": "I-BULL - iburu - BLEACH: Thousand-Year Blood War - The Calamity - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/dd/c1/bcddc107-3127-87c2-e9ff-6b70cfec0b6e/mzaf_2758177856202619616.plus.aac.p.m4a",
+"trackName": "I-BULL - iburu",
+"wrapperType": "track"
+},
+{
+"artistName": "Calmadò",
+"collectionName": "Thousand Year Blood War (Bleach) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1f/05/96/1f059611-a6d8-afd0-7096-e15d1cf8b93f/mzaf_5601625041646242012.plus.aac.p.m4a",
+"trackName": "Thousand Year Blood War (Bleach)",
+"wrapperType": "track"
+}
+],
 "applesr:Part of Your World The Little Mermaid": [
 {
 "artistName": "Jodi Benson",
@@ -118107,6 +118651,185 @@
 "collectionName": "Cartoon TV Theme Songs (LoFi Edition)",
 "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/b0/aa/9fb0aa58-226e-57d0-793f-c74c8d72013b/mzaf_4796657978696735149.plus.aac.p.m4a",
 "trackName": "Rugrats Theme (Lofi Edit)",
+"wrapperType": "track"
+}
+],
+"applesr:R★O★C★K★S": [
+{
+"artistName": "The Isaacs",
+"collectionName": "Nature's Symphony in 432",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0b/85/c1/0b85c140-84f0-9906-fd67-7abe41e9cae6/mzaf_5310556298361954526.plus.aac.p.m4a",
+"trackName": "Rocks",
+"wrapperType": "track"
+},
+{
+"artistName": "Miura Jam",
+"collectionName": "R★O★C★K★S (Naruto) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ad/59/29ad5980-67b3-bbb5-de97-e593a990d992/mzaf_12169872088476536234.plus.aac.p.m4a",
+"trackName": "R★O★C★K★S (Naruto)",
+"wrapperType": "track"
+},
+{
+"artistName": "Primal Scream",
+"collectionName": "Give Out But Don't Give Up",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/eb/dd/91ebdd7a-f127-aa37-c76c-145ad81de4f5/mzaf_11684290144815529879.plus.aac.p.m4a",
+"trackName": "Rocks",
+"wrapperType": "track"
+},
+{
+"artistName": "Bic Curry Akatsuka",
+"collectionName": "Netsuretsu! Anison Spirits the Best - Cover Music Selection - TV Anime Series \"Naruto\", Vol. 1",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/52/e8/d352e8ef-f4cc-9c6f-5cce-dd9372014078/mzaf_6992083363432631347.plus.aac.p.m4a",
+"trackName": "R*O*C*K*S (ep.1-25)",
+"wrapperType": "track"
+},
+{
+"artistName": "Bic Curry Akatsuka",
+"collectionName": "Japan Animesong Collection, Vol. 22 (Anison・Japan)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/2d/d1/3a2dd1c4-dc02-f954-98c2-7d0c4d3c009c/mzaf_16063106162190707707.plus.aac.p.m4a",
+"trackName": "Rocks (from NARUTO)",
+"wrapperType": "track"
+},
+{
+"artistName": "Fionn Curran",
+"collectionName": "Rocks - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/0b/37/c60b3779-9dd4-f52b-d611-abc98f5df7ed/mzaf_2738823424185151028.plus.aac.p.m4a",
+"trackName": "Rocks",
+"wrapperType": "track"
+},
+{
+"artistName": "Team Akihabara",
+"collectionName": "Akihabara Nonstop Mix Vol.3",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e3/14/ec/e314ec29-c532-5406-0ef8-a2ef89d84332/mzaf_3842604593789736045.plus.aac.p.m4a",
+"trackName": "R★o★c★k★s/Rocks(나루토 오프닝)",
+"wrapperType": "track"
+},
+{
+"artistName": "The Rolling Stones",
+"collectionName": "Hot Rocks 1964-1971",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/a9/36/82a936f6-cc74-9df6-bf75-19c1483b8e5b/mzaf_1315194188082064730.plus.aac.p.m4a",
+"trackName": "Paint It Black",
+"wrapperType": "track"
+},
+{
+"artistName": "Bic Curry Akatsuka",
+"collectionName": "Japan Animesong Collection Special \"NARUTO Opening Collection\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/24/19/73241986-ca7a-a1ad-00c7-904fe5154cf0/mzaf_12826896139421029565.plus.aac.p.m4a",
+"trackName": "R*O*C*K*S (ep.1-25 OP)",
+"wrapperType": "track"
+},
+{
+"artistName": "Midland",
+"collectionName": "On the Rocks",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/3a/8c/cd3a8c74-3af4-9b77-d097-325926832a33/mzaf_5126268368614520192.plus.aac.p.m4a",
+"trackName": "Drinkin' Problem",
+"wrapperType": "track"
+},
+{
+"artistName": "KYT Music",
+"collectionName": "Naruto (LoFi)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/1b/cf/5b1bcfb5-c499-7bad-1566-2cfd2ec58903/mzaf_3539125164778708862.plus.aac.p.m4a",
+"trackName": "R★O★C★K★S (From \"Naruto Season 1\") [LoFi Cover]",
+"wrapperType": "track"
+},
+{
+"artistName": "Aerosmith",
+"collectionName": "Rocks",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ed/b6/c9edb634-08f3-2c15-548b-076277e9244f/mzaf_3616310524139843857.plus.aac.p.m4a",
+"trackName": "Back In the Saddle",
+"wrapperType": "track"
+},
+{
+"artistName": "Bic Curry Akatsuka",
+"collectionName": "Netsuretsu! Anison Spirits the Best - Cover Music Selection - TV Anime Series \"Naruto\", Vol. 3 - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/6c/e9/d86ce9f1-d48e-e9b9-ee24-d84c58b3dbd8/mzaf_3690835179296640159.plus.aac.p.m4a",
+"trackName": "R*O*C*K*S (ep.1)",
+"wrapperType": "track"
+},
+{
+"artistName": "Grupo Frontera",
+"collectionName": "GRUPO FRONTERA - LIVE FROM RED ROCKS (LIVE)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/cd/bd/6ecdbd8d-20e5-68f9-0d06-ef2560a6a522/mzaf_2091648341915584339.plus.aac.p.m4a",
+"trackName": "No Se Va (LIVE FROM RED ROCKS)",
+"wrapperType": "track"
+},
+{
+"artistName": "Grupo Frontera",
+"collectionName": "GRUPO FRONTERA - LIVE FROM RED ROCKS (LIVE)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/42/0d/47420d37-ab03-9236-a60b-022bc806529d/mzaf_3818880534209722957.plus.aac.p.m4a",
+"trackName": "OJITOS ROJOS (LIVE FROM RED ROCKS)",
+"wrapperType": "track"
+}
+],
+"applesr:R★O★C★K★S Naruto": [
+{
+"artistName": "Bic Curry Akatsuka",
+"collectionName": "Japan Animesong Collection, Vol. 22 (Anison・Japan)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/2d/d1/3a2dd1c4-dc02-f954-98c2-7d0c4d3c009c/mzaf_16063106162190707707.plus.aac.p.m4a",
+"trackName": "Rocks (from NARUTO)",
+"wrapperType": "track"
+},
+{
+"artistName": "Bic Curry Akatsuka",
+"collectionName": "Japan Animesong Collection Special \"NARUTO Opening Collection\"",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/24/19/73241986-ca7a-a1ad-00c7-904fe5154cf0/mzaf_12826896139421029565.plus.aac.p.m4a",
+"trackName": "R*O*C*K*S (ep.1-25 OP)",
+"wrapperType": "track"
+},
+{
+"artistName": "KYT Music",
+"collectionName": "Naruto (LoFi)",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/1b/cf/5b1bcfb5-c499-7bad-1566-2cfd2ec58903/mzaf_3539125164778708862.plus.aac.p.m4a",
+"trackName": "R★O★C★K★S (From \"Naruto Season 1\") [LoFi Cover]",
+"wrapperType": "track"
+},
+{
+"artistName": "Studio Megaane",
+"collectionName": "NARUTO 8bit vol.01",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/93/63/fd9363c1-1941-0956-c7ec-207df3afb6ce/mzaf_12869031245601821609.plus.aac.p.m4a",
+"trackName": "ROCKS/NARUTO",
+"wrapperType": "track"
+},
+{
+"artistName": "phelpschill",
+"collectionName": "R★O★C★K★S (Naruto) - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/48/3b/3f483bb2-1942-8251-a814-95549224e7a4/mzaf_10332079938089143537.plus.aac.p.m4a",
+"trackName": "R★O★C★K★S (Naruto)",
+"wrapperType": "track"
+},
+{
+"artistName": "Blasterjaxx & Timmy Trumpet",
+"collectionName": "Narco - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/bb/95/8ebb9500-566d-6cdc-62d8-92c9746db4cf/mzaf_244040122734787099.plus.aac.p.m4a",
+"trackName": "Narco",
+"wrapperType": "track"
+},
+{
+"artistName": "Asian Kung-Fu Generation",
+"collectionName": "Destructive Amplifier - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/41/ad/bf41ade8-3140-ade0-659e-66113fe06636/mzaf_16441200818225061259.plus.aac.p.m4a",
+"trackName": "Haruka Kanata",
+"wrapperType": "track"
+},
+{
+"artistName": "Nobodyknows+",
+"collectionName": "Hero's Come Back!! - EP",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/49/52/fc49528e-30fe-606f-c665-39219a7ef355/mzaf_15121485042338500956.plus.aac.p.m4a",
+"trackName": "Hero's Come Back!!",
+"wrapperType": "track"
+},
+{
+"artistName": "Alala",
+"collectionName": "Anime - The Epic Collection",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/14/6b/95/146b95e1-daca-dd4e-4432-659e5f7ec4c6/mzaf_3118224046561874637.plus.aac.p.m4a",
+"trackName": "R O C K S (Naruto Season 1 Theme) [Epic Version]",
+"wrapperType": "track"
+},
+{
+"artistName": "Daa San",
+"collectionName": "R.O.C.K.S (\"Naruto\") - Single",
+"previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/61/4a/86614a08-cd94-4ece-c45e-738e5dce1b7e/mzaf_5157439008205366744.plus.aac.p.m4a",
+"trackName": "R.O.C.K.S (\"Naruto\")",
 "wrapperType": "track"
 }
 ],
@@ -193983,6 +194706,28 @@
 "d": 92,
 "id": "uO1-dOulxNY",
 "t": "Super Dimension Fortress Macross Opening Remastered [4K | Creditless]"
+}
+],
+"yt:Macross Frontier opening Triangler creditless": [
+{
+"d": 119,
+"id": "JYJ5aOAS3aI",
+"t": "Macross Triangle Frontier  OP (HD) ★Lets Play ＰＳＰ"
+},
+{
+"d": 91,
+"id": "jaXvH-3_fxU",
+"t": "macross「F」　op \"Lion\"　sketchversion"
+},
+{
+"d": 92,
+"id": "xZ2AGKtNq5U",
+"t": "MACROSS TRIANGLE FRONTIER OP"
+},
+{
+"d": 104,
+"id": "r_KY3z7GQos",
+"t": "MACROSS ULTIMATE FRONTIER OP"
 }
 ],
 "yt:Made in Abyss Ending 1 creditless": [

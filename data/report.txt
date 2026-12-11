@@ -1,4 +1,4 @@
-BEST PART: 227 Apple previews, 0 most-replayed starts, 1153 from 0:00 (of 1380); 1049 songs still to check; 0 Apple calls this run
+BEST PART: 227 Apple previews, 0 most-replayed starts, 1148 from 0:00 (of 1375); 1044 songs still to check; 10 Apple calls this run
 
 CATEGORIES
 anime-ops: 231
@@ -6,7 +6,7 @@ anime-ops-2000s: 50
 anime-ops-2010s: 110
 anime-ops-2020s: 47
 anime-ops-classic: 25
-anime-eds: 64
+anime-eds: 63
 anime-shonen: 88
 anime-mecha: 24
 anime-isekai: 27
@@ -18,16 +18,16 @@ series-onepiece: 26
 series-bleach: 18
 series-dragonball: 9
 series-mha: 12
-cartoons-all: 282
-cartoon80s: 64
+cartoons-all: 279
+cartoon80s: 63
 cartoon90s: 64
-cartoon00s: 67
+cartoon00s: 66
 nick: 64
 cn: 64
-disney: 63
+disney: 62
 saturday: 31
 superhero: 32
-dub: 61
+dub: 60
 toonami: 32
 adult: 36
 pbs: 40
@@ -43,5 +43,12 @@ sitcom: 66
 jingles: 32
 xmas: 32
 
-PROBLEMS (0)
-
+PROBLEMS (8)
+VIDEO CLASH: a-attackontitanthefinalseason-op1 moved to drB42kZoCBs (「Creditless」Attack on Titan The Final Season OP / Opening「UHD 60FPS」)
+VIDEO CLASH: a-overlordii-op1 moved to v4OKxyQdTvg (Overlord II - Opening | Go Cry Go)
+VIDEO CLASH: a-violetevergarden-ed1 moved to 17kQIqzM5HY (Minori Chihara - Michishirube [Violet Evergarden Ending] Lyrics)
+VIDEO CLASH: dropped a-gintama-ed1 (shared OQYcEEkG_V0 with a-gintama-op1: Gintama - Opening 1 | Pray)
+VIDEO CLASH: a-naruto-op6 moved to RuAgB_uPrMs (Naruto - Opening 6 (v3) (HD - 60 fps))
+VIDEO CLASH: a-naruto-op1 moved to ZEPXONSUGvA (Naruto | Opening 1 - R★O★C★K★S | 4K Creditless)
+VIDEO CLASH: a-naruto-op8 moved to Lh2CfA2p4xw (Naruto Opening 8 (4K 60FPS Creditless))
+VIDEO CLASH: a-bleachthousandyearbloodwar-op3 moved to ECWciPlUt0s (Part 3 OPENING | Without any words by SIX LOUNGE | BLEACH: Thousand Ye)
