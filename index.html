@@ -148,6 +148,34 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .player.blind #yt::after{content:"?";position:absolute;inset:0;background:var(--panel2);display:grid;place-items:center;font-family:"Archivo Black";font-size:28px;color:var(--win)}
 .toast{position:fixed;left:50%;bottom:130px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;z-index:20;max-width:90vw;text-align:center}
 .del{color:var(--a)}
+.kbd{display:none;color:var(--mute);font-size:13px;margin-top:10px}
+.kbd kbd{font:inherit;font-weight:700;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px}
+.tree{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;margin-top:14px;align-items:stretch}
+.tcol{flex:1 0 230px;display:flex;flex-direction:column}
+.tms{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:8px}
+.tcol h3{font-size:14px;color:var(--mute);margin:0 0 4px;font-weight:700}
+.tcol .m{margin-top:0}
+.tcol .m div span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (min-width:1000px){
+main{max-width:1180px}
+.sheet{max-width:760px}
+.arena{grid-template-columns:minmax(0,1fr) 76px minmax(0,1fr);align-items:stretch;margin-top:20px}
+.vs{margin:0;align-self:center}
+.card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto auto;padding:18px 18px 14px 24px;gap:12px}
+.card .art{width:100%;height:auto;aspect-ratio:16/9;font-size:72px;border-radius:12px}
+.card .media{font-size:30px}
+.card .song{font-size:18px}
+.card .vt{font-size:14px;-webkit-line-clamp:3}
+.card .acts button{padding:16px 12px;font-size:18px}
+.card:hover{border-color:var(--side)}
+.pick:hover{filter:brightness(1.1)}
+.cat:hover,.ghost:hover,.tools button:hover,.play:hover{border-color:var(--mute)}
+#yt{width:256px;height:144px}
+.pin{max-width:1180px}
+.bar{max-width:1180px}
+.kbd{display:block}
+.cats{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:no-preference){.card{transition:transform .15s,border-color .15s}.card.chosen{transform:scale(1.03)}}
 </style>
@@ -607,6 +635,7 @@ function viewPlay(key) {
     <div class="arena">${cardHTML(A, "A", blind, group)}<div class="vs">VS</div>${cardHTML(B, "B", blind, group)}</div>
     ${group ? `<div class="votes">${o.players.map((p, i) => `<div class="vrow"><span>${esc(p)}</span><button data-v="A" data-p="${i}">A</button><button data-v="B" data-p="${i}">B</button></div>`).join("")}
       <button class="go lock" id="lock" disabled>Lock in votes</button></div>` : ""}
+    ${group ? "" : `<p class="kbd">Keys: <kbd>1</kbd>/<kbd>2</kbd> or <kbd>←</kbd>/<kbd>→</kbd> pick · <kbd>Space</kbd> play/pause · <kbd>S</kbd> skip 10s · <kbd>Z</kbd> undo</p>`}
     <label class="auto"><input type="checkbox" id="auto" ${autoplay ? "checked" : ""}> Auto-play both songs back to back</label>
     <div class="auto" style="flex-wrap:wrap"><span>Listen:</span><span class="switch" style="margin:0">${[["full", "Full song"], ["best", "Best 30s"], ["start", "First 30s"]].map(([k, t]) => `<button data-listen="${k}" aria-pressed="${listen === k}" style="padding:7px 11px;font-size:14px">${t}</button>`).join("")}</span></div>
     <div class="tools">
@@ -665,12 +694,40 @@ function autoPair() {
   play(A, "A", () => { if (S && S.hist.length === h && pair()[1]?.id === B.id) play(B, "B", null, blind); }, blind);
 }
 
+const wide = () => matchMedia("(min-width:1000px)").matches;
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+  if (!app.querySelector(".arena")) return;
+  const click = sel => { const b = app.querySelector(sel); if (b) { e.preventDefault(); b.click(); } };
+  const k = e.key;
+  if (k === "1" || k === "ArrowLeft") click('[data-pick="A"]');
+  else if (k === "2" || k === "ArrowRight") click('[data-pick="B"]');
+  else if (k === "z" || k === "Z") click("#undo");
+  else if (k === "s" || k === "S") { if (!$("#player").hidden) { e.preventDefault(); $("#fwd10").click(); } }
+  else if (k === " ") { e.preventDefault(); if (!$("#player").hidden) $("#ppBtn").click(); else click('[data-play="A"]'); }
+});
+let wasWide = wide();
+addEventListener("resize", () => { const w = wide(); if (w !== wasWide) { wasWide = w; if (/^#?tree-/.test(location.hash)) route(); } });
+
 /* ---------- bracket tree ---------- */
 function viewTree(key) {
   const sv = saves()[key]; if (!sv || sv.mode === "rank") return go("");
   S = sv;
   let r = Math.min(S.rounds.length - 1, (current() || {r: S.rounds.length - 1}).r);
   const blind = !!(S.opts && S.opts.blind);
+  const line = (i, w) => i === null ? `<div class="tbd">Bye</div>` :
+    `<div class="${w == null ? "" : w === i ? "w" : "l"}"><span>${blind && w == null ? "Hidden until played" : esc(label(S.items[i]))}</span>${w === i ? "<span>✓</span>" : ""}</div>`;
+  const treeCols = () => { const all = []; for (let n = S.rounds[0].length, ri = 0; n >= 1; n /= 2, ri++) {
+      if (S.rounds[ri]) { all.push(S.rounds[ri]); continue; }
+      const prev = all[ri - 1], pk = S.picks[ri - 1] || [];
+      const win = k => { const pp = prev[k]; if (!pp) return null; if (pk[k] != null) return pk[k]; return pp[1] === null && pp[0] !== null && S.rounds[ri - 1] ? pp[0] : null; };
+      all.push(Array.from({length: n}, (_, m) => [win(2 * m), win(2 * m + 1)]));
+    }
+    return `<div class="tree">${all.map((rd, ri) => `<div class="tcol"><h3>${roundName(ri)}</h3><div class="tms">${rd.map((p, m) => {
+    const w = (S.picks[ri] || [])[m];
+    const ln = (i, other) => i === null ? `<div class="tbd">${S.rounds[ri] && other !== null ? "Bye" : "TBD"}</div>` : line(i, w);
+    return `<div class="m">${ln(p[0], p[1])}${ln(p[1], p[0])}</div>`;
+  }).join("")}</div></div>`).join("")}</div>`; };
   const draw = () => {
     const rows = S.rounds[r].map((p, m) => {
       const w = S.picks[r][m];
@@ -681,8 +738,8 @@ function viewTree(key) {
     app.innerHTML = `
       ${topbar(finished() ? "results-" + key : "play-" + key, finished() ? "Back to results" : "Back to matchup", S.name)}
       <h1 style="font-size:32px">Bracket</h1>
-      <div class="tabs">${S.rounds.map((_, i) => `<button data-r="${i}" aria-pressed="${i === r}">${roundName(i)}</button>`).join("")}</div>
-      ${rows}`;
+      ${wide() ? "" : `<div class="tabs">${S.rounds.map((_, i) => `<button data-r="${i}" aria-pressed="${i === r}">${roundName(i)}</button>`).join("")}</div>`}
+      ${wide() ? treeCols() : rows}`;
     wire();
     app.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { r = +b.dataset.r; draw(); });
   };
