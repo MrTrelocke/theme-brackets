@@ -446,7 +446,7 @@ Bee Movie - Here Comes the Sun
 Despicable Me 2 - Happy
 Despicable Me - Prettiest Girl
 Minions - Banana Song
-Ice Age - Main Theme
+Ice Age - Main Theme | Ice Age 2002 soundtrack main theme John Powell
 Rio - Real in Rio
 Happy Feet - Boogie Wonderland
 Anastasia - Journey to the Past
@@ -523,7 +523,7 @@ Twilight - Supermassive Black Hole | Muse Supermassive Black Hole
 Fast & Furious - Tokyo Drift | Teriyaki Boyz Tokyo Drift
 Furious 7 - See You Again | Wiz Khalifa See You Again
 Despicable Me 2 - Happy | Pharrell Happy
-Frozen - Let It Go (Idina Menzel) | Idina Menzel Let It Go
+Frozen - Let It Go (Idina Menzel) | Let It Go Idina Menzel Frozen official lyric video
 Skyfall - Skyfall | Adele Skyfall
 Goldfinger - Goldfinger | Shirley Bassey Goldfinger
 Live and Let Die - Live and Let Die | Paul McCartney Live and Let Die
