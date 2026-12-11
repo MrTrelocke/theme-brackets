@@ -230,6 +230,11 @@ body.big .pin{max-width:none}
 @media (orientation:landscape) and (max-height:600px){
 body.big #yt,body.big #bigArt{bottom:var(--pbh,0px);right:min(320px,40vw)}
 body.big main#app{top:0;left:auto;width:min(320px,40vw);max-height:none;border-top:0;border-left:1px solid var(--line)}
+body.big main#app{padding:12px max(12px,env(safe-area-inset-right)) 12px 12px;display:flex;flex-direction:column;justify-content:safe center}
+body.big .tools{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+body.big .tools button{width:100%}
+body.big .player{right:min(320px,40vw)}
+body.big main#app{bottom:0}
 body.big .arena,body.big .arena.multi{grid-template-columns:minmax(0,1fr);gap:6px}
 body.big .vs{display:none}
 body.big #bigArt .bigvs .art{width:min(40%,calc((100svh - var(--pbh,0px) - 24px) * 16 / 9))}
