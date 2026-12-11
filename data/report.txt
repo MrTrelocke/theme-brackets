@@ -1,13 +1,13 @@
-BEST PART: 487 Apple previews, 0 most-replayed starts, 1585 from 0:00 (of 2072); 1404 songs still to check; 0 Apple calls this run
+BEST PART: 482 Apple previews, 0 most-replayed starts, 1576 from 0:00 (of 2058); 1404 songs still to check; 37 Apple calls this run
 
 CATEGORIES
 anime-everything: 562
 cartoons-every: 493
-games-all: 311
-animated-all: 150
+games-all: 310
+animated-all: 139
 movies-all: 247
 tv-all: 167
-everything: 1970
+everything: 1956
 anime-ops: 415
 anime-ops-2000s: 92
 anime-ops-2010s: 182
@@ -42,15 +42,15 @@ vgthemes: 160
 finalboss: 60
 nintendo: 64
 pokebattle: 34
-disneysongs: 87
-villains: 24
-renaissance: 33
+disneysongs: 103
+villains: 15
+renaissance: 31
 movies: 140
 sitcom: 83
 jingles: 32
 xmas: 32
 gamesmore: 106
-pixar: 78
+pixar: 49
 moviesongs: 89
 musicals: 111
 tvthemes: 119
