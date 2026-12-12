@@ -1697,7 +1697,7 @@ CATEGORIES = _c3.apply(YT, CATEGORIES, _yy.YEARS)
 
 # ---------- content batch 4: live-action kids TV ----------
 import content4 as _c4
-YT["kidslive"] = ("Live-action kids TV intros", "theme song intro", _c4.BLOCK)
+YT["kidslive"] = ("Kids TV intros: live action and preschool", "theme song intro", _c4.BLOCK)
 for _k, _v in _c4.SHOWS.items():
     _yy.YEARS.setdefault(_k, _v)
 _i = max(i for i, c in enumerate(CATEGORIES) if c[2] == "TV and more")

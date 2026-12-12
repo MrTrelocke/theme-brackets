@@ -33,3 +33,29 @@ SHOWS = {  # name: year
 }
 SHOWS = {k: v for k, v in SHOWS.items() if v}
 BLOCK = "\n" + "\n".join(SHOWS) + "\n"
+
+MORE = {
+# preschool (animated and live action)
+"Dora the Explorer": 2000, "Go, Diego, Go!": 2005, "Bob the Builder": 1999, "Thomas & Friends": 1984, "Little Bill": 1999,
+"Max & Ruby": 2002, "Franklin": 1997, "Little Bear": 1995, "Oswald": 2001, "Wonder Pets!": 2006, "The Backyardigans": 2004,
+"Bubble Guppies": 2011, "Team Umizoomi": 2010, "Ni Hao, Kai-Lan": 2008, "PAW Patrol": 2013, "Peppa Pig": 2004, "Wow! Wow! Wubbzy!": 2006,
+"Blaze and the Monster Machines": 2014, "Shimmer and Shine": 2015, "Olivia": 2009, "Toot & Puddle": 2008, "Maisy": 1999, "Kipper": 1997,
+"Maggie and the Ferocious Beast": 2000, "Corduroy": 2000, "Miss Spider's Sunny Patch Friends": 2004, "Rugrats": None,
+"Mickey Mouse Clubhouse": 2006, "Handy Manny": 2006, "Little Einsteins": 2005, "JoJo's Circus": 2003, "Rolie Polie Olie": 1998,
+"PB&J Otter": 1998, "Stanley": 2001, "The Book of Pooh": 2001, "Higglytown Heroes": 2004, "Special Agent Oso": 2009,
+"Johnny and the Sprites": 2005, "Doc McStuffins": 2012, "Jake and the Never Land Pirates": 2011, "Sofia the First": 2013,
+"Arthur": 1996, "Clifford the Big Red Dog": 2000, "Caillou": 1997, "Dragon Tales": 1999, "Curious George": 2006, "Super Why!": 2007,
+"Dinosaur Train": 2009, "Daniel Tiger's Neighborhood": 2012, "Peg + Cat": 2013, "Wild Kratts": 2011, "Cyberchase": 2002,
+"WordGirl": 2007, "Martha Speaks": 2008, "Sagwa, the Chinese Siamese Cat": 2001, "Timothy Goes to School": 2000,
+"Jay Jay the Jet Plane": 1998, "Theodore Tugboat": 1993, "The Magic School Bus": 1994, "Bluey": 2018, "Bananas in Pyjamas": 1992,
+"Boohbah": 2003, "Tweenies": 1999, "Sid the Science Kid": 2008, "Pocoyo": 2005, "Zoboomafoo": 1999,
+# more live action
+"Boy Meets World": 1993, "Full House": 1987, "Family Matters": 1989, "Sabrina the Teenage Witch": 1996, "Step by Step": 1991,
+"Sister, Sister": 1994, "Smart Guy": 1997, "Malcolm in the Middle": 2000, "Everybody Hates Chris": 2005, "So Random!": 2011,
+"Bizaardvark": 2016, "Stuck in the Middle": 2016, "Degrassi: The Next Generation": 2001, "Romeo!": 2003, "Bella and the Bulldogs": 2015,
+"Gilmore Girls": None, "Lizzie McGuire": 2001, "The Wonder Years": 1988, "Saved by the Bell: The New Class": 1993,
+"Mighty Morphin Power Rangers": None,
+}
+MORE = {k: v for k, v in MORE.items() if v and k not in SHOWS}
+SHOWS.update(MORE)
+BLOCK = "\n" + "\n".join(SHOWS) + "\n"
