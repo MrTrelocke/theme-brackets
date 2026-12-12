@@ -59,7 +59,7 @@ tvthemes: 125
 dcsongs: 30
 wrestling: 58
 sports: 24
-kidslive: 170
+kidslive: 169
 
 PROBLEMS (17)
 VIDEO CLASH: a-attackontitanthefinalseason-op1 moved to drB42kZoCBs (「Creditless」Attack on Titan The Final Season OP / Opening「UHD 60FPS」)
