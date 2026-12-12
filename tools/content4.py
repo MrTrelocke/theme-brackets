@@ -47,3 +47,17 @@ MORE = {
 MORE = {k: v for k, v in MORE.items() if v and k not in SHOWS}
 SHOWS.update(MORE)
 BLOCK = "\n" + "\n".join(SHOWS) + "\n"
+
+MORE2 = {
+"The Mystery Files of Shelby Woo": 1996, "The Brothers Garcia": 2000, "Space Cases": 1996, "Roundhouse": 1992, "Taina": 2001,
+"Radio Free Roscoe": 2003, "Instant Star": 2004, "Get the Picture": 1991, "Make the Grade": 1989, "Nickelodeon GUTS": None,
+"Global Guts": 1995, "BrainSurge": 2009, "Slime Time Live": 2000, "So Weird": 1999, "Flash Forward": 1995, "Bug Juice": 1998,
+"Gabby Duran & the Unsittables": 2019, "Sydney to the Max": 2019, "I Didn't Do It": 2014, "Best Friends Whenever": 2015,
+"Big Wolf on Campus": 1999, "Eerie, Indiana": 1991, "Breaker High": 1997, "Sweet Valley High": 1994, "Strange Days at Blake Holsey High": 2002,
+"Endurance": 2002, "Power Rangers Zeo": 1996, "Power Rangers in Space": 1998, "Power Rangers Time Force": 2001,
+"Power Rangers Mystic Force": 2006, "Mortal Kombat: Conquest": None, "Mr. Wizard's World": 1983, "Beetleborgs Metallix": None,
+"Bill & Ted's Excellent Adventures": None, "Hi Hi Puffy": None,
+}
+MORE2 = {k: v for k, v in MORE2.items() if v and k not in SHOWS}
+SHOWS.update(MORE2)
+BLOCK = "\n" + "\n".join(SHOWS) + "\n"
