@@ -237,7 +237,7 @@ def yt_items(cid, suffix, block):
             title = title or "Entrance theme"
         if cid == "sports":
             title = title or "Theme"
-        if cid in ("cartoon80s", "cartoon90s", "cartoon00s", "cartoon10s", "nick", "cn", "disney", "saturday", "superhero", "pbs", "adult", "sitcom", "toonami", "tvthemes"):
+        if cid in ("cartoon80s", "cartoon90s", "cartoon00s", "cartoon10s", "kidslive", "nick", "cn", "disney", "saturday", "superhero", "pbs", "adult", "sitcom", "toonami", "tvthemes"):
             title = title or "Theme song"
         if cid == "dub":
             title = title or "English opening"

@@ -1694,3 +1694,12 @@ import years_yt as _yy
 ANIME_OPS = ANIME_OPS.rstrip() + "\n" + _anime_lines(_c3.ANIME_OPS3) + "\n"
 ANIME_EDS = ANIME_EDS.rstrip() + "\n" + _anime_lines(_c3.ANIME_EDS3) + "\n"
 CATEGORIES = _c3.apply(YT, CATEGORIES, _yy.YEARS)
+
+# ---------- content batch 4: live-action kids TV ----------
+import content4 as _c4
+YT["kidslive"] = ("Live-action kids TV intros", "theme song intro", _c4.BLOCK)
+for _k, _v in _c4.SHOWS.items():
+    _yy.YEARS.setdefault(_k, _v)
+_i = max(i for i, c in enumerate(CATEGORIES) if c[2] == "TV and more")
+CATEGORIES.insert(_i + 1, ("kidslive", None, "TV and more", "yt", {}))
+CATEGORIES = [(c[0], c[1], c[2], c[3], {**c[4], "of": list(c[4]["of"]) + ["kidslive"]}) if c[0] == "tv-all" else c for c in CATEGORIES]
