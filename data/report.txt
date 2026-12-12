@@ -6,8 +6,8 @@ cartoons-every: 504
 games-all: 322
 animated-all: 139
 movies-all: 250
-tv-all: 291
-everything: 2153
+tv-all: 376
+everything: 2233
 anime-ops: 441
 anime-ops-2000s: 99
 anime-ops-2010s: 192
@@ -59,8 +59,9 @@ tvthemes: 125
 dcsongs: 30
 wrestling: 58
 sports: 24
+kidslive: 120
 
-PROBLEMS (16)
+PROBLEMS (17)
 VIDEO CLASH: a-attackontitanthefinalseason-op1 moved to drB42kZoCBs (「Creditless」Attack on Titan The Final Season OP / Opening「UHD 60FPS」)
 VIDEO CLASH: a-overlordii-op1 moved to v4OKxyQdTvg (Overlord II - Opening | Go Cry Go)
 VIDEO CLASH: a-onepunchmanseason2-op1 moved to ERv-CGs4uuY (One Punch Man Season 2 OP / Opening 1 - Creditless | 4K | 24FPS)
@@ -77,3 +78,4 @@ VIDEO CLASH: a-naruto-op6 moved to RuAgB_uPrMs (Naruto - Opening 6 (v3) (HD - 60
 VIDEO CLASH: a-naruto-op8 moved to Lh2CfA2p4xw (Naruto Opening 8 (4K 60FPS Creditless))
 VIDEO CLASH: a-bleachthousandyearbloodwar-op3 moved to ECWciPlUt0s (Part 3 OPENING | Without any words by SIX LOUNGE | BLEACH: Thousand Ye)
 VIDEO CLASH: yt-insidethenbatheme moved to 0R5ob91Nd6E (25/ 2026 present NBA on ESPN theme ( inside the NBA ) only )
+VIDEO CLASH: yt-thesuitelifeofzackcody moved to rzEN2vuyTTo (The Suite Life of Zack & Cody Theme Song)
