@@ -8,7 +8,7 @@ SHOWS = {  # name: year
 "100 Deeds for Eddie McDowd": 1999, "The Naked Brothers Band": 2007, "True Jackson, VP": 2008, "Sam & Cat": 2013, "The Thundermans": 2013,
 "Henry Danger": 2014, "Game Shakers": 2015, "Nicky, Ricky, Dicky & Dawn": 2014, "School of Rock (TV)": 2016, "How to Rock": 2012,
 "The Haunted Hathaways": 2013, "Every Witch Way": 2014, "Danger Force": 2020, "Double Dare": 1986, "Legends of the Hidden Temple": 1993,
-"Guts": 1992, "Figure It Out": 1997, "Nick Arcade": 1992, "Wild & Crazy Kids": 1990, "My Brother and Me": 1994, "Just Jordan": 2007,
+"Nickelodeon GUTS": 1992, "Figure It Out": 1997, "Nick Arcade": 1992, "Wild & Crazy Kids": 1990, "My Brother and Me": 1994, "Just Jordan": 2007,
 # Nick Jr. and preschool
 "Blue's Clues": 1996, "Blue's Clues & You!": 2019, "Gullah Gullah Island": 1994, "The Fresh Beat Band": 2009, "Yo Gabba Gabba!": 2007,
 "LazyTown": 2004, "Allegra's Window": 1994, "Eureeka's Castle": 1989, "The Wubbulous World of Dr. Seuss": 1996, "Jack's Big Music Show": 2005,
@@ -50,8 +50,8 @@ BLOCK = "\n" + "\n".join(SHOWS) + "\n"
 
 MORE2 = {
 "The Mystery Files of Shelby Woo": 1996, "The Brothers Garcia": 2000, "Space Cases": 1996, "Roundhouse": 1992, "Taina": 2001,
-"Radio Free Roscoe": 2003, "Instant Star": 2004, "Get the Picture": 1991, "Make the Grade": 1989, "Nickelodeon GUTS": None,
-"Global Guts": 1995, "BrainSurge": 2009, "Slime Time Live": 2000, "So Weird": 1999, "Flash Forward": 1995, "Bug Juice": 1998,
+"Radio Free Roscoe": 2003, "Instant Star": 2004, "Get the Picture": 1991, "Make the Grade": 1989, 
+"BrainSurge": 2009, "Slime Time Live": 2000, "So Weird": 1999, "Flash Forward": 1995, "Bug Juice": 1998,
 "Gabby Duran & the Unsittables": 2019, "Sydney to the Max": 2019, "I Didn't Do It": 2014, "Best Friends Whenever": 2015,
 "Big Wolf on Campus": 1999, "Eerie, Indiana": 1991, "Breaker High": 1997, "Sweet Valley High": 1994, "Strange Days at Blake Holsey High": 2002,
 "Endurance": 2002, "Power Rangers Zeo": 1996, "Power Rangers in Space": 1998, "Power Rangers Time Force": 2001,
